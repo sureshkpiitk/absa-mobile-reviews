@@ -1,0 +1,5661 @@
+[
+  {
+    "review_id": "e9f61614-2dae-419f-aff1-321e5260a20d",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Tons of unnecessary extra charges. \"Late night fees\", \"Small cart fees\". Why am I paying a fees for having less items on my list or ordering late night? What's the point of the app if I have to pay for it to be convenient? And tell me why is something always wrong with Instamart when I'm trying to order? Either it doesn't accept COD or the offers I HAVE are not available. Fix your goddamn app",
+    "review_raw": "Tons of unnecessary extra charges. \"Late night fees\", \"Small cart fees\". Why am I paying a fees for having less items on my list or ordering late night? What's the point of the app if I have to pay for it to be convenient? And tell me why is something always wrong with Instamart when I'm trying to order? Either it doesn't accept COD or the offers I HAVE are not available. Fix your goddamn app",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Tons of unnecessary extra charges. \"Late night fees\", \"Small cart fees\""
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "And tell me why is something always wrong with Instamart when I'm trying to order?"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "Either it doesn't accept COD or the offers I HAVE are not available"
+      }
+    ],
+    "key_topics": [
+      "extra charges",
+      "fees",
+      "COD not accepted",
+      "offers not working"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "c191562a-717f-40f6-ae93-6fb378c875c9",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "good",
+    "review_raw": "good",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "review_id": "1aaf62f6-bb1e-4c5a-a9cc-86aa654ce309",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "akhu",
+    "review_raw": "akhu",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear",
+      "no clear topic"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "21440b40-648f-41b5-a5d3-54a830dd4d99",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "irrespectable person",
+    "review_raw": "irrespectable person",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear feedback",
+      "no app detail"
+    ],
+    "confidence": 0.2
+  },
+  {
+    "review_id": "2acdb24b-d7c8-45c2-af17-176f6f171a77",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "I ordered smoked chicken with mustard from this one restaurant and I got some sandwich type thing and it was some left overs smelled sooo bad it can give people diarrhea and swiggy refused to give me a refund it was all a scam",
+    "review_raw": "I ordered smoked chicken with mustard from this one restaurant and I got some sandwich type thing and it was some left overs smelled sooo bad it can give people diarrhea and swiggy refused to give me a refund it was all a scam",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "swiggy refused to give me a refund"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "I ordered smoked chicken with mustard from this one restaurant and I got some sandwich type thing and it was some left overs smelled sooo bad"
+      }
+    ],
+    "key_topics": [
+      "wrong order",
+      "spoiled food",
+      "refund denied"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "efdcb91c-08ec-47ae-a29b-620e6206ccfb",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "very nice your app are so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so nice",
+    "review_raw": "very nice your app are so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so so nice",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "app appreciation"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "f9ffd34e-11ab-4d2c-a33b-207cf5e9d3bf",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "veri testy food",
+    "review_raw": "veri testy food",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "veri testy food"
+      }
+    ],
+    "key_topics": [
+      "tasty food",
+      "food quality"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "review_id": "953d6c3a-904f-4cbc-8b73-c9e55d708835",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "they canceled my order and committed to refund but not given after canceled",
+    "review_raw": "they canceled my order and committed to refund but not given after canceled",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "committed to refund but not given after canceled"
+      }
+    ],
+    "key_topics": [
+      "order cancellation",
+      "refund not received",
+      "unfulfilled promise"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "61c43ec7-6e41-4594-bbdd-e2735b966117",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Worst experience with Swiggy! I haven't even received or eaten the food, so why should I pay a cancellation fee of ₹230? I cancelled the order, and now you're forcing me to pay a penalty on my next order. This is completely unfair and unacceptable. I request you to remove this cancellation charge immediately. Please explain why I'm being charged for an order I never received. Very disappointing service!",
+    "review_raw": "Worst experience with Swiggy! I haven't even received or eaten the food, so why should I pay a cancellation fee of ₹230? I cancelled the order, and now you're forcing me to pay a penalty on my next order. This is completely unfair and unacceptable. I request you to remove this cancellation charge immediately. Please explain why I'm being charged for an order I never received. Very disappointing service!",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "why should I pay a cancellation fee of ₹230?"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "now you're forcing me to pay a penalty on my next order"
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "I haven't even received or eaten the food"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Please explain why I'm being charged for an order I never received."
+      }
+    ],
+    "key_topics": [
+      "cancellation fee",
+      "order not received",
+      "unfair penalty",
+      "refund request"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "99de1926-3dd4-4b53-83cc-f8695ee68ca9",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "The estimated delivery time is useless and deliveries never arrive on time. The delivery partners or drivers are very unprofessional and will stay sitting on their asses well past the estimated time of delivery and reach the restaurant at their own leisure. I've received my orders 30 - 40 minutes late at times. I never intend to order from this app again.",
+    "review_raw": "The estimated delivery time is useless and deliveries never arrive on time. The delivery partners or drivers are very unprofessional and will stay sitting on their asses well past the estimated time of delivery and reach the restaurant at their own leisure. I've received my orders 30 - 40 minutes late at times. I never intend to order from this app again.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "deliveries never arrive on time",
+        "evidence_note": null
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "The delivery partners or drivers are very unprofessional"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "The estimated delivery time is useless"
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "late orders",
+      "unprofessional drivers",
+      "ETA inaccurate"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "825bf79b-2271-45cb-99ce-163127a604f8",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "awesome app delivery in village that good point",
+    "review_raw": "awesome app delivery in village that good point",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "delivery in village that good point"
+      }
+    ],
+    "key_topics": [
+      "village delivery",
+      "service coverage",
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "43486d04-5516-4ef2-8821-4fd495af92d7",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "gud",
+    "review_raw": "gud",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "review_id": "5cc5ef06-79b8-4578-b5f4-17fac7a793d3",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "not",
+    "review_raw": "not",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear",
+      "too short"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "370fd826-ffe3-4968-ba89-71d1ea7ac278",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "very poor service and delivery partner not updated i recommend please not use",
+    "review_raw": "very poor service and delivery partner not updated i recommend please not use",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "very poor service"
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "delivery partner not updated"
+      }
+    ],
+    "key_topics": [
+      "poor delivery service",
+      "delivery status not updated",
+      "recommendation to avoid"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "23159415-f095-436e-99ba-2c581253c29a",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "nice app",
+    "review_raw": "nice app",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "review_id": "31d243a7-404b-4aca-944c-4e462fd67180",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "There is no offers in swiggy always on high cost",
+    "review_raw": "There is no offers in swiggy always on high cost",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "There is no offers in swiggy always on high cost"
+      }
+    ],
+    "key_topics": [
+      "no offers",
+      "high prices"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "b25903c6-fb2a-4b89-927f-df96a7c959e7",
+    "rating": 2,
+    "date": "2026-12-17",
+    "review": "no orders",
+    "review_raw": "no orders",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "no orders"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "23e46dd4-7ca4-4d45-bc0a-cf99de9d073c",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Extremely disappointing experience with Swiggy Instamart! The app promises quick delivery, but the actual delivery takes much longer than the time shown. What is the point of showing 5-minute delivery if customers have to wait 30 minutes or even more? Customers use Instamart because they need essential items urgently. Showing unrealistic delivery times is misleading and wastes customers' time. Please stop making false delivery promises and start showing realistic delivery estimates. Very poor",
+    "review_raw": "Extremely disappointing experience with Swiggy Instamart! The app promises quick delivery, but the actual delivery takes much longer than the time shown. What is the point of showing 5-minute delivery if customers have to wait 30 minutes or even more? Customers use Instamart because they need essential items urgently. Showing unrealistic delivery times is misleading and wastes customers' time. Please stop making false delivery promises and start showing realistic delivery estimates. Very poor",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "The app promises quick delivery, but the actual delivery takes much longer than the time shown"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Showing unrealistic delivery times is misleading and wastes customers' time"
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "misleading delivery time",
+      "false promises"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "f6ae4d8f-623f-48c2-8abb-c4c08306fa35",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "one day I am add a burger 🍔 on my card it's cost is 9 ruppee but when I am paying so the amount increege 89 rupee very bad aap",
+    "review_raw": "one day I am add a burger 🍔 on my card it's cost is 9 ruppee but when I am paying so the amount increege 89 rupee very bad aap",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "one day I am add a burger 🍔 on my card it's cost is 9 ruppee but when I am paying so the amount increege 89 rupee"
+      }
+    ],
+    "key_topics": [
+      "price mismatch",
+      "checkout",
+      "hidden charges"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "5dce1da9-b73c-4f8a-9a09-5fd57ab078f1",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "super",
+    "review_raw": "super",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "5189a550-6f84-4483-8163-b9414191eadf",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "Bahut aacha",
+    "review_raw": "Bahut aacha",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "review_id": "09efa2e2-bc97-4fc3-a3fd-3564af903e58",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "was hit by \"if you cancel your order right now COD WILL BE BLOCKED on your future orders and a cancellation fee will apply\", way to go, you can just deny COD and have the rider just steal it, and I do not cancel my order frequently, this is the first time in fact. Blatantly unprofessional behavior.",
+    "review_raw": "was hit by \"if you cancel your order right now COD WILL BE BLOCKED on your future orders and a cancellation fee will apply\", way to go, you can just deny COD and have the rider just steal it, and I do not cancel my order frequently, this is the first time in fact. Blatantly unprofessional behavior.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "was hit by \"if you cancel your order right now COD WILL BE BLOCKED on your future orders and a cancellation fee will apply\", way to go"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Blatantly unprofessional behavior."
+      }
+    ],
+    "key_topics": [
+      "order cancellation",
+      "COD blocked",
+      "cancellation fee",
+      "unprofessional handling"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "97572fb1-4432-4ce4-a0d5-0a4940b4edf6",
+    "rating": 4,
+    "date": "2026-12-17",
+    "review": "nice",
+    "review_raw": "nice",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "review_id": "74198abf-3110-477e-8880-23638523caa5",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "Good Service with Good support .over all good experience",
+    "review_raw": "Good Service with Good support ..over all good experience",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Positive",
+        "evidence": "Good Service with Good support"
+      }
+    ],
+    "key_topics": [
+      "good support",
+      "overall experience"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "35d19446-df21-4fb1-a8da-3817a37c34f3",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "v👌👌👌👌👌👌👌👌👌 l",
+    "review_raw": "v👌👌👌👌👌👌👌👌👌 l",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "emoji only",
+      "no descriptive text"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "d394431f-a6ef-4b3f-82ef-c4869480618e",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "not in My area",
+    "review_raw": "not in My area",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "not in My area"
+      }
+    ],
+    "key_topics": [
+      "service availability",
+      "area coverage"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "1495edec-c206-4a02-92b7-d855295d8575",
+    "rating": 4,
+    "date": "2026-12-17",
+    "review": "best opction",
+    "review_raw": "best opction",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "d12c975e-bde6-4f10-94c1-5fb69e206f4e",
+    "rating": 4,
+    "date": "2026-12-17",
+    "review": "very fast 😁",
+    "review_raw": "very fast 😁",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Performance",
+        "sentiment": "Positive",
+        "evidence": "very fast 😁"
+      }
+    ],
+    "key_topics": [
+      "speed",
+      "performance"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "6a994163-871c-4db6-ad82-4eea271f478a",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "worst service",
+    "review_raw": "worst service",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "worst service"
+      }
+    ],
+    "key_topics": [
+      "poor service"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "83869c5e-d316-443d-aed3-53763135d0dd",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "osm yaar",
+    "review_raw": "osm yaar",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "7422197f-00ef-4cde-bc6a-7ae56119ef2d",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "I ordered a food from Swiggy from a Hotel \"I ordered 4 thalis, but they only sent 2, and asked if they might have missed sending 2 thalis.But they didn't even provide a refund for the missing ones. Because of their mistake, I ended up spending an extra rupee on food.\" For that purpose I want to talk to Swiggy customer care for support and refund but they didn't have call service. Swiggy connecting me with mail agents to solve however they know only how to send mail not How to resolve the issue.",
+    "review_raw": "I ordered a food from Swiggy from a Hotel \"I ordered 4 thalis, but they only sent 2, and asked if they might have missed sending 2 thalis.But they didn't even provide a refund for the missing ones. Because of their mistake, I ended up spending an extra rupee on food.\" For that purpose I want to talk to Swiggy customer care for support and refund but they didn't have call service. Swiggy connecting me with mail agents to solve however they know only how to send mail not How to resolve the issue.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "I want to talk to Swiggy customer care for support and refund but they didn't have call service. Swiggy connecting me with mail agents to solve however they know only how to send mail not How to resolve the issue."
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "I ordered 4 thalis, but they only sent 2 ... they didn't even provide a refund for the missing ones"
+      }
+    ],
+    "key_topics": [
+      "missing items",
+      "no refund",
+      "no call support",
+      "unhelpful email agents"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "6d110c1c-5649-4f1b-bbd0-8c433879226e",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "very nice app",
+    "review_raw": "very nice app",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "review_id": "60eff9f6-e42c-46e4-8071-4d3d453ea35b",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "vrigood",
+    "review_raw": "vrigood",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "5e15c475-5db2-4449-bc0e-4ea08872a94f",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Extremely Disappointing and Unacceptable – Instamart's Cancellation Scam! Instamart's cancellation policy is nothing but a way to loot customers' hard-earned money. Taking customers' money and then charging cancellation fees or refusing refunds in the name of cancellation is absolutely ridiculous and unethical. Customers trust your platform and pay for the products, not to lose their money through unfair cancellation policies. You cannot simply keep people's money without providing the service.",
+    "review_raw": "Extremely Disappointing and Unacceptable – Instamart's Cancellation Scam! Instamart's cancellation policy is nothing but a way to loot customers' hard-earned money. Taking customers' money and then charging cancellation fees or refusing refunds in the name of cancellation is absolutely ridiculous and unethical. Customers trust your platform and pay for the products, not to lose their money through unfair cancellation policies. You cannot simply keep people's money without providing the service.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Instamart's cancellation policy is nothing but a way to loot customers' hard-earned money."
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "charging cancellation fees or refusing refunds in the name of cancellation is absolutely ridiculous and unethical"
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "You cannot simply keep people's money without providing the service."
+      }
+    ],
+    "key_topics": [
+      "cancellation policy",
+      "refund refusal",
+      "cancellation fees",
+      "customer trust"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "889b710b-e416-4a5f-bb30-10d4f96e8187",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "I placed an order on Swiggy and completed the online payment successfully. However, the delivery person took my order and left without delivering it to me. My payment has already been deducted, but I haven't received my order. This is extremely disappointing and unacceptable service. How can a delivery person behave like this? I want an immediate investigation and a full refund. Please take strict action regarding this incident. no one can suffer .",
+    "review_raw": "I placed an order on Swiggy and completed the online payment successfully. However, the delivery person took my order and left without delivering it to me. My payment has already been deducted, but I haven't received my order. This is extremely disappointing and unacceptable service. How can a delivery person behave like this? I want an immediate investigation and a full refund. Please take strict action regarding this incident... no one can suffer ..",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "the delivery person took my order and left without delivering it to me"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "My payment has already been deducted, but I haven't received my order."
+      }
+    ],
+    "key_topics": [
+      "order not delivered",
+      "payment deducted",
+      "refund request",
+      "delivery staff behaviour"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "14695fe9-948a-453a-93c1-ead1469c4c8e",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "fraud",
+    "review_raw": "fraud",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "fraud"
+      }
+    ],
+    "key_topics": [
+      "fraud",
+      "scam accusation"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "04f21803-3e47-421a-a6a3-75df1e97493f",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "super cute",
+    "review_raw": "super cute",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Positive",
+        "evidence": "super cute"
+      }
+    ],
+    "key_topics": [
+      "cute design",
+      "appearance"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "b0266638-1a83-4183-9e62-943240b22854",
+    "rating": 4,
+    "date": "2026-12-17",
+    "review": "love it",
+    "review_raw": "love it",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "89c955e9-ba8c-4614-8a42-ddf05eea427d",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Poor service with delayed orders and cold food delivered at home. improvements to be done.",
+    "review_raw": "Poor service with delayed orders and cold food delivered at home. improvements to be done.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Poor service with delayed orders and cold food delivered at home."
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "cold food",
+      "service quality"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "a8ee133c-a76b-4eea-9da0-3b6a333c3108",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "worst app ever",
+    "review_raw": "worst app ever",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "general dissatisfaction",
+      "poor quality"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "21ad812e-4158-4844-b88f-96ac74f679ed",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "good app",
+    "review_raw": "good app",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "b55e9788-96a9-41a3-8a5b-5aa4dfce8af3",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "excellent.thankyou.",
+    "review_raw": "excellent.thankyou.",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "review_id": "48f67851-ba8c-42e1-a5f7-379080b788c8",
+    "rating": 4,
+    "date": "2026-12-17",
+    "review": "nice service",
+    "review_raw": "nice service",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "nice service"
+      }
+    ],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "ebe455d2-363e-4297-80dc-053753a57ca2",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "extremly unprofessinal",
+    "review_raw": "extremly unprofessinal",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "unprofessional"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "1bc6bb10-da1b-4c4c-8367-1d73609ae4eb",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "very good service",
+    "review_raw": "very good service",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "service quality"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "d9e39a4f-bf81-4d09-98da-6883eee250f2",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "Excellent Services",
+    "review_raw": "Excellent Services",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "Excellent Services"
+      }
+    ],
+    "key_topics": [
+      "general praise",
+      "service quality"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "be41364e-1ab0-4c8f-b13b-187c490acaa1",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "Excellent App",
+    "review_raw": "Excellent App",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "86cc5af2-2d8b-41a9-af00-525d829bcb46",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "awsome application",
+    "review_raw": "awsome aplication",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "9648ef4a-d2e5-4c42-a541-c3e68b3d334d",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "very good",
+    "review_raw": "very good",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "review_id": "ae4ccfc6-e403-44e7-9912-10e1166ea7fa",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "very prompt service",
+    "review_raw": "very prompt service",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Performance",
+        "sentiment": "Positive",
+        "evidence": "very prompt service"
+      }
+    ],
+    "key_topics": [
+      "prompt service",
+      "responsiveness"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "9189610b-c269-4139-9c79-b55ed9adb63f",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "good good",
+    "review_raw": "good good",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "generic praise"
+    ],
+    "confidence": 0.3
+  },
+  {
+    "review_id": "6368fd14-4304-4292-919c-ecd4a8cef54b",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "My refund of the failed order not credited to my bank. The RRN number given has not been validated by my bank. There is no customer support my money has got stuck. Worst food delivery service.",
+    "review_raw": "My refund of the failed order not credited to my bank. The RRN number given has not been validated by my bank. There is no customer support my money has got stuck. Worst food delivery service.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "There is no customer support my money has got stuck"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "My refund of the failed order not credited to my bank. The RRN number given has not been validated by my bank."
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "Worst food delivery service."
+      }
+    ],
+    "key_topics": [
+      "refund not credited",
+      "failed order",
+      "no customer support",
+      "money stuck"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "review_id": "c5240aed-ee05-4c90-a37a-1ef1b093f458",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "super app",
+    "review_raw": "super app",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "17599fb5-ec86-4a61-a50a-ecfb49fa30b3",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "best",
+    "review_raw": "best",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "a6047af8-c02f-4536-b238-87964e011065",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "best offer my life",
+    "review_raw": "best offer my life",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "best offer my life"
+      }
+    ],
+    "key_topics": [
+      "offers",
+      "deals"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "4ca21a2a-35d7-4af5-ae7a-6710b6a0bd35",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "I love this love the quality of food is good",
+    "review_raw": "I love this love the quality of food is good",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "food quality",
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "900b733e-af5f-4f16-84fd-fe12bc8c53e8",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "superb",
+    "review_raw": "superb",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "f5859788-9707-4719-81e4-4179e790451c",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "nic",
+    "review_raw": "nic",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear",
+      "too short"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "63a3a4a4-5919-4ecb-993f-be884cda3c06",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "best product",
+    "review_raw": "best product",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "6a7b8da6-3a54-4db7-8ccb-e485a378f1d9",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "good app btwn",
+    "review_raw": "good app btwn",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "041d10d1-d2ca-4c16-89db-5cf5ac2621e6",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "easy and best experience of ordering food",
+    "review_raw": "easy and best experience of ordering food",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Ease of Use",
+        "sentiment": "Positive",
+        "evidence": "easy and best experience of ordering food"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "best experience of ordering food"
+      }
+    ],
+    "key_topics": [
+      "food ordering",
+      "ease of use"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "d298cb3b-525e-4d0e-a1fa-48178d258087",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "😂😂😂😂😂",
+    "review_raw": "😂😂😂😂😂",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "emoji only",
+      "no text content"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "9c478a63-616c-4012-9240-f1aee148499d",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "best dilawary",
+    "review_raw": "best dilawary",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "best dilawary"
+      }
+    ],
+    "key_topics": [
+      "delivery"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "2ab12aec-cef3-47df-9247-36f461413ca0",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "nicee hdjsebb",
+    "review_raw": "nicee hdjsebb",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "f8d2d029-c3c9-426c-bacd-7fda4872f5e4",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "supar",
+    "review_raw": "supar",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "9c0518bb-6731-4b63-bca3-90ac15226d2a",
+    "rating": 4,
+    "date": "2026-12-17",
+    "review": "very good morning",
+    "review_raw": "very good morning",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "greeting"
+    ],
+    "confidence": 0.2
+  },
+  {
+    "review_id": "025f9f90-9cbc-40c0-ad5f-96675af731d9",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "most orders are delivered delayed!. Swiggys delivery system is verry poor. it's feel disgusting that a order is delivered around one hour! bad experience and they have adding no improvement at all.",
+    "review_raw": "most orders are delivered delayed!.. Swiggys delivery system is verry poor... it's feel disgusting that a order is delivered around one hour! bad experience and they have adding no improvement at all.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "most orders are delivered delayed!. Swiggys delivery system is verry poor."
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "poor delivery system",
+      "no improvement",
+      "bad experience"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "f650da90-bfda-4ff2-9e20-4e4ba44639c5",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "nice delivery of the day",
+    "review_raw": "nice delivery of the day",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "nice delivery of the day"
+      }
+    ],
+    "key_topics": [
+      "delivery"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "381d3d4c-e041-4e85-866d-4a2c6cffb516",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Swiggy is a thief platform I have ordered from Swiggy Instamart and one of my product is missing which costs Rs.180 but Swiggy app did not give refund but they kept in saying mail your problem and when I mailed it swiggy told that they could not give me refund .why should I pay to swiggy when I haven't got my product.one of the worst and bastard customer service ever. I recommend use any other food platform but not swiggy",
+    "review_raw": "Swiggy is a thief platform I have ordered from Swiggy Instamart and one of my product is missing which costs Rs.180 but Swiggy app did not give refund but they kept in saying mail your problem and when I mailed it swiggy told that they could not give me refund ....why should I pay to swiggy when I haven't got my product....one of the worst and bastard customer service ever... I recommend use any other food platform but not swiggy",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "one of the worst and bastard customer service ever"
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "one of my product is missing which costs Rs.180 but Swiggy app did not give refund"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "when I mailed it swiggy told that they could not give me refund .why should I pay to swiggy when I haven't got my product"
+      }
+    ],
+    "key_topics": [
+      "missing item",
+      "refund denied",
+      "poor customer service",
+      "recommends switching apps"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "review_id": "d5e1e7c3-2d1c-4d88-8571-fcaa9e9f3eeb",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "good service",
+    "review_raw": "good service",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "b4a466cc-dc54-455b-970d-92428a415264",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "scammers these people are very poor quality products when we seek for help then these people say these item is not eligible for return please don't order from this app",
+    "review_raw": "scammers these people are very poor quality products when we seek for help then these people say these item is not eligible for return please don't order from this app",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "when we seek for help then these people say these item is not eligible for return"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "these people are very poor quality products"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "these item is not eligible for return please don't order from this app"
+      }
+    ],
+    "key_topics": [
+      "poor quality products",
+      "return refused",
+      "scam warning",
+      "customer support"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "0efbaaed-cfa4-4ac6-aa81-98a2d62b0ac4",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "nice experience",
+    "review_raw": "nice experience",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "positive experience"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "dedf7b2f-b807-43c6-8716-3eef76a7665d",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "this app is very good for the senior citizens. specially accessibility and prompt service in tamil Nadu and kerala I'm happy with this append their services though I had bitter experience in kerala",
+    "review_raw": "this app is very good for the senior citizens. specially accessibility and prompt service in tamil Nadu and kerala I'm happy with this append their services though I had bitter experience in kerala",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Positive",
+        "evidence": "specially accessibility"
+      },
+      {
+        "aspect_name": "Ease of Use",
+        "sentiment": "Positive",
+        "evidence": "this app is very good for the senior citizens"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "prompt service in tamil Nadu and kerala"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "though I had bitter experience in kerala"
+      }
+    ],
+    "key_topics": [
+      "accessibility",
+      "senior citizens",
+      "regional service",
+      "service experience"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "065e98a1-4a95-48f3-a589-7ce9ffb4f72d",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Except the nectr vegetable section, every other item delivered by them are always expired. and they dont replace or refund for that too",
+    "review_raw": "Except the nectr vegetable section, every other item delivered by them are always expired. and they dont replace or refund for that too",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Except the nectr vegetable section, every other item delivered by them are always expired."
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "they dont replace or refund for that too"
+      }
+    ],
+    "key_topics": [
+      "expired items",
+      "no refund",
+      "no replacement",
+      "delivery quality"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "b3478f2f-955b-417e-a2d5-b601274a265f",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Delivered the wrong order, plus the food was cold, the resolution agent took forever to reply and then lied at the end about crediting a coupon which never arrived. Pathetic service.",
+    "review_raw": "Delivered the wrong order, plus the food was cold, the resolution agent took forever to reply and then lied at the end about crediting a coupon which never arrived. Pathetic service.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "the resolution agent took forever to reply and then lied at the end about crediting a coupon which never arrived"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Delivered the wrong order, plus the food was cold"
+      }
+    ],
+    "key_topics": [
+      "wrong order",
+      "cold food",
+      "slow support response",
+      "coupon not credited"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "review_id": "6f764590-bba1-45d5-aaf6-5b843705ca03",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "best app for food delivery",
+    "review_raw": "best app for food delivery",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "best app for food delivery"
+      }
+    ],
+    "key_topics": [
+      "food delivery",
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "146eea20-1b8c-4be3-911e-6709fc917529",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "I discovered that it is not possible to delete a Swiggy account once Swiggy Money has been activated. Furthermore, the backend support team appears unwilling to process account deletion requests, effectively forcing users to retain their accounts even when consumer court grievances are raised.( Despite several emails dropped to them ). Now this is a matter of concern.",
+    "review_raw": "I discovered that it is not possible to delete a Swiggy account once Swiggy Money has been activated. Furthermore, the backend support team appears unwilling to process account deletion requests, effectively forcing users to retain their accounts even when consumer court grievances are raised.( Despite several emails dropped to them ). Now this is a matter of concern.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "I discovered that it is not possible to delete a Swiggy account once Swiggy Money has been activated"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "the backend support team appears unwilling to process account deletion requests"
+      },
+      {
+        "aspect_name": "Privacy",
+        "sentiment": "Negative",
+        "evidence": "effectively forcing users to retain their accounts even when consumer court grievances are raised"
+      }
+    ],
+    "key_topics": [
+      "account deletion",
+      "unresponsive support",
+      "Swiggy Money",
+      "forced account retention"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "70347970-5409-4023-b0ac-e5c28a3496f3",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "bad experience and third class service items are missing and no support from swiggy customer service",
+    "review_raw": "bad experience and third class service items are missing and no support from swiggy customer service",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "no support from swiggy customer service"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "items are missing"
+      }
+    ],
+    "key_topics": [
+      "missing items",
+      "poor customer support",
+      "bad experience"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "3bbff191-75f5-46db-9dc5-1c23c14b6dbc",
+    "rating": 3,
+    "date": "2026-12-17",
+    "review": "very nice",
+    "review_raw": "very nice",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "b5a4de12-8b23-4645-97a8-eb80abd14d2b",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "making fraud to customer by taking money in advance and not providing the orders",
+    "review_raw": "making fraud to customer by taking money in advance and not providing the orders",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "making fraud to customer by taking money in advance and not providing the orders"
+      }
+    ],
+    "key_topics": [
+      "fraud",
+      "advance payment",
+      "order not delivered"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "c7027203-54f4-4f7a-ba12-d549226a55e8",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "totally useless at the time of winters, no delivery partners are found, waited for 2 hours still",
+    "review_raw": "totally useless at the time of winters, no delivery partners are found, waited for 2 hours still",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "no delivery partners are found, waited for 2 hours still"
+      }
+    ],
+    "key_topics": [
+      "no delivery partners",
+      "long wait time",
+      "winter service"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "65af5b60-b281-4d97-a7cb-2e1828a22f6a",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "bahut achcha aap he",
+    "review_raw": "bahut achcha aap he",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "3e833f71-d506-4d4f-aa7a-17337218d241",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "nice app it has more offers",
+    "review_raw": "nice app it has more offers",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "it has more offers"
+      }
+    ],
+    "key_topics": [
+      "offers",
+      "general praise"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "5a90f513-859c-4d6b-b6f8-ad057f5653d4",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "worst customer support ,Scammers have deal with Restaurant guys and perform cheap tricks",
+    "review_raw": "worst customer support ,Scammers have deal with Restaurant guys and perform cheap tricks",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "worst customer support"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Scammers have deal with Restaurant guys and perform cheap tricks"
+      }
+    ],
+    "key_topics": [
+      "customer support",
+      "scam",
+      "restaurant partner"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "cae85923-0d39-4bf9-a9e2-ec24dd69f0d2",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "naiass",
+    "review_raw": "naiass",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear",
+      "too short"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "40eef6f7-8952-4c16-9cc3-53387968c2b5",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "ghatiya experience. mai 2:30 ghante wait kiya apne order ke liye last me swiggy ne cancel kar diya aur mujhe bhukha hi sone pada. I'll give 0 star",
+    "review_raw": "ghatiya experience. mai 2:30 ghante wait kiya apne order ke liye last me swiggy ne cancel kar diya aur mujhe bhukha hi sone pada. I'll give 0 star",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "mai 2:30 ghante wait kiya apne order ke liye last me swiggy ne cancel kar diya aur mujhe bhukha hi sone pada"
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "order cancelled",
+      "bad experience"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "fbb54658-6998-42ee-b16f-3bc08f96e980",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "their policies are completely against both users and delivery boys. they just focused on profitable business by looting everyone.",
+    "review_raw": "their policies are completely against both users and delivery boys. they just focused on profitable business by looting everyone.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "their policies are completely against both users and delivery boys"
+      }
+    ],
+    "key_topics": [
+      "company policies",
+      "delivery staff treatment",
+      "profit/exploitation"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "828d27b0-c24b-4d2e-b784-48e92f5ee369",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "no helmet , danger riding , not safe to common people",
+    "review_raw": "no helmet , danger riding , not safe to common people",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "no helmet , danger riding , not safe to common people"
+      }
+    ],
+    "key_topics": [
+      "safety",
+      "no helmet",
+      "dangerous riding"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "35f33a77-c877-4059-886c-d5627ddcf14b",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "most time incorrect item send proper Customer support not use zomato app best",
+    "review_raw": "most time incorrect item send proper Customer support not use zomato app best",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "proper Customer support not"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "most time incorrect item send"
+      }
+    ],
+    "key_topics": [
+      "wrong item delivered",
+      "poor customer support",
+      "order accuracy"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "a529e365-7880-4c01-9420-b44abb6082dc",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "poor",
+    "review_raw": "poor",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "general dissatisfaction"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "903fe6c9-0c3a-45b1-8ade-4c2abc50d2db",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "never ever trust this app",
+    "review_raw": "never ever trust this app",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "trust warning",
+      "scam"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "71ff4462-5c7e-4d8a-9911-f6cc9d1918c3",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Swiggy is selling same food too expensive they are increasing the price of same food without any reason so just avoid this app",
+    "review_raw": "Swiggy is selling same food too expensive they are increasing the price of same food without any reason so just avoid this app",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Swiggy is selling same food too expensive they are increasing the price of same food without any reason so just avoid this app"
+      }
+    ],
+    "key_topics": [
+      "high prices",
+      "price increase",
+      "avoid app"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "7f47cb9d-749b-4428-b330-c9927fef19e5",
+    "rating": 5,
+    "date": "2026-12-17",
+    "review": "gyf guys glycolic Sharif shockproof",
+    "review_raw": "gyf guys glycolic Sharif shockproof",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear review",
+      "gibberish text"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "8fa6acdd-c79d-4cb6-9085-368fd759aed0",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Used to be great app earlier but recently the services in terms of timely deliveries, this is utterly disappointing. Mostly because restos don't meet the set ETAs and time keeps extending. Don't even get me started on customer support which have lost the empathies completely. No concern about orders being late, no compensation for last minute resto cancellations. To all customers, be prepared to add 15 mins more than what the app claims initially during order.",
+    "review_raw": "Used to be great app earlier but recently the services in terms of timely deliveries, this is utterly disappointing. Mostly because restos don't meet the set ETAs and time keeps extending. Don't even get me started on customer support which have lost the empathies completely. No concern about orders being late, no compensation for last minute resto cancellations. To all customers, be prepared to add 15 mins more than what the app claims initially during order.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "recently the services in terms of timely deliveries, this is utterly disappointing"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Don't even get me started on customer support which have lost the empathies completely"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "no compensation for last minute resto cancellations"
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "unreliable ETAs",
+      "poor customer support",
+      "no compensation"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "035eea25-4804-4283-8ba1-14261fbf84c4",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "delivering damaged items in instamart and when am raised complaint simply igonred by saying that they can't validate my claim. paid handling charges also for delivery still getting damaged products worst service ever received. don't use instamart and swiggy unless you need poor service",
+    "review_raw": "delivering damaged items in instamart and when am raised complaint simply igonred by saying that they can't validate my claim. paid handling charges also for delivery still getting damaged products worst service ever received. don't use instamart and swiggy unless you need poor service",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "when am raised complaint simply igonred by saying that they can't validate my claim"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "delivering damaged items in instamart"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "paid handling charges also for delivery still getting damaged products worst service ever received"
+      }
+    ],
+    "key_topics": [
+      "damaged items",
+      "complaint ignored",
+      "delivery quality",
+      "handling charges"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "7ce55e85-5019-4f92-afb7-39be6a9dfed0",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Too bad customer support. Refunded less amount and that too without my confirmation. When you can charge platform fee and restaurant charges why not refund a part of it when items are missing. After long started using Swiggy for food, seems like wrong decision. Zomato Rocks!",
+    "review_raw": "Too bad customer support. Refunded less amount and that too without my confirmation. When you can charge platform fee and restaurant charges why not refund a part of it when items are missing. After long started using Swiggy for food, seems like wrong decision. Zomato Rocks!!",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Too bad customer support."
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "Refunded less amount and that too without my confirmation. When you can charge platform fee and restaurant charges why not refund a part of it when items are missing."
+      }
+    ],
+    "key_topics": [
+      "refund",
+      "missing items",
+      "platform fee",
+      "customer support"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "072745ed-2ff5-47c5-99cd-78c47da0f6c2",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "no first order deliver",
+    "review_raw": "no first order deliver",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "no first order deliver"
+      }
+    ],
+    "key_topics": [
+      "order not delivered",
+      "first order",
+      "delivery failure"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "938144f8-5ef9-4bb7-b700-d87965adb376",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "I moved to Mumbai from another city and ordered from Swiggy for the first time, but the delivery boy's behavior was very bad. I’m going to rate Swiggy very poorly because their delivery agents are really mannerless and need to improve. Please pay attention to your delivery staff, make sure they wear uniforms, and teach them how to speak properly.",
+    "review_raw": "I moved to Mumbai from another city and ordered from Swiggy for the first time, but the delivery boy's behavior was very bad. I’m going to rate Swiggy very poorly because their delivery agents are really mannerless and need to improve. Please pay attention to your delivery staff, make sure they wear uniforms, and teach them how to speak properly.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "the delivery boy's behavior was very bad"
+      }
+    ],
+    "key_topics": [
+      "delivery staff behavior",
+      "rude delivery agent",
+      "uniforms"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "710709f6-9dfc-48e5-b710-7d43984ffe86",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "this app does not care about customers. Even though the customer is already complaining. I complained about the order cancel due to it will take time to assign delivery partner as well as location of delivery partner, delivery address and the restorent. but this app is care about restorent and it's comission in the name of wastage of food.😡",
+    "review_raw": "this app does not care about customers. Even though the customer is already complaining. I complained about the order cancel due to it will take time to assign delivery partner as well as location of delivery partner, delivery address and the restorent. but this app is care about restorent and it's comission in the name of wastage of food.😡",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "this app does not care about customers. Even though the customer is already complaining."
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "I complained about the order cancel due to it will take time to assign delivery partner as well as location of delivery partner, delivery address and the restorent."
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "this app is care about restorent and it's comission in the name of wastage of food"
+      }
+    ],
+    "key_topics": [
+      "order cancellation",
+      "delivery partner assignment",
+      "restaurant commission",
+      "ignored complaint"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "4788fa6b-6710-498b-ac70-4a4323f80e97",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "bad service",
+    "review_raw": "bad service",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "bad service"
+      }
+    ],
+    "key_topics": [
+      "bad service"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "65d7fb58-1b5c-4307-877d-506bd9f9c4ae",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "Waited 40 minutes for a burger due to KS Bakers' poor stock management and Swiggy's pathetic cancellation process and customer support. ₹20 in fees for zero service! No burger, no solution, just excuses. I've lost trust and deleted my Swiggy account. Brilliant service!",
+    "review_raw": "Waited 40 minutes for a burger due to KS Bakers' poor stock management and Swiggy's pathetic cancellation process and customer support. ₹20 in fees for zero service! No burger, no solution, just excuses. I've lost trust and deleted my Swiggy account. Brilliant service!",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Swiggy's pathetic cancellation process and customer support"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "₹20 in fees for zero service! No burger, no solution, just excuses."
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "Waited 40 minutes for a burger due to KS Bakers' poor stock management"
+      }
+    ],
+    "key_topics": [
+      "order cancellation",
+      "customer support",
+      "fees",
+      "lost trust"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "bdc3037a-71d9-42f3-a31e-0019721b495a",
+    "rating": 1,
+    "date": "2026-12-17",
+    "review": "App has gone downhill since last few months",
+    "review_raw": "App has gone downhill since last few months",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "App has gone downhill since last few months"
+      }
+    ],
+    "key_topics": [
+      "app quality decline",
+      "regression"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "6ab754c7-8e71-4f6d-aecf-6a2262c9f118",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "on time",
+    "review_raw": "on time",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "timeliness"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "653caa29-1603-414a-8e79-3ed1018ec4c4",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "pathetic service",
+    "review_raw": "pathetic service",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "pathetic service"
+      }
+    ],
+    "key_topics": [
+      "poor service"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "b48c41f0-8b37-4082-afcb-adc91a0ac574",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "worst food delivery app and pathetic customer service",
+    "review_raw": "worst food delivery app and pathetic customer service",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "pathetic customer service"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "worst food delivery app"
+      }
+    ],
+    "key_topics": [
+      "customer service",
+      "food delivery",
+      "app quality"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "eb807548-0516-4bc0-98bd-d7d2bdb63139",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good very good",
+    "review_raw": "good very good",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "review_id": "4a37a45b-0b56-4fcd-aaa8-97c90a2984ff",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good way to order food whenever you are not interested to cook for yourself 😊",
+    "review_raw": "good way to order food whenever you are not interested to cook for yourself 😊",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "good way to order food whenever you are not interested to cook for yourself 😊"
+      }
+    ],
+    "key_topics": [
+      "food ordering",
+      "convenience"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "fdee6144-9992-409e-828f-5b77289f27fb",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "super service",
+    "review_raw": "super service",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Positive",
+        "evidence": "super service"
+      }
+    ],
+    "key_topics": [
+      "service quality"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "637ae663-e280-417a-9308-7f1525d53463",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "too bad service",
+    "review_raw": "too bad service",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "poor service",
+      "general dissatisfaction"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "eb9e50e9-b1a9-49fc-9763-eef9126eadc7",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "tasty 🤤 and",
+    "review_raw": "tasty 🤤 and",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "food quality"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "5a23bec9-a81b-4c1c-932c-8a05aaf3b997",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "⭐⭐⭐⭐⭐ Suki's delivery service is absolutely amazing! The delivery is super fast, and the service is excellent. My order arrived on time, and the delivery partner was very polite and friendly. I am extremely happy with Suki's service. Keep up the great work! Highly recommended! ❤️🚀",
+    "review_raw": "⭐⭐⭐⭐⭐ Suki's delivery service is absolutely amazing! The delivery is super fast, and the service is excellent. My order arrived on time, and the delivery partner was very polite and friendly. I am extremely happy with Suki's service. Keep up the great work! Highly recommended! ❤️🚀",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "The delivery is super fast, and the service is excellent."
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "My order arrived on time, and the delivery partner was very polite and friendly."
+      }
+    ],
+    "key_topics": [
+      "fast delivery",
+      "on-time order",
+      "polite delivery partner"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "a9b2ff78-034e-4e92-bd00-5fc9e0445d49",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "I am not able to login again showing loging using previous account still using same old no.",
+    "review_raw": "I am not able to login again showing loging using previous account still using same old no..",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "I am not able to login again showing loging using previous account still using same old no."
+      }
+    ],
+    "key_topics": [
+      "login failure",
+      "old account number",
+      "account switching"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "971dcec6-0c16-4795-b82a-ad3d92bb97a9",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "fast Karo delevery",
+    "review_raw": "fast Karo delevery",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "fast Karo delevery"
+      }
+    ],
+    "key_topics": [
+      "slow delivery",
+      "delivery speed"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "cdad08eb-4c36-41c8-896e-ba9ead856596",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "valo",
+    "review_raw": "valo",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "ambiguous"
+    ],
+    "confidence": 0.2
+  },
+  {
+    "review_id": "38cc1316-f6e5-40e8-b3ba-2aa45a8312d9",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "nice but the pizza was damage. and coco cola was ultimate nice i give five star ⭐⭐⭐⭐⭐ nice order many order panunga nice very nice the taste was ultimate give more money",
+    "review_raw": "nice but the pizza was damage. and coco cola was ultimate nice i give five star ⭐⭐⭐⭐⭐ nice order many order panunga nice very nice the taste was ultimate give more money",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "coco cola was ultimate nice i give five star ⭐⭐⭐⭐⭐ nice order many order panunga nice very nice the taste was ultimate"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "the pizza was damage"
+      }
+    ],
+    "key_topics": [
+      "damaged item",
+      "food taste",
+      "repeat order"
+    ],
+    "confidence": 0.74
+  },
+  {
+    "review_id": "40f83380-4664-4df7-9e85-aed65ff2fec0",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "helpful",
+    "review_raw": "helpful",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "helpful"
+    ],
+    "confidence": 0.3
+  },
+  {
+    "review_id": "6be0ee3d-5d31-4346-bfc4-9f2cb124bc3c",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "delivery is very bad swiggy",
+    "review_raw": "delivery is very bad swiggy",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "delivery is very bad swiggy"
+      }
+    ],
+    "key_topics": [
+      "delivery quality",
+      "late delivery"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "8caf972a-0ddf-4fbe-94f9-f25b1f2d9dd3",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "60min me order aayga bol 90min kar diye aur phir bolte hai Order cancel kar do pura refund mil jyga.",
+    "review_raw": "60min me order aayga bol 90min kar diye aur phir bolte hai Order cancel kar do pura refund mil jyga....",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "60min me order aayga bol 90min kar diye aur phir bolte hai Order cancel kar do pura refund mil jyga."
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "order cancellation",
+      "refund"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "f3caac0b-c9a1-4873-9b60-38b5a197c58c",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "most beautiful app for food 😋",
+    "review_raw": "most beautiful app for food 😋",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Positive",
+        "evidence": "most beautiful app for food"
+      }
+    ],
+    "key_topics": [
+      "beautiful design",
+      "food app"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "3547adb1-a11e-4b3d-a5d6-9d53a13ac31a",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "Good Taste",
+    "review_raw": "Good Taste",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "vague praise",
+      "taste"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "1986115b-6f89-49ca-9327-64b5ebae7a78",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "it's good platform to get enjoy with quickly dishes",
+    "review_raw": "it's good platform to get enjoy with quickly dishes",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Performance",
+        "sentiment": "Positive",
+        "evidence": "quickly dishes"
+      }
+    ],
+    "key_topics": [
+      "fast service",
+      "enjoyable experience"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "a394756f-2c97-4745-834f-759c43db20d8",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "quickly & healthy depends upon selection of food",
+    "review_raw": "quickly & healthy depends upon selection of food",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "food selection",
+      "healthy food",
+      "delivery speed"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "00c26691-4907-4f0d-a38d-9d11c7f47210",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "has been good 👍🏻",
+    "review_raw": "has been good 👍🏻",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general satisfaction"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "3542fead-5cc9-40e2-b1f8-7d78eb5a3cc0",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "bale nagar bar ate ata caki",
+    "review_raw": "bale nagar bar ate ata caki",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear text",
+      "ambiguous"
+    ],
+    "confidence": 0.2
+  },
+  {
+    "review_id": "b21d60ec-b4e7-46c8-afa4-825b33daa60d",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Worst Customer Support. Shifting To Other Food Delivery Apps.",
+    "review_raw": "Worst Customer Support. Shifting To Other Food Delivery Apps.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Worst Customer Support."
+      }
+    ],
+    "key_topics": [
+      "customer support",
+      "switching to competitor",
+      "food delivery"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "81cab20e-1eb7-4262-ba53-4d9db8a39c88",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "I want to cancel swiggy plus",
+    "review_raw": "I want to cancel swiggy plus",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "I want to cancel swiggy plus"
+      }
+    ],
+    "key_topics": [
+      "subscription cancellation",
+      "swiggy plus",
+      "membership"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "review_id": "1b8a3459-c43f-4033-8ce2-60ffd2112733",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "thank you",
+    "review_raw": "thank you",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "general feedback"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "8043dfad-6004-473a-8c59-46d71e1f2795",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "This is one of the most frustrating issues I've experienced in a food delivery app. When I'm searching for something like shawarma, I need to scroll through the restaurant list from top to bottom to compare ratings, prices and reviews before deciding. However, the app randomly refreshes and takes me back to the home page, forcing me to start all over again. It's extremely annoying and wastes a lot of time. I've never faced this issue with Zomato.",
+    "review_raw": "This is one of the most frustrating issues I've experienced in a food delivery app. When I'm searching for something like shawarma, I need to scroll through the restaurant list from top to bottom to compare ratings, prices and reviews before deciding. However, the app randomly refreshes and takes me back to the home page, forcing me to start all over again. It's extremely annoying and wastes a lot of time. I've never faced this issue with Zomato.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "the app randomly refreshes and takes me back to the home page, forcing me to start all over again"
+      },
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Negative",
+        "evidence": "I need to scroll through the restaurant list from top to bottom to compare ratings, prices and reviews before deciding"
+      },
+      {
+        "aspect_name": "Ease of Use",
+        "sentiment": "Negative",
+        "evidence": "It's extremely annoying and wastes a lot of time."
+      }
+    ],
+    "key_topics": [
+      "app randomly refreshes",
+      "lost browsing position",
+      "restaurant comparison",
+      "competitor comparison"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "6f85ceb9-29d4-4085-a01b-d25cf6beae38",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "very butyfull appp",
+    "review_raw": "very butyfull appp",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Positive",
+        "evidence": "very butyfull appp"
+      }
+    ],
+    "key_topics": [
+      "beautiful design",
+      "appearance"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "review_id": "7134feeb-b0ae-474b-afdb-5d9ed82d0da9",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "ivcf",
+    "review_raw": "ivcf",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear",
+      "no meaningful content"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "facb96fc-9ca1-4f15-93bd-f456abcbc270",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good discounts",
+    "review_raw": "good discounts",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "good discounts"
+      }
+    ],
+    "key_topics": [
+      "discounts",
+      "offers"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "d06eb119-bdcd-4b63-adc5-25c4cee51ecd",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "rate is too much don't buy on Swiggy",
+    "review_raw": "rate is too much don't buy on Swiggy",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "rate is too much don't buy on Swiggy"
+      }
+    ],
+    "key_topics": [
+      "high price",
+      "pricing",
+      "not recommended"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "fdf9a201-5780-4f7a-ab7f-5676980f25ee",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "I have ordered a mini chicken Biryani I am waiting for the delivery agent to arrive and have my dinner. Let's see what will be my experience.",
+    "review_raw": "I have ordered a mini chicken Biryani I am waiting for the delivery agent to arrive and have my dinner. Let's see what will be my experience.",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "food order",
+      "delivery pending"
+    ],
+    "confidence": 0.3
+  },
+  {
+    "review_id": "78bc2cc4-1526-4d92-b551-5ff2bbb7689a",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "awesome",
+    "review_raw": "awesome",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "review_id": "31850a7a-ba1b-4b9a-b774-40075442de32",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Didn't not deliver my order multiple times, when complained waisted my tim saying to wait for delivery. At last order gets canceled. Not clarity whether order will be delivered or not. Again I have order and same thing happening. Again my order is not being delivered neither is it being confirm whether delivery will be done. Now they are again saying refund will be done but last refund also I am yet to receive. Why do this again and again? Every time I order you waste my tim and not deliver food",
+    "review_raw": "Didn't not deliver my order multiple times, when complained waisted my tim saying to wait for delivery. At last order gets canceled. Not clarity whether order will be delivered or not. Again I have order and same thing happening. Again my order is not being delivered neither is it being confirm whether delivery will be done. Now they are again saying refund will be done but last refund also I am yet to receive. Why do this again and again? Every time I order you waste my tim and not deliver food",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "when complained waisted my tim saying to wait for delivery"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Didn't not deliver my order multiple times"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "last refund also I am yet to receive"
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "Again my order is not being delivered neither is it being confirm whether delivery will be done"
+      }
+    ],
+    "key_topics": [
+      "order not delivered",
+      "refund pending",
+      "order cancellation",
+      "poor support response"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "a823a268-0009-4878-97d2-861a9b3bbdf0",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Terrible Terrible Customer Service, and no accountability for the orders you've placed. please be careful. do not trust Swiggy. it is not safe to order from Swiggy.",
+    "review_raw": "Terrible Terrible Customer Service, and no accountability for the orders you've placed. please be careful. do not trust Swiggy. it is not safe to order from Swiggy.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Terrible Terrible Customer Service"
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "no accountability for the orders you've placed"
+      }
+    ],
+    "key_topics": [
+      "poor customer service",
+      "order accountability",
+      "trust/safety warning"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "d318bc15-edba-4a4e-83fa-254069b45f66",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "delevery ke baad batata hu",
+    "review_raw": "delevery ke baad batata hu",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "pending review",
+      "delivery"
+    ],
+    "confidence": 0.15
+  },
+  {
+    "review_id": "d4848e06-4e7b-456e-b2ab-fa508b77cd7c",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "too much GST and charges",
+    "review_raw": "too much GST and charges",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "too much GST and charges"
+      }
+    ],
+    "key_topics": [
+      "extra charges",
+      "GST",
+      "pricing"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "92350db6-b12b-48cb-87e6-0852baddafe4",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "योगिक। ggkggkcgh",
+    "review_raw": "योगिक। ggkggkcgh",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear",
+      "gibberish text"
+    ],
+    "confidence": 0.15
+  },
+  {
+    "review_id": "42dab9f2-b142-4e96-8c75-82895b8b2481",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Very disappointing service! This is the second time my order has been delayed by over an hour. Even at 8:32 PM, it was still undelivered. The delivery partner asked me to contact the company, saying he had other orders to pick up. What about hungry customers who have already paid? No accountability, no proper service. Repeated experiences like this completely destroy customer trust.",
+    "review_raw": "Very disappointing service! This is the second time my order has been delayed by over an hour. Even at 8:32 PM, it was still undelivered. The delivery partner asked me to contact the company, saying he had other orders to pick up. What about hungry customers who have already paid? No accountability, no proper service. Repeated experiences like this completely destroy customer trust.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "This is the second time my order has been delayed by over an hour. Even at 8:32 PM, it was still undelivered."
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "The delivery partner asked me to contact the company, saying he had other orders to pick up. What about hungry customers who have already paid? No accountability, no proper service."
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "no accountability",
+      "customer support",
+      "lost trust"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "14ff87a9-2c67-454f-9a19-b30d1679f59c",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "worst, unable to deliver food on-time 😑",
+    "review_raw": "worst, unable to deliver food on-time 😑",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "unable to deliver food on-time"
+      }
+    ],
+    "key_topics": [
+      "late delivery",
+      "food delivery"
+    ],
+    "confidence": 0.88
+  },
+  {
+    "review_id": "4e6a4f1e-e85d-44d8-8da5-1d5aa97571bf",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "There is a reason why people are moving away from Swiggy to zomato. Unreliable service. when I reached out to their support team for an issue they asked me to select an option to proceed further and the options were never displayed! Then I had to select \"Missing Items\" Option to bypass the non working or buggy \"Order not delivered\" option. Still they took 56 min to resolve my issue! Pathetic!",
+    "review_raw": "There is a reason why people are moving away from Swiggy to zomato. Unreliable service. when I reached out to their support team for an issue they asked me to select an option to proceed further and the options were never displayed! Then I had to select \"Missing Items\" Option to bypass the non working or buggy \"Order not delivered\" option. Still they took 56 min to resolve my issue! Pathetic!",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "Unreliable service."
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "when I reached out to their support team for an issue they asked me to select an option to proceed further and the options were never displayed!"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Still they took 56 min to resolve my issue! Pathetic!"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "non working or buggy \"Order not delivered\" option"
+      }
+    ],
+    "key_topics": [
+      "unreliable service",
+      "support options not displayed",
+      "buggy order not delivered option",
+      "slow issue resolution"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "07b95a4f-1262-4e89-a847-076c65c33b0c",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "very nice, convenient app thanks Swiggy",
+    "review_raw": "very nice, convenient app thanks Swiggy",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Ease of Use",
+        "sentiment": "Positive",
+        "evidence": "very nice, convenient app thanks Swiggy"
+      }
+    ],
+    "key_topics": [
+      "convenience",
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "bc9fb0ef-874a-416b-8ac7-24f07de1f6c6",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "bolt ⚡ delivery excellent Budget friendly",
+    "review_raw": "bolt ⚡ delivery excellent Budget friendly",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "delivery excellent Budget friendly"
+      }
+    ],
+    "key_topics": [
+      "fast delivery",
+      "affordable pricing"
+    ],
+    "confidence": 0.78
+  },
+  {
+    "review_id": "edd341bc-ecc8-4f8f-992d-e55cd5e3e5b8",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Worst customer care support with no resolution. Just eats the people money along with restaurant. Unistall Swiggy and go for zomato or other food apps for best service",
+    "review_raw": "Worst customer care support with no resolution. Just eats the people money along with restaurant. Unistall Swiggy and go for zomato or other food apps for best service",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Worst customer care support with no resolution."
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Just eats the people money along with restaurant."
+      }
+    ],
+    "key_topics": [
+      "poor customer support",
+      "no resolution",
+      "money loss",
+      "switching to competitor"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "41629bc9-3da1-4f5e-808a-6fc2e2ab5e87",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "I am trying to upload photos as proof, but the Swiggy app keeps showing an error. Please help me resolve this issue. My complaint is regarding the inadequate portion size of the Chicken Biryani. Kindly review my complaint and arrange an appropriate refund.",
+    "review_raw": "I am trying to upload photos as proof, but the Swiggy app keeps showing an error. Please help me resolve this issue. My complaint is regarding the inadequate portion size of the Chicken Biryani. Kindly review my complaint and arrange an appropriate refund.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "the Swiggy app keeps showing an error"
+      }
+    ],
+    "key_topics": [
+      "photo upload error",
+      "refund request",
+      "complaint"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "40773f75-4a25-443a-a601-e08eb27f7279",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "This is a good",
+    "review_raw": "This is a good",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "166bc7a9-cea6-4f00-a10d-e32d6d25f11a",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "its always taste amazing",
+    "review_raw": "its always taste amazing",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "its always taste amazing"
+      }
+    ],
+    "key_topics": [
+      "food taste",
+      "quality"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "e8467e88-d5ab-46c8-8153-972cd064f0df",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Swiggy follows Indian Stretchable Time (IST). Never updates the delivery time based on the delays. Always show 10 minutes delivery for food but takes more than 30 minutes at the least.",
+    "review_raw": "Swiggy follows Indian Stretchable Time (IST). Never updates the delivery time based on the delays. Always show 10 minutes delivery for food but takes more than 30 minutes at the least.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "Never updates the delivery time based on the delays"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Always show 10 minutes delivery for food but takes more than 30 minutes at the least."
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "inaccurate delivery time",
+      "ETA not updated"
+    ],
+    "confidence": 0.88
+  },
+  {
+    "review_id": "aa1fa95a-11a7-4924-ada9-bfe73f6f3421",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "charges is very high",
+    "review_raw": "charges is very high",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "charges is very high"
+      }
+    ],
+    "key_topics": [
+      "high charges",
+      "pricing"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "e8fe5404-8dcd-475b-93b2-32adbff2db31",
+    "rating": 2,
+    "date": "2026-12-16",
+    "review": "best aap",
+    "review_raw": "best aap",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "1ac8412d-a8c8-43f9-8f3d-a7ae8d184948",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "in logo Ne aaj ke liye naya dhandha khola Hua Hai order Le Lo aur FIR delivery partner apni location band kar deta hai FIR Samne wala customer bus wait Karta rahata Hai kab order aaega aur order Lekar Aata hi nahin hai",
+    "review_raw": "in logo Ne aaj ke liye naya dhandha khola Hua Hai order Le Lo aur FIR delivery partner apni location band kar deta hai FIR Samne wala customer bus wait Karta rahata Hai kab order aaega aur order Lekar Aata hi nahin hai",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "order Le Lo aur FIR delivery partner apni location band kar deta hai FIR Samne wala customer bus wait Karta rahata Hai kab order aaega aur order Lekar Aata hi nahin hai"
+      }
+    ],
+    "key_topics": [
+      "order not delivered",
+      "delivery partner location off",
+      "customer waiting"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "bb07c645-26e4-406a-8f8d-f94cbadfb277",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "so good",
+    "review_raw": "so good",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "156b620f-f4d2-474a-b165-76921947dfba",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "better",
+    "review_raw": "better",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "vague praise"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "c9a50472-ae6b-4112-9b9a-50ab05452429",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "waw",
+    "review_raw": "waw",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "ambiguous",
+      "no detail"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "3082e97a-3c45-4a72-96c5-96fc8a1119e4",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good offer",
+    "review_raw": "good offer",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "good offer"
+      }
+    ],
+    "key_topics": [
+      "offers",
+      "deals"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "cc300f31-0f86-42be-8af2-f1adbabdf94b",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Swiggy is not delivering the same product and they don't resolve complain showed chilled soft drink and delivered hot.and they are forcing gig worker to deliver forcely. they deducted almost 300 from his salary. it is atrocity and peak exploitation of delivery man.either a buyer or a delivery man suffer.Where will a delivery boy go to seek injustice? enough is enough . Mentioning a picture and committing something about a product and delivering not what mentioned are comes under consumer forum.",
+    "review_raw": "Swiggy is not delivering the same product and they don't resolve complain showed chilled soft drink and delivered hot.and they are forcing gig worker to deliver forcely. they deducted almost 300 from his salary. it is atrocity and peak exploitation of delivery man.either a buyer or a delivery man suffer.Where will a delivery boy go to seek injustice? enough is enough . Mentioning a picture and committing something about a product and delivering not what mentioned are comes under consumer forum.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "Swiggy is not delivering the same product and they don't resolve complain showed chilled soft drink and delivered hot"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "they don't resolve complain"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "they are forcing gig worker to deliver forcely. they deducted almost 300 from his salary. it is atrocity and peak exploitation of delivery man"
+      }
+    ],
+    "key_topics": [
+      "wrong product delivered",
+      "unresolved complaint",
+      "delivery partner penalty",
+      "worker exploitation"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "a06377ff-58fa-4713-a244-537003fe1afd",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "bakwas app h khane ke badle me voucher de rhe h upr se non refundable h. mujhe mere paise vps chiye 😭😭😭 m student hu mere pass itne paise nhi h",
+    "review_raw": "bakwas app h khane ke badle me voucher de rhe h upr se non refundable h... mujhe mere paise vps chiye 😭😭😭 m student hu mere pass itne paise nhi h",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "khane ke badle me voucher de rhe h upr se non refundable h"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "mujhe mere paise vps chiye 😭😭😭 m student hu mere pass itne paise nhi h"
+      }
+    ],
+    "key_topics": [
+      "refund",
+      "voucher instead of food",
+      "non-refundable",
+      "money loss"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "f2974d51-b9ae-4e7c-befc-1bef43671d4e",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "the app shows arrived at location when delivery guy is at restaurant",
+    "review_raw": "the app shows arrived at location when delivery guy is at restaurant",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "the app shows arrived at location when delivery guy is at restaurant"
+      }
+    ],
+    "key_topics": [
+      "delivery status tracking",
+      "inaccurate location",
+      "order tracking"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "b67f00e6-bded-4c23-b38c-cffae7420e2d",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good response",
+    "review_raw": "good response",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "response",
+      "general praise"
+    ],
+    "confidence": 0.4
+  },
+  {
+    "review_id": "9979092d-8839-480f-8504-d103c634dd26",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good food delivery service app",
+    "review_raw": "good food delivery service app",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "good food delivery service app"
+      }
+    ],
+    "key_topics": [
+      "food delivery",
+      "general praise"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "cd1f1aed-2c46-4f9d-bf31-b8c0ea30e696",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good delivery person",
+    "review_raw": "good delivery person",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "good delivery person"
+      }
+    ],
+    "key_topics": [
+      "delivery"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "d57d8d15-7489-43af-b955-7fd48a158b76",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "super late as always but high price",
+    "review_raw": "super late as always but high price",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "super late as always"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "high price"
+      }
+    ],
+    "key_topics": [
+      "late delivery",
+      "high price",
+      "recurring issue"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "5ca161b5-a61a-4b9c-bb76-b66327ad6ff7",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Thankyou for your feedback!",
+    "review_raw": "Thankyou for your feedback!",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "general thanks",
+      "no app detail"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "6795dcf5-60c2-4280-adbf-3e2c75d713e5",
+    "rating": 2,
+    "date": "2026-12-16",
+    "review": "In the world of AI, it is very disheartening to see that Swiggy is relying on text based search. It leads to consistent confusion and repeatedly get lost in exploring through the search results.",
+    "review_raw": "In the world of AI, it is very disheartening to see that Swiggy is relying on text based search. It leads to consistent confusion and repeatedly get lost in exploring through the search results..",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "it is very disheartening to see that Swiggy is relying on text based search"
+      },
+      {
+        "aspect_name": "Ease of Use",
+        "sentiment": "Negative",
+        "evidence": "It leads to consistent confusion and repeatedly get lost in exploring through the search results"
+      }
+    ],
+    "key_topics": [
+      "search functionality",
+      "text-based search",
+      "confusing results",
+      "navigation"
+    ],
+    "confidence": 0.88
+  },
+  {
+    "review_id": "3b5718a2-f3cc-4921-8540-ce18c140a6c9",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "most danger",
+    "review_raw": "most danger",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "vague comment",
+      "safety concern"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "2d0b8866-d3db-431c-8587-cf197f936ba5",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "delivery late",
+    "review_raw": "delivery late",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "delivery late"
+      }
+    ],
+    "key_topics": [
+      "delivery delay"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "57666953-dcd8-41f3-af1d-8d9b2035c52b",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "what's wrong with the service? I'm disappointed. it's my mom's birthday and all ruined thanks to Swiggy. In their help support they literally closed my chat saying that they'll get back via email but no response from your team even though I emailed still no updates yet. I'm uninstalling this app.",
+    "review_raw": "what's wrong with the service? I'm disappointed. it's my mom's birthday and all ruined thanks to Swiggy. In their help support they literally closed my chat saying that they'll get back via email but no response from your team even though I emailed still no updates yet. I'm uninstalling this app.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "In their help support they literally closed my chat saying that they'll get back via email but no response from your team even though I emailed still no updates yet"
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "what's wrong with the service? I'm disappointed. it's my mom's birthday and all ruined thanks to Swiggy"
+      }
+    ],
+    "key_topics": [
+      "failed service",
+      "unresponsive support",
+      "no email reply",
+      "uninstalling app"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "84ba8641-3acd-49b2-8507-2c0806c4d903",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "fast delivery with polite manner",
+    "review_raw": "fast delivery with polite manner",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "fast delivery with polite manner"
+      }
+    ],
+    "key_topics": [
+      "fast delivery",
+      "polite staff"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "71d726a3-dc4d-493a-9a7d-2e71406f317e",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "very less discount",
+    "review_raw": "very less discount",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "very less discount"
+      }
+    ],
+    "key_topics": [
+      "discount",
+      "offers"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "20234aa7-13e8-40b4-9a46-2ddd7946d93f",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "Please improve app ui for dark mode.",
+    "review_raw": "Please improve app ui for dark mode.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Negative",
+        "evidence": "Please improve app ui for dark mode."
+      }
+    ],
+    "key_topics": [
+      "dark mode",
+      "UI improvement"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "review_id": "ffcfbc4d-c05c-4a73-986f-4e14a5faa4c1",
+    "rating": 2,
+    "date": "2026-12-16",
+    "review": "Delivery partners so late not on time food vo kfc waste of money 😑 😒 🤮🤢",
+    "review_raw": "Delivery partners so late not on time food vo kfc waste of money 😑 😒 🤮🤢",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Delivery partners so late not on time food vo kfc waste of money"
+      }
+    ],
+    "key_topics": [
+      "late delivery",
+      "waste of money",
+      "food quality"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "177bbcbc-a8a5-44b2-839d-4bdd9def7332",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "worst app everr",
+    "review_raw": "worst app everr",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "general dissatisfaction",
+      "no specific issue mentioned"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "c025f398-7e5f-425c-887b-9f34758b4207",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "fast delivery",
+    "review_raw": "fast delivery",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "fast delivery"
+      }
+    ],
+    "key_topics": [
+      "fast delivery",
+      "order fulfillment"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "review_id": "577fd0a7-1479-4cde-85c6-dc778ff06b2c",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "very bad roll no taste 🤮",
+    "review_raw": "very bad roll no taste 🤮",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "very bad roll no taste 🤮"
+      }
+    ],
+    "key_topics": [
+      "food quality",
+      "taste",
+      "bad product"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "568cd178-93f5-41df-ab79-5f3986d8e503",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "food was very tasty",
+    "review_raw": "food was very tasty",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "food quality",
+      "taste"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "review_id": "85c4ca29-da67-4bb4-94ce-de93c8505bff",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "very nice app, must download ❤️🧿",
+    "review_raw": "very nice app, must download ❤️🧿",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "recommendation"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "cce23113-5244-4218-841d-2645d840bd17",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Charging an unnecessary ₹18 platform fee on every order alongside ₹15–₹25 extra for basic food packaging is completely unfair. Delivering food in a spill-free container is a basic obligation, not an optional add-on, and even paid memberships do not stop these layered checkout surcharges. Shifting operational costs onto customers through constant extra fees ruins the experience. Will never order again.",
+    "review_raw": "Charging an unnecessary ₹18 platform fee on every order alongside ₹15–₹25 extra for basic food packaging is completely unfair. Delivering food in a spill-free container is a basic obligation, not an optional add-on, and even paid memberships do not stop these layered checkout surcharges. Shifting operational costs onto customers through constant extra fees ruins the experience. Will never order again.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Charging an unnecessary ₹18 platform fee on every order alongside ₹15–₹25 extra for basic food packaging is completely unfair."
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Delivering food in a spill-free container is a basic obligation, not an optional add-on"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "even paid memberships do not stop these layered checkout surcharges"
+      }
+    ],
+    "key_topics": [
+      "platform fee",
+      "packaging charges",
+      "membership benefits",
+      "checkout surcharges"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "990ece61-afd5-4675-bf8b-82c1fc6ec3c1",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "I want to give zero star rating but there's not having an option worst app for food delivery",
+    "review_raw": "I want to give zero star rating but there's not having an option worst app for food delivery",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "worst app for food delivery"
+      }
+    ],
+    "key_topics": [
+      "food delivery",
+      "worst experience",
+      "no zero star option"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "d5f666a8-baaf-4582-8fb5-43d0b729baf0",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "perfect",
+    "review_raw": "perfect",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "review_id": "bde0b2c5-96c6-4df7-82ef-a466c0000407",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "Swiggy best app hai",
+    "review_raw": "Swiggy best app hai",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "app quality"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "56f9cee4-e6bb-478d-8fa1-3a8b3d1cf00f",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "best products",
+    "review_raw": "best products",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "best products"
+      }
+    ],
+    "key_topics": [
+      "product quality"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "review_id": "a8a6f190-cda4-4a57-adfa-9a945002ad97",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "this is the best food delivery app as compared to other delivery app",
+    "review_raw": "this is the best food delivery app as compared to other delivery app",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "this is the best food delivery app as compared to other delivery app"
+      }
+    ],
+    "key_topics": [
+      "food delivery",
+      "app comparison"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "0370d2e1-f991-4f6b-b8ad-cbd678c88913",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "don't buy expiry products given I have today given images but no response customer care please don't bye any foods instamart",
+    "review_raw": "don't buy expiry products given I have today given images but no response customer care please don't bye any foods instamart",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "I have today given images but no response customer care"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "don't buy expiry products given"
+      }
+    ],
+    "key_topics": [
+      "expired products",
+      "no customer care response",
+      "food quality"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "f3daff1c-36c3-4e8b-ac78-709107080744",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "very nice 👍hanaan",
+    "review_raw": "very nice 👍hanaan",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "0ea41202-b24e-453e-811a-057bc89919db",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "order on train food is very bad",
+    "review_raw": "order on train food is very bad",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "order on train food is very bad"
+      }
+    ],
+    "key_topics": [
+      "train food order",
+      "poor service"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "review_id": "870b4793-d3fa-4177-98f4-ef29b727dc45",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "the delivery partner( Karan) Nakodar, Jalandhar pick the order and didn't delivered and didn't pick customer executive calls",
+    "review_raw": "the delivery partner( Karan) Nakodar, Jalandhar pick the order and didn't delivered and didn't pick customer executive calls",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "didn't pick customer executive calls"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "the delivery partner( Karan) Nakodar, Jalandhar pick the order and didn't delivered"
+      }
+    ],
+    "key_topics": [
+      "order not delivered",
+      "unresponsive support",
+      "delivery partner"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "f02a704e-f218-40ed-95dc-563a8702be77",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "fast delivery boy",
+    "review_raw": "fast delivery boy",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "fast delivery boy"
+      }
+    ],
+    "key_topics": [
+      "fast delivery",
+      "delivery staff"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "dd4f27ec-a527-49cc-87d9-e4ffd8f3973e",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "lovely",
+    "review_raw": "lovely",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "44aeb8e7-43e7-4c15-a6ea-cc1dc3ff69a4",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Worst customer care experience. They never resolve your issue.",
+    "review_raw": "Worst customer care experience. They never resolve your issue.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Worst customer care experience. They never resolve your issue."
+      }
+    ],
+    "key_topics": [
+      "customer support",
+      "unresolved issue"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "16610181-08ff-409f-bc89-b145210082cd",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "Love you 💓",
+    "review_raw": "Love you 💓",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "affection for app"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "01506a1c-fbb8-43fd-a80e-b1761810b622",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "excess GST charges",
+    "review_raw": "excess GST charges",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "excess GST charges"
+      }
+    ],
+    "key_topics": [
+      "excess GST charges",
+      "billing",
+      "pricing"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "review_id": "c09525ba-ca5f-4335-8c2a-6e959a261d93",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "support is non existent",
+    "review_raw": "support is non existent",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "support is non existent"
+      }
+    ],
+    "key_topics": [
+      "customer support",
+      "no assistance"
+    ],
+    "confidence": 0.88
+  },
+  {
+    "review_id": "99669a63-88af-44af-957b-35811da44163",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "fasts delivery",
+    "review_raw": "fasts delivery",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "fasts delivery"
+      }
+    ],
+    "key_topics": [
+      "fast delivery",
+      "speed"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "c1845d23-2ef2-4556-8d18-3cac058cfee0",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "no risvi order",
+    "review_raw": "no risvi order",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "no order",
+      "unclear complaint"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "95f0096e-3adb-4675-9838-08335ed9d9bf",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Waiting for Blinkit, Swiggy and Zomato and more to arrive in Soro, Odisha, for more than 6 years, but still no proper support or availability updates. I sincerely hope swiggy takes notice and brings its own food delivery services to Soro. Small towns deserve better choices seriously. Please consider Soro (756045) for expansion. Waiting!",
+    "review_raw": "Waiting for Blinkit, Swiggy and Zomato and more to arrive in Soro, Odisha, for more than 6 years, but still no proper support or availability updates. I sincerely hope swiggy takes notice and brings its own food delivery services to Soro. Small towns deserve better choices seriously. Please consider Soro (756045) for expansion. Waiting!",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "Waiting for Blinkit, Swiggy and Zomato and more to arrive in Soro, Odisha, for more than 6 years"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "but still no proper support or availability updates"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Small towns deserve better choices seriously"
+      }
+    ],
+    "key_topics": [
+      "expansion request",
+      "service availability",
+      "small towns",
+      "no updates"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "review_id": "af255dc4-386a-4146-a84b-7d3fc35f7a4c",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "taking too long to cancel the order",
+    "review_raw": "taking too long to cancel the order",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "taking too long to cancel the order"
+      }
+    ],
+    "key_topics": [
+      "order cancellation",
+      "slow process"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "8758b758-ff06-4660-9878-609c76c01ab8",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "v good",
+    "review_raw": "v good",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "review_id": "a82d6a0c-fd44-43a6-aa2c-98d7af448eb4",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Pricing is very high as per quality. Most of the Ads are SCAM.",
+    "review_raw": "Pricing is very high as per quality. Most of the Ads are SCAM.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Pricing is very high as per quality."
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Most of the Ads are SCAM."
+      }
+    ],
+    "key_topics": [
+      "pricing",
+      "value for money",
+      "scam ads"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "e456a266-d584-4e3f-9c0b-c78fcb4c0554",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good 👍 service",
+    "review_raw": "good 👍 service",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "service quality"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "3c22ddff-0be8-4b26-8b13-ea559e3f27b2",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "nice app so much good service",
+    "review_raw": "nice app so much good service",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "so much good service"
+      }
+    ],
+    "key_topics": [
+      "good service",
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "02ee6f77-376a-46a5-88bf-00c68c826067",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "excellent",
+    "review_raw": "excellent",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.8
+  },
+  {
+    "review_id": "fc3cae1b-4ea6-4a61-bdcc-23a685ecc266",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "best and honest",
+    "review_raw": "best and honest",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "trust"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "581bf5cb-2166-4f24-b405-d51579136634",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "nice job",
+    "review_raw": "nice job",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "review_id": "598f8df4-953e-47ec-bdb6-cccd579eb2df",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Absolutely bad app. I ordered a burger and fries from McDonald's and the pizza from Pizza Hut were completely oily. The oil was dripping all over the burger and the smell was coming from it. The pizza I ordered also smelled a lot. It felt like it had been made for 2 days or something and this is not the first time this has happened to me. It has happened to me before. It is a very bad experience. If you are ordering, be careful.Order by paying",
+    "review_raw": "Absolutely bad app. I ordered a burger and fries from McDonald's and the pizza from Pizza Hut were completely oily. The oil was dripping all over the burger and the smell was coming from it. The pizza I ordered also smelled a lot. It felt like it had been made for 2 days or something and this is not the first time this has happened to me. It has happened to me before. It is a very bad experience. If you are ordering, be careful.Order by paying",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "I ordered a burger and fries from McDonald's and the pizza from Pizza Hut were completely oily."
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "It felt like it had been made for 2 days or something and this is not the first time this has happened to me."
+      }
+    ],
+    "key_topics": [
+      "food quality",
+      "oily/stale food",
+      "repeat issue",
+      "bad experience"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "4bf386dd-44b5-4eb7-95a0-97529888fc65",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "osm",
+    "review_raw": "osm",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear",
+      "no meaningful content"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "d112ad0f-6954-4931-b4ff-d22aadb9ce5f",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "👍🙂 8",
+    "review_raw": "👍🙂 8",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "emoji only"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "efd3577a-033a-4297-9a3d-72d3cd38b404",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "very good product",
+    "review_raw": "very good product",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "very good product"
+      }
+    ],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "29a3029e-3c24-4025-a2e7-32b85a8ec518",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "always late food is not hot we didn't have option that's y ordered",
+    "review_raw": "always late food is not hot we didn't have option that's y ordered",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "always late food is not hot"
+      }
+    ],
+    "key_topics": [
+      "late delivery",
+      "cold food"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "79bad79f-0020-4e72-b29e-23fd949be5ba",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "Super fast, super easy",
+    "review_raw": "Super fast, super easy",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Performance",
+        "sentiment": "Positive",
+        "evidence": "Super fast"
+      },
+      {
+        "aspect_name": "Ease of Use",
+        "sentiment": "Positive",
+        "evidence": "super easy"
+      }
+    ],
+    "key_topics": [
+      "speed",
+      "ease of use"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "f69221e1-eae4-41b5-b199-fe462c2c8e1f",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "excellent service 👍",
+    "review_raw": "excellent service 👍",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "service quality"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "db474fb5-8c90-4c3d-b9b2-17d6c6f8c619",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "dilevery cjarge high",
+    "review_raw": "dilevery cjarge high",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "dilevery cjarge high"
+      }
+    ],
+    "key_topics": [
+      "delivery charge",
+      "high fees"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "20df847f-6f1a-472a-baf3-fc4085634432",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "Bharat Zinzavadiya",
+    "review_raw": "Bharat Zinzavadiya",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "no content"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "ad065d2b-a525-478d-9f6d-993c31c61215",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "where is the order",
+    "review_raw": "where is the order",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "where is the order"
+      }
+    ],
+    "key_topics": [
+      "order status",
+      "delivery delay"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "review_id": "b7b232e9-7c53-45ec-93cf-608d2f6e3ce3",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "no response from swiggy delivery boy",
+    "review_raw": "no response from swiggy delivery boy",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "no response from swiggy delivery boy"
+      }
+    ],
+    "key_topics": [
+      "delivery",
+      "no response",
+      "delivery boy"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "350c1e0b-88a7-451a-8f79-16e2ab92010f",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "cool",
+    "review_raw": "cool",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "6da44653-bd40-4d7f-9266-16df90ab8c76",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "excellent service is",
+    "review_raw": "excellent service is",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "service quality"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "e560796c-7d07-4458-a98b-315a576d5a4d",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "timely delivery",
+    "review_raw": "timely delivery",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "timely delivery"
+      }
+    ],
+    "key_topics": [
+      "delivery",
+      "timeliness"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "ded8e838-6cd5-4744-ae72-68310c712188",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "giog",
+    "review_raw": "giog",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear text"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "e2d1dc14-77b5-4c0e-96ec-27a3132b32d3",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "lul app",
+    "review_raw": "lul app",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear",
+      "too short"
+    ],
+    "confidence": 0.2
+  },
+  {
+    "review_id": "fa2f799a-b2e2-46fc-890d-00a001b50e65",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "my personal best",
+    "review_raw": "my personal best",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "too short"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "e1586951-723d-4625-aaf3-75be083d9724",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "wonderful app mind blowing",
+    "review_raw": "wonderful app mind blowing",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "5bfdebaf-12b7-4428-acc2-b98664917159",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "worst app everytime driver cancels the order",
+    "review_raw": "worst app everytime driver cancels the order",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "everytime driver cancels the order"
+      }
+    ],
+    "key_topics": [
+      "order cancellation",
+      "driver cancels",
+      "worst app"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "50af8444-03d8-4c75-bea5-6549858f921c",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "fast",
+    "review_raw": "fast",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Performance",
+        "sentiment": "Positive",
+        "evidence": "fast"
+      }
+    ],
+    "key_topics": [
+      "speed"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "e49f42d1-3c3f-4c5f-9aac-c86548e1b88f",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "1 egg was missing",
+    "review_raw": "1 egg was missing",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "missing item",
+      "order issue"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "a7c5f0b2-0293-4982-84d0-6ab53e3403ab",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "very taste and good food",
+    "review_raw": "very taste and good food",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "very taste and good food"
+      }
+    ],
+    "key_topics": [
+      "food quality",
+      "taste"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "ea7072d2-3aa2-4bf4-b420-26cbe587309c",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good one",
+    "review_raw": "good one",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "review_id": "804ab2fa-b6bf-483f-9d4c-91c616e4ca04",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "zomato provides more discount. very few times swiggy provides discount.",
+    "review_raw": "zomato provides more discount. very few times swiggy provides discount.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "very few times swiggy provides discount."
+      }
+    ],
+    "key_topics": [
+      "discounts",
+      "offers",
+      "competitor comparison"
+    ],
+    "confidence": 0.7
+  },
+  {
+    "review_id": "06c27cac-4c29-4319-bee1-03b350eb08f9",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "good but payment dilivery charge extra add avsykta se jayda",
+    "review_raw": "good but payment dilivery charge extra add avsykta se jayda",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "payment dilivery charge extra add avsykta se jayda"
+      }
+    ],
+    "key_topics": [
+      "delivery charges",
+      "extra fees",
+      "pricing"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "8221d827-b014-4fb4-b66f-ab622024fe89",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "good delivery",
+    "review_raw": "good delivery",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "good delivery"
+      }
+    ],
+    "key_topics": [
+      "delivery"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "2e432912-f8a2-4aa5-97c9-3013acd17a27",
+    "rating": 3,
+    "date": "2026-12-16",
+    "review": "This App Not.Update Anything",
+    "review_raw": "This App Not.Update Anything",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "This App Not.Update Anything"
+      }
+    ],
+    "key_topics": [
+      "no updates",
+      "stale content"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "101b8dfd-6783-4391-a9db-bef1f03d53ce",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "Swiggy is better than zomato",
+    "review_raw": "Swiggy is better than zomato",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "competitor comparison",
+      "preference"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "review_id": "c417f8cb-37de-4226-b402-4b25302a6000",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "rice bought when I opened it was full of worms, I immediately report it its says sorry for your inconvenience but we cnt replace or return. this app is n0t usefull whn they send you rotten things. they just wnt to make many by packaging there liabilities to us risking ur health.",
+    "review_raw": "rice bought when I opened it was full of worms, I immediately report it its says sorry for your inconvenience but we cnt replace or return. this app is n0t usefull whn they send you rotten things. they just wnt to make many by packaging there liabilities to us risking ur health.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "I immediately report it its says sorry for your inconvenience but we cnt replace or return"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "this app is n0t usefull whn they send you rotten things"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "rice bought when I opened it was full of worms"
+      }
+    ],
+    "key_topics": [
+      "rotten product",
+      "worms in rice",
+      "no return or refund",
+      "health risk"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "6756388d-667f-4b32-b651-f422f8160591",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Let's be honest—this service is a disgrace. The automated system gives customers no real way to sort out complaints or issues. You go to chat, get told an email will come in 5–6 hours, and the complaint is closed right there. Then the email finally arrives, and it just says your ticket was closed without any resolution. That's not support. That's just making problems disappear.",
+    "review_raw": "Let's be honest—this service is a disgrace. The automated system gives customers no real way to sort out complaints or issues. You go to chat, get told an email will come in 5–6 hours, and the complaint is closed right there. Then the email finally arrives, and it just says your ticket was closed without any resolution. That's not support. That's just making problems disappear.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "The automated system gives customers no real way to sort out complaints or issues."
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "it just says your ticket was closed without any resolution. That's not support."
+      }
+    ],
+    "key_topics": [
+      "complaint resolution",
+      "chat support",
+      "ticket closed without resolution",
+      "automated system"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "cbb0452d-b775-46f4-836f-fab4b1a7dde0",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "nasic",
+    "review_raw": "nasic",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "041dda75-246c-4fde-a182-dc3bab1b48ca",
+    "rating": 3,
+    "date": "2026-12-16",
+    "review": "wonder full",
+    "review_raw": "wonder full",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "14d7fe26-e47b-4cc2-8f5d-92bad76e847f",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "it's good",
+    "review_raw": "it's good",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "5f9db66d-fe57-4a6b-9ea1-93c16db3fffe",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Maine ek Biryani mangaya tha ek Biryani mein one piece ka anda Thoda Sa tha",
+    "review_raw": "Maine ek Biryani mangaya tha ek Biryani mein one piece ka anda Thoda Sa tha",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "food quality",
+      "order contents",
+      "missing item"
+    ],
+    "confidence": 0.3
+  },
+  {
+    "review_id": "ae3bb8ba-05d7-4a13-9b47-424c10385021",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "the worst app. don't order anything from here . their help desk will just take feedback for spoilt products, don't give replacement of product or refund. the help desk will keep writing \"I completely understand \" multiple times using a templated message. they have no intention to resolve the customer issue. will just take money for membership promptly but will not help that same customer. use Zomato is so much better.",
+    "review_raw": "the worst app. don't order anything from here . their help desk will just take feedback for spoilt products, don't give replacement of product or refund. the help desk will keep writing \"I completely understand \" multiple times using a templated message. they have no intention to resolve the customer issue. will just take money for membership promptly but will not help that same customer. use Zomato is so much better...",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "their help desk will just take feedback for spoilt products, don't give replacement of product or refund"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "the help desk will keep writing \"I completely understand \" multiple times using a templated message. they have no intention to resolve the customer issue"
+      }
+    ],
+    "key_topics": [
+      "no refund",
+      "no replacement",
+      "templated support replies",
+      "membership charges"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "e74c2050-0287-4944-a905-ebae78118830",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Kulfi items from my delivery was missing and was not able to get it back. Tried contacting customer support but I still didn't get the money or food. They have taken 550 rupees from me.",
+    "review_raw": "Kulfi items from my delivery was missing and was not able to get it back. Tried contacting customer support but I still didn't get the money or food. They have taken 550 rupees from me.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Tried contacting customer support but I still didn't get the money or food"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Kulfi items from my delivery was missing and was not able to get it back"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "They have taken 550 rupees from me"
+      }
+    ],
+    "key_topics": [
+      "missing items",
+      "no refund",
+      "unhelpful support",
+      "delivery issue"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "52140c07-3d33-4b29-ad76-c4e7d4d9feff",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "Good Work",
+    "review_raw": "Good Work",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "bdaa6300-e89c-458f-b394-eec39927a48b",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "If your complain about the quality issue they have audacity to say we cant give you monetary adjustment and Please consider rating the restaurant on Swiggy based on your experience to help the restaurant improve what the hell you mean by this if I am raising a issue its your sole responsibility to consider and flag the restaurant rather than asking the customer to do it not all customers need their refund we solely trust swiggy while placing the order and not the restaurant.",
+    "review_raw": "If your complain about the quality issue they have audacity to say we cant give you monetary adjustment and Please consider rating the restaurant on Swiggy based on your experience to help the restaurant improve what the hell you mean by this if I am raising a issue its your sole responsibility to consider and flag the restaurant rather than asking the customer to do it not all customers need their refund we solely trust swiggy while placing the order and not the restaurant.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "they have audacity to say we cant give you monetary adjustment and Please consider rating the restaurant on Swiggy based on your experience"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "If your complain about the quality issue"
+      }
+    ],
+    "key_topics": [
+      "refund denied",
+      "quality issue",
+      "support response",
+      "complaint handling"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "2a94bf5f-54b2-4f09-b135-2dcfa994aba9",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "cash on delivery is amazing 🤩",
+    "review_raw": "cash on delivery is amazing 🤩",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "cash on delivery is amazing 🤩"
+      }
+    ],
+    "key_topics": [
+      "cash on delivery",
+      "payment option"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "review_id": "b19eebd4-1e3a-4b2f-9fad-617eccc5ce58",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "gudd",
+    "review_raw": "gudd",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "unclear",
+      "no meaningful content"
+    ],
+    "confidence": 0.1
+  },
+  {
+    "review_id": "61d1c349-a641-423e-a834-594bd6d3003b",
+    "rating": 3,
+    "date": "2026-12-16",
+    "review": "accha hai",
+    "review_raw": "accha hai",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "review_id": "cc56cef1-f3d5-4406-a030-842d1dab71be",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "The worst food delivery app I have ever used in my life is to delay orders There is no proper system of delivery Some riders take their time and sometimes restaurant customer support is a waste of time.I don't understand why they are providing their service.if they don't have any proper function to do . how much it takes to send an order near the 5km range.shame on you guys",
+    "review_raw": "The worst food delivery app I have ever used in my life is to delay orders There is no proper system of delivery Some riders take their time and sometimes restaurant customer support is a waste of time..I don't understand why they are providing their service..if they don't have any proper function to do .. how much it takes to send an order near the 5km range...shame on you guys",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "The worst food delivery app I have ever used in my life is to delay orders"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "There is no proper system of delivery Some riders take their time"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "sometimes restaurant customer support is a waste of time"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "if they don't have any proper function to do"
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "rider behaviour",
+      "customer support",
+      "no proper system"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "19455cec-8209-45fa-8002-208b3448a741",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "people of swiggy are only looting customers better to make food by yourself than to order very costly and low grade quality",
+    "review_raw": "people of swiggy are only looting customers better to make food by yourself than to order very costly and low grade quality",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "people of swiggy are only looting customers better to make food by yourself than to order very costly and low grade quality"
+      }
+    ],
+    "key_topics": [
+      "high prices",
+      "food quality",
+      "value for money"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "57129f49-cea8-4ff0-80c3-724c87735f78",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "delivery was never done, earlier solution given was to keep waiting, when one can see delivery partner is not even moving, no compensation offered either. after order cancellation",
+    "review_raw": "delivery was never done, earlier solution given was to keep waiting, when one can see delivery partner is not even moving, no compensation offered either. after order cancellation",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "earlier solution given was to keep waiting, when one can see delivery partner is not even moving, no compensation offered either"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "delivery was never done"
+      }
+    ],
+    "key_topics": [
+      "delivery not done",
+      "no compensation",
+      "order cancellation",
+      "poor support response"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "121fa85a-2e25-4956-b556-d183d837ebf5",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "సూపర్ సేవ్ money",
+    "review_raw": "సూపర్ సేవ్ money",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "సూపర్ సేవ్ money"
+      }
+    ],
+    "key_topics": [
+      "money saving",
+      "savings"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "be9bd653-1174-476d-8311-85b184fee5f2",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Very disappointed with Swiggy's customer service. Every time I complain about receiving stale or unfresh food, they fail to provide any proper resolution or compensation. All they do is ask me to share feedback with the restaurant. Swiggy should take responsibility for food quality and customer satisfaction instead of simply passing the complaint to the restaurant. Really poor customer service!",
+    "review_raw": "Very disappointed with Swiggy's customer service. Every time I complain about receiving stale or unfresh food, they fail to provide any proper resolution or compensation. All they do is ask me to share feedback with the restaurant. Swiggy should take responsibility for food quality and customer satisfaction instead of simply passing the complaint to the restaurant. Really poor customer service!",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Really poor customer service!"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "they fail to provide any proper resolution or compensation"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "receiving stale or unfresh food"
+      }
+    ],
+    "key_topics": [
+      "poor customer service",
+      "stale food quality",
+      "no resolution or compensation",
+      "complaint passed to restaurant"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "83f55ac3-f380-44bf-8e40-9340a2ea1c88",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "jo ok",
+    "review_raw": "jo ok",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "vague",
+      "mediocre"
+    ],
+    "confidence": 0.2
+  },
+  {
+    "review_id": "f57a2154-ddb0-4582-9ad2-26ca672de467",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Breaking up with Swiggy for Ownly by Rapido. Tired of paying a 'platform fee' just to look at menu prices way higher than takeaway. Apparently 'restaurants decide the prices'—cool, and customers decide to hit uninstall. Bye! Don't even think of asking me to email you.",
+    "review_raw": "Breaking up with Swiggy for Ownly by Rapido. Tired of paying a 'platform fee' just to look at menu prices way higher than takeaway. Apparently 'restaurants decide the prices'—cool, and customers decide to hit uninstall. Bye! Don't even think of asking me to email you...",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "Tired of paying a 'platform fee' just to look at menu prices way higher than takeaway"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "customers decide to hit uninstall. Bye!"
+      }
+    ],
+    "key_topics": [
+      "platform fee",
+      "higher menu prices",
+      "uninstalling app",
+      "switching to competitor"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "cb0f4084-a2cb-49bc-8f62-321bdaf8408c",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "I ordered food but received incorrect items. When I contacted Swiggy Support, they said they wouldn't be able to help and that I would have to bear the cost. Even after sending an email to Swiggy, I received the same response.",
+    "review_raw": "I ordered food but received incorrect items. When I contacted Swiggy Support, they said they wouldn't be able to help and that I would have to bear the cost. Even after sending an email to Swiggy, I received the same response.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "When I contacted Swiggy Support, they said they wouldn't be able to help and that I would have to bear the cost"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "I ordered food but received incorrect items"
+      }
+    ],
+    "key_topics": [
+      "wrong order",
+      "unhelpful support",
+      "no resolution",
+      "cost borne by customer"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "aac62f0c-bf08-44ab-aa04-e6ba57af51a2",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "nice test my favorite😍",
+    "review_raw": "nice test my favorite😍",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "favorite app"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "review_id": "5df6cb9b-8da3-4a10-bbb5-36aa9e80c381",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "poor delivery. had to wait 1 hour for order and still didn't get delivered. ended up cancelling and sleeping hungry",
+    "review_raw": "poor delivery. had to wait 1 hour for order and still didn't get delivered. ended up cancelling and sleeping hungry",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "delivery delay",
+      "order cancellation",
+      "late delivery"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "5787c010-eb09-4c62-97ca-5cfc2c66077c",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Worst experience ever! I ordered food from Swiggy and it was totally contaminated. Totally unhygienic and unsafe to eat. I felt sick after eating it. No proper quality check, no responsibility. Customer care also didn't help. Never ordering from Swiggy again. Please don't waste your money and health here. 0 star if possible!",
+    "review_raw": "Worst experience ever! I ordered food from Swiggy and it was totally contaminated. Totally unhygienic and unsafe to eat. I felt sick after eating it. No proper quality check, no responsibility. Customer care also didn't help. Never ordering from Swiggy again. Please don't waste your money and health here. 0 star if possible!",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "I ordered food from Swiggy and it was totally contaminated. Totally unhygienic and unsafe to eat. I felt sick after eating it."
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Customer care also didn't help."
+      }
+    ],
+    "key_topics": [
+      "food contamination",
+      "hygiene",
+      "quality check",
+      "poor customer support"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "review_id": "cda2565c-4fbe-4db7-b11c-36eda9d31649",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "massst",
+    "review_raw": "massst",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "slang"
+    ],
+    "confidence": 0.5
+  },
+  {
+    "review_id": "c947fe35-39c6-4c42-92db-c30e64fbe23f",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "login problem my account is not login",
+    "review_raw": "login problem my account is not login",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "login problem my account is not login"
+      }
+    ],
+    "key_topics": [
+      "login issue",
+      "account access"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "1632368e-ac2f-4e8a-b3ea-362316efe361",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "It a very amazing aaps for every foodie's",
+    "review_raw": "It a very amazing aaps for every foodie's",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "food app"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "b4155f91-3fb4-40e9-a2c0-bcfbfdc19668",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "nice ap",
+    "review_raw": "nice ap",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "136d5c65-f995-42c3-bc4e-8916a73d1242",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "worest service",
+    "review_raw": "worest service",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "worest service"
+      }
+    ],
+    "key_topics": [
+      "poor service"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "review_id": "14d9bfcb-cf77-467e-b48b-660acf4c7af2",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "Just uninstalled Swiggy after using it since launch,Swiggy POP was a life saver back then.But now it seems like outright scamming.In past 30 days,5-6 times my order gets picked up,drivers either don't move or magically teleport to my location/non-drivable areas.Possibly fake GPS/emulators.After 2hrs of harassment and Customer care questioning my IQ,all I get is a refund.If a Developer sees this,please catch these anomalies.Imagine the older generation dealing with this.",
+    "review_raw": "Just uninstalled Swiggy after using it since launch,Swiggy POP was a life saver back then.But now it seems like outright scamming.In past 30 days,5-6 times my order gets picked up,drivers either don't move or magically teleport to my location/non-drivable areas.Possibly fake GPS/emulators.After 2hrs of harassment and Customer care questioning my IQ,all I get is a refund.If a Developer sees this,please catch these anomalies.Imagine the older generation dealing with this.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "In past 30 days,5-6 times my order gets picked up,drivers either don't move or magically teleport to my location/non-drivable areas.Possibly fake GPS/emulators."
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "After 2hrs of harassment and Customer care questioning my IQ,all I get is a refund."
+      },
+      {
+        "aspect_name": "Ease of Use",
+        "sentiment": "Negative",
+        "evidence": "Imagine the older generation dealing with this."
+      }
+    ],
+    "key_topics": [
+      "order tracking",
+      "fake GPS",
+      "refund",
+      "customer care"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "1e79e392-2020-4f60-a018-734d36067659",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "very poor customer service, 0/10 no customer satisfaction,no proper solution at all",
+    "review_raw": "very poor customer service, 0/10 no customer satisfaction,no proper solution at all",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "very poor customer service, 0/10 no customer satisfaction,no proper solution at all"
+      }
+    ],
+    "key_topics": [
+      "poor customer service",
+      "no resolution",
+      "unresolved issue"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "53e0d88c-d5fb-4918-a2d2-39b7f60089d9",
+    "rating": 4,
+    "date": "2026-12-16",
+    "review": "jaldi",
+    "review_raw": "jaldi",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "ambiguous",
+      "single word"
+    ],
+    "confidence": 0.2
+  },
+  {
+    "review_id": "b66e2512-0a6d-43cf-a849-12889db16cfa",
+    "rating": 2,
+    "date": "2026-12-16",
+    "review": "cod order karna pa bohot late order ata h",
+    "review_raw": "cod order karna pa bohot late order ata h",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "cod order karna pa bohot late order ata h"
+      }
+    ],
+    "key_topics": [
+      "late delivery",
+      "COD order"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "review_id": "dda70113-a3b0-4c17-a886-7e2efb1504f3",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "their customer support was terrific. Never use this app because they are not take serious about customer issues & inconvenience. I ordered 3 items in Instamart, but I get only two items, they are not responding and the automatic chatbot was rejected my claim. there is no call support.",
+    "review_raw": "their customer support was terrific. Never use this app because they are not take serious about customer issues & inconvenience. I ordered 3 items in Instamart, but I get only two items, they are not responding and the automatic chatbot was rejected my claim. there is no call support.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "they are not responding and the automatic chatbot was rejected my claim. there is no call support."
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "I ordered 3 items in Instamart, but I get only two items"
+      }
+    ],
+    "key_topics": [
+      "missing items",
+      "chatbot claim rejected",
+      "no call support",
+      "unresponsive support"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "833403d0-bdc3-4aaf-b21c-7608c5ef6e0f",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "actually whenever we will order we will get some coupons to play but now a days restaurant people keeping rs 100 item rs 200 and they will give offer in that even we can't able to apply coupon also wah they are playing with us and swiggy people not doing anything why we have to order from swiggy even we can't able to apply coupon also",
+    "review_raw": "actually whenever we will order we will get some coupons to play but now a days restaurant people keeping rs 100 item rs 200 and they will give offer in that even we can't able to apply coupon also wah they are playing with us and swiggy people not doing anything why we have to order from swiggy even we can't able to apply coupon also",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "even we can't able to apply coupon also wah they are playing with us"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "swiggy people not doing anything why we have to order from swiggy"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "restaurant people keeping rs 100 item rs 200 and they will give offer in that"
+      }
+    ],
+    "key_topics": [
+      "coupon not applicable",
+      "inflated prices",
+      "offers",
+      "no action from support"
+    ],
+    "confidence": 0.88
+  },
+  {
+    "review_id": "afb41fe6-80ae-4f94-8500-5031a2fb0733",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "hey swiggy, can you close you customer service. its useless no issues addressing. simply cancelling order without my knowledge. worst of worst service i have seen in current tech world. if anyone in swiggy has real bondness. connect with me and address issues. else just accept it you are failed service. and your support mail id also waste. i am followed up 1 day. nothing addressed. if any one has stuff to solve mail me. dont put normal follow mesaage.",
+    "review_raw": "hey swiggy, can you close you customer service. its useless no issues addressing. simply cancelling order without my knowledge. worst of worst service i have seen in current tech world. if anyone in swiggy has real bondness. connect with me and address issues. else just accept it you are failed service. and your support mail id also waste. i am followed up 1 day. nothing addressed. if any one has stuff to solve mail me. dont put normal follow mesaage.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "can you close you customer service. its useless no issues addressing"
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "and your support mail id also waste. i am followed up 1 day. nothing addressed."
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "simply cancelling order without my knowledge. worst of worst service i have seen in current tech world."
+      }
+    ],
+    "key_topics": [
+      "order cancellation",
+      "unresponsive support",
+      "email follow-up",
+      "poor service"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "aac3f365-75fa-4842-b317-af8ac22b52a6",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "waste",
+    "review_raw": "waste",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "useless app",
+      "waste of time"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "1d607079-d3bc-479c-9d05-646064ae78a5",
+    "rating": 1,
+    "date": "2026-12-16",
+    "review": "never use full",
+    "review_raw": "never use full",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "discourages use",
+      "vague complaint"
+    ],
+    "confidence": 0.4
+  },
+  {
+    "review_id": "874dd91e-762a-450a-9316-9986de909ebd",
+    "rating": 5,
+    "date": "2026-12-16",
+    "review": "crazy",
+    "review_raw": "crazy",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "ambiguous"
+    ],
+    "confidence": 0.2
+  },
+  {
+    "review_id": "7fafa3ba-7fdf-4290-ab1f-8a791bea64d1",
+    "rating": 5,
+    "date": "2026-12-15",
+    "review": "it's good 🤭😊 and beautiful",
+    "review_raw": "it's good 🤭😊 and beautiful",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Positive",
+        "evidence": "beautiful"
+      }
+    ],
+    "key_topics": [
+      "general praise",
+      "appearance"
+    ],
+    "confidence": 0.75
+  },
+  {
+    "review_id": "1199cc9c-f65f-49f6-8eb5-de7b2132850b",
+    "rating": 5,
+    "date": "2026-12-15",
+    "review": "very good app it useful for me",
+    "review_raw": "very good app it useful for me",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "it useful for me"
+      }
+    ],
+    "key_topics": [
+      "usefulness",
+      "general praise"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "636152d3-cd89-4854-b5f9-38b2a2b28c17",
+    "rating": 5,
+    "date": "2026-12-15",
+    "review": "good food",
+    "review_raw": "good food",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "food quality"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "41521c6b-ac54-432b-bb72-ebe2c4092529",
+    "rating": 5,
+    "date": "2026-12-15",
+    "review": "original app",
+    "review_raw": "original app",
+    "overall_sentiment": "Neutral",
+    "aspects": [],
+    "key_topics": [
+      "authenticity"
+    ],
+    "confidence": 0.25
+  },
+  {
+    "review_id": "8311dc7b-11ae-4a84-ae5e-0df7a5ffbe67",
+    "rating": 1,
+    "date": "2026-12-15",
+    "review": "why charging handling fees?",
+    "review_raw": "why charging handling fees??",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "why charging handling fees?"
+      }
+    ],
+    "key_topics": [
+      "handling fees",
+      "extra charges"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "e6e8f285-ed40-447b-b2d4-c1efebfc9d53",
+    "rating": 2,
+    "date": "2026-12-15",
+    "review": "The instamart was really good because they resolved your issue but the swiggy food delivery app is very bad. They will advertise that the food will be delivered in 10 to 15 minutes or 20 minutes but then sometimes it takes more than 50 minutes and the order gets cold and the food experience will get ruined and they will not offer any type of compensation even if we mail them on the gmail they will directly reject by saying that this is not a issue will not provide compensation.",
+    "review_raw": "The instamart was really good because they resolved your issue but the swiggy food delivery app is very bad. They will advertise that the food will be delivered in 10 to 15 minutes or 20 minutes but then sometimes it takes more than 50 minutes and the order gets cold and the food experience will get ruined and they will not offer any type of compensation even if we mail them on the gmail they will directly reject by saying that this is not a issue will not provide compensation.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "they will not offer any type of compensation even if we mail them on the gmail they will directly reject by saying that this is not a issue will not provide compensation"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "They will advertise that the food will be delivered in 10 to 15 minutes or 20 minutes but then sometimes it takes more than 50 minutes and the order gets cold and the food experience will get ruined"
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "no compensation",
+      "cold food",
+      "support rejection"
+    ],
+    "confidence": 0.85
+  },
+  {
+    "review_id": "b37730cb-5871-48c9-80fd-1ba77a9212e2",
+    "rating": 1,
+    "date": "2026-12-15",
+    "review": "went down the drain. everything is a bot. can't resolve something as simple as 'order not delivered'. a food delivery app without a mechanism to initiate refund in case of no delivery. utterly useless. Also, if you subscribe to Black to talk to a bot that you can talk to without it to get the same disappointment, you are a moron",
+    "review_raw": "went down the drain. everything is a bot. can't resolve something as simple as 'order not delivered'. a food delivery app without a mechanism to initiate refund in case of no delivery. utterly useless. Also, if you subscribe to Black to talk to a bot that you can talk to without it to get the same disappointment, you are a moron",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "everything is a bot. can't resolve something as simple as 'order not delivered'"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Negative",
+        "evidence": "a food delivery app without a mechanism to initiate refund in case of no delivery"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "went down the drain"
+      }
+    ],
+    "key_topics": [
+      "no refund option",
+      "bot support",
+      "order not delivered",
+      "unresolved complaint"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "4853bd1f-59d5-46b8-9318-ccffdede70bd",
+    "rating": 1,
+    "date": "2026-12-15",
+    "review": "Everytime i order from instamart i get rotten food plus the charges are so high.",
+    "review_raw": "Everytime i order from instamart i get rotten food plus the charges are so high...",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "Everytime i order from instamart i get rotten food plus the charges are so high."
+      }
+    ],
+    "key_topics": [
+      "rotten food",
+      "high charges",
+      "order quality"
+    ],
+    "confidence": 0.92
+  },
+  {
+    "review_id": "e0fe929c-f723-439a-803a-420dda9a6299",
+    "rating": 5,
+    "date": "2026-12-15",
+    "review": "good and fast service",
+    "review_raw": "good and fast service",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Performance",
+        "sentiment": "Positive",
+        "evidence": "fast service"
+      }
+    ],
+    "key_topics": [
+      "speed",
+      "general praise"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "review_id": "51b673cf-5929-4418-9802-04f07928338f",
+    "rating": 3,
+    "date": "2026-12-15",
+    "review": "very legit oder",
+    "review_raw": "very legit oder",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "very legit oder"
+      }
+    ],
+    "key_topics": [
+      "legit order",
+      "order placed"
+    ],
+    "confidence": 0.6
+  },
+  {
+    "review_id": "44f8c8f8-c736-44b8-a38e-4d73ebadab97",
+    "rating": 5,
+    "date": "2026-12-15",
+    "review": "thankyou for great offers nd smooth delivery.",
+    "review_raw": "thankyou for great offers nd smooth delivery.",
+    "overall_sentiment": "Positive",
+    "aspects": [
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "thankyou for great offers"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Positive",
+        "evidence": "smooth delivery"
+      }
+    ],
+    "key_topics": [
+      "offers",
+      "delivery"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "85e17c3e-e293-4fcb-8543-d1365ea28a76",
+    "rating": 1,
+    "date": "2026-12-15",
+    "review": "The orders are always delayed and on top of it it'll be batched with other orders most of the time which eventually delays the order and the customers need to stay hungry. Customer support is of no use, rather than empathising customers' concerns, they only use AI Bot or pre-installed canned responses. Very poor in communication and unprofessional.",
+    "review_raw": "The orders are always delayed and on top of it it'll be batched with other orders most of the time which eventually delays the order and the customers need to stay hungry. Customer support is of no use, rather than empathising customers' concerns, they only use AI Bot or pre-installed canned responses. Very poor in communication and unprofessional.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "The orders are always delayed and on top of it it'll be batched with other orders most of the time which eventually delays the order and the customers need to stay hungry."
+      },
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "Customer support is of no use, rather than empathising customers' concerns, they only use AI Bot or pre-installed canned responses."
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "order batching",
+      "unhelpful support",
+      "canned responses"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "4e18712d-7053-45a0-8de8-defc712a9e9e",
+    "rating": 4,
+    "date": "2026-12-15",
+    "review": "good one try it one time",
+    "review_raw": "good one try it one time",
+    "overall_sentiment": "Positive",
+    "aspects": [],
+    "key_topics": [
+      "general praise",
+      "recommendation"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "review_id": "c2dac0b8-3006-46c1-9b4b-f7e1dfeec030",
+    "rating": 1,
+    "date": "2026-12-15",
+    "review": "worst delivery app in India .",
+    "review_raw": "worst delivery app in India .",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "worst delivery app in India ."
+      }
+    ],
+    "key_topics": [
+      "general complaint",
+      "app quality",
+      "delivery"
+    ],
+    "confidence": 0.9
+  },
+  {
+    "review_id": "3948be74-95d4-465e-bdaa-e57938eabdf5",
+    "rating": 1,
+    "date": "2026-12-15",
+    "review": "not good not good. worst food delivery i have ever seen. they always delivered food late. not a single day i received on time. if i have option to give him 0 star i will give this app. zomato is far better then this.",
+    "review_raw": "not good not good. worst food delivery i have ever seen. they always delivered food late. not a single day i received on time. if i have option to give him 0 star i will give this app. zomato is far better then this.",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "worst food delivery i have ever seen. they always delivered food late. not a single day i received on time."
+      }
+    ],
+    "key_topics": [
+      "late delivery",
+      "delivery delay",
+      "competitor comparison",
+      "low rating"
+    ],
+    "confidence": 0.95
+  },
+  {
+    "review_id": "79d17624-8888-4d68-bb6a-9f37e3e86b16",
+    "rating": 1,
+    "date": "2026-12-15",
+    "review": "bekar",
+    "review_raw": "bekar",
+    "overall_sentiment": "Negative",
+    "aspects": [],
+    "key_topics": [
+      "general dissatisfaction",
+      "no specific issue"
+    ],
+    "confidence": 0.65
+  },
+  {
+    "review_id": "3d68c54f-07e6-452c-9d82-ca3578476d66",
+    "rating": 1,
+    "date": "2026-12-15",
+    "review": "they sent me spoilled food and told to accept the order they cant do anything about it",
+    "review_raw": "they sent me spoilled food and told to accept the order they cant do anything about it",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Customer Support",
+        "sentiment": "Negative",
+        "evidence": "they cant do anything about it"
+      },
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "they sent me spoilled food and told to accept the order"
+      }
+    ],
+    "key_topics": [
+      "spoiled food",
+      "no resolution",
+      "poor support",
+      "order quality"
+    ],
+    "confidence": 0.93
+  },
+  {
+    "review_id": "eb6217f3-7a21-4691-a0da-573d1d4e5ea2",
+    "rating": 2,
+    "date": "2026-12-15",
+    "review": "the app has now made a fashion of delaying the orders i waited for over an hour for the order the app shows 30 mins the delivery agents just take 4-5 orders simultaneously and roam around like that. the whole taste is ruined and cold food is delivered. and after this we are expected to be patient with the agents and pay the platform fee? ridiculous",
+    "review_raw": "the app has now made a fashion of delaying the orders i waited for over an hour for the order the app shows 30 mins the delivery agents just take 4-5 orders simultaneously and roam around like that... the whole taste is ruined and cold food is delivered. and after this we are expected to be patient with the agents and pay the platform fee? ridiculous",
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "Other",
+        "sentiment": "Negative",
+        "evidence": "the app has now made a fashion of delaying the orders i waited for over an hour for the order the app shows 30 mins"
+      }
+    ],
+    "key_topics": [
+      "delivery delay",
+      "cold food",
+      "platform fee",
+      "misleading delivery time"
+    ],
+    "confidence": 0.95
+  }
+]

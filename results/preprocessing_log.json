@@ -1,0 +1,21 @@
+{
+  "input_rows": 500,
+  "after_drop_missing": 500,
+  "after_text_cleaning_nonempty": 500,
+  "after_min_length_3": 474,
+  "exact_duplicates_removed": 159,
+  "near_duplicates_removed": 26,
+  "output_rows": 289,
+  "rating_distribution": {
+    "1": 133,
+    "2": 7,
+    "3": 5,
+    "4": 17,
+    "5": 127
+  },
+  "notes": [
+    "emoji kept (sentiment signal)",
+    "spelling fixes: small map only; LLM prompt handles residual typos/Hinglish",
+    "near-dedupe key = lowercase alphanumeric"
+  ]
+}

@@ -1,0 +1,851 @@
+{
+  "total_reviews": 289,
+  "valid_reviews": 289,
+  "llm_errors": 0,
+  "overall_sentiment": {
+    "Negative": 134,
+    "Positive": 116,
+    "Neutral": 39
+  },
+  "aspects": {
+    "User Interface": {
+      "mentioned": 7,
+      "Positive": 5,
+      "Negative": 2,
+      "Neutral": 0,
+      "net": 3,
+      "top_negative_evidence": [
+        {
+          "review_id": "8043dfad-6004-473a-8c59-46d71e1f2795",
+          "evidence": "I need to scroll through the restaurant list from top to bottom to compare ratings, prices and reviews before deciding"
+        },
+        {
+          "review_id": "20234aa7-13e8-40b4-9a46-2ddd7946d93f",
+          "evidence": "Please improve app ui for dark mode."
+        }
+      ],
+      "top_positive_evidence": [
+        {
+          "review_id": "04f21803-3e47-421a-a6a3-75df1e97493f",
+          "evidence": "super cute"
+        },
+        {
+          "review_id": "dedf7b2f-b807-43c6-8716-3eef76a7665d",
+          "evidence": "specially accessibility"
+        },
+        {
+          "review_id": "f3caac0b-c9a1-4873-9b60-38b5a197c58c",
+          "evidence": "most beautiful app for food"
+        }
+      ]
+    },
+    "Performance": {
+      "mentioned": 6,
+      "Positive": 6,
+      "Negative": 0,
+      "Neutral": 0,
+      "net": 6,
+      "top_negative_evidence": [],
+      "top_positive_evidence": [
+        {
+          "review_id": "d12c975e-bde6-4f10-94c1-5fb69e206f4e",
+          "evidence": "very fast 😁"
+        },
+        {
+          "review_id": "ae4ccfc6-e403-44e7-9912-10e1166ea7fa",
+          "evidence": "very prompt service"
+        },
+        {
+          "review_id": "1986115b-6f89-49ca-9327-64b5ebae7a78",
+          "evidence": "quickly dishes"
+        }
+      ]
+    },
+    "Features": {
+      "mentioned": 39,
+      "Positive": 16,
+      "Negative": 23,
+      "Neutral": 0,
+      "net": -7,
+      "top_negative_evidence": [
+        {
+          "review_id": "e9f61614-2dae-419f-aff1-321e5260a20d",
+          "evidence": "Either it doesn't accept COD or the offers I HAVE are not available"
+        },
+        {
+          "review_id": "99de1926-3dd4-4b53-83cc-f8695ee68ca9",
+          "evidence": "The estimated delivery time is useless"
+        },
+        {
+          "review_id": "f6ae4d8f-623f-48c2-8abb-c4c08306fa35",
+          "evidence": "one day I am add a burger 🍔 on my card it's cost is 9 ruppee but when I am paying so the amount increege 89 rupee"
+        },
+        {
+          "review_id": "d394431f-a6ef-4b3f-82ef-c4869480618e",
+          "evidence": "not in My area"
+        },
+        {
+          "review_id": "b4a466cc-dc54-455b-970d-92428a415264",
+          "evidence": "these item is not eligible for return please don't order from this app"
+        }
+      ],
+      "top_positive_evidence": [
+        {
+          "review_id": "825bf79b-2271-45cb-99ce-163127a604f8",
+          "evidence": "delivery in village that good point"
+        },
+        {
+          "review_id": "a6047af8-c02f-4536-b238-87964e011065",
+          "evidence": "best offer my life"
+        },
+        {
+          "review_id": "041d10d1-d2ca-4c16-89db-5cf5ac2621e6",
+          "evidence": "best experience of ordering food"
+        }
+      ]
+    },
+    "Ease of Use": {
+      "mentioned": 7,
+      "Positive": 4,
+      "Negative": 3,
+      "Neutral": 0,
+      "net": 1,
+      "top_negative_evidence": [
+        {
+          "review_id": "8043dfad-6004-473a-8c59-46d71e1f2795",
+          "evidence": "It's extremely annoying and wastes a lot of time."
+        },
+        {
+          "review_id": "6795dcf5-60c2-4280-adbf-3e2c75d713e5",
+          "evidence": "It leads to consistent confusion and repeatedly get lost in exploring through the search results"
+        },
+        {
+          "review_id": "14d9bfcb-cf77-467e-b48b-660acf4c7af2",
+          "evidence": "Imagine the older generation dealing with this."
+        }
+      ],
+      "top_positive_evidence": [
+        {
+          "review_id": "041d10d1-d2ca-4c16-89db-5cf5ac2621e6",
+          "evidence": "easy and best experience of ordering food"
+        },
+        {
+          "review_id": "dedf7b2f-b807-43c6-8716-3eef76a7665d",
+          "evidence": "this app is very good for the senior citizens"
+        },
+        {
+          "review_id": "07b95a4f-1262-4e89-a847-076c65c33b0c",
+          "evidence": "very nice, convenient app thanks Swiggy"
+        }
+      ]
+    },
+    "Reliability": {
+      "mentioned": 23,
+      "Positive": 0,
+      "Negative": 23,
+      "Neutral": 0,
+      "net": -23,
+      "top_negative_evidence": [
+        {
+          "review_id": "e9f61614-2dae-419f-aff1-321e5260a20d",
+          "evidence": "And tell me why is something always wrong with Instamart when I'm trying to order?"
+        },
+        {
+          "review_id": "61c43ec7-6e41-4594-bbdd-e2735b966117",
+          "evidence": "I haven't even received or eaten the food"
+        },
+        {
+          "review_id": "370fd826-ffe3-4968-ba89-71d1ea7ac278",
+          "evidence": "delivery partner not updated"
+        },
+        {
+          "review_id": "5e15c475-5db2-4449-bc0e-4ea08872a94f",
+          "evidence": "You cannot simply keep people's money without providing the service."
+        },
+        {
+          "review_id": "6368fd14-4304-4292-919c-ecd4a8cef54b",
+          "evidence": "Worst food delivery service."
+        }
+      ],
+      "top_positive_evidence": []
+    },
+    "Privacy": {
+      "mentioned": 1,
+      "Positive": 0,
+      "Negative": 1,
+      "Neutral": 0,
+      "net": -1,
+      "top_negative_evidence": [
+        {
+          "review_id": "146eea20-1b8c-4be3-911e-6709fc917529",
+          "evidence": "effectively forcing users to retain their accounts even when consumer court grievances are raised"
+        }
+      ],
+      "top_positive_evidence": []
+    },
+    "Customer Support": {
+      "mentioned": 63,
+      "Positive": 2,
+      "Negative": 61,
+      "Neutral": 0,
+      "net": -59,
+      "top_negative_evidence": [
+        {
+          "review_id": "2acdb24b-d7c8-45c2-af17-176f6f171a77",
+          "evidence": "swiggy refused to give me a refund"
+        },
+        {
+          "review_id": "953d6c3a-904f-4cbc-8b73-c9e55d708835",
+          "evidence": "committed to refund but not given after canceled"
+        },
+        {
+          "review_id": "61c43ec7-6e41-4594-bbdd-e2735b966117",
+          "evidence": "Please explain why I'm being charged for an order I never received."
+        },
+        {
+          "review_id": "6a994163-871c-4db6-ad82-4eea271f478a",
+          "evidence": "worst service"
+        },
+        {
+          "review_id": "7422197f-00ef-4cde-bc6a-7ae56119ef2d",
+          "evidence": "I want to talk to Swiggy customer care for support and refund but they didn't have call service. Swiggy connecting me with mail agents to solve however they know only how to send mail not How to resolve the issue."
+        }
+      ],
+      "top_positive_evidence": [
+        {
+          "review_id": "74198abf-3110-477e-8880-23638523caa5",
+          "evidence": "Good Service with Good support"
+        },
+        {
+          "review_id": "fdee6144-9992-409e-828f-5b77289f27fb",
+          "evidence": "super service"
+        }
+      ]
+    },
+    "Other": {
+      "mentioned": 126,
+      "Positive": 22,
+      "Negative": 104,
+      "Neutral": 0,
+      "net": -82,
+      "top_negative_evidence": [
+        {
+          "review_id": "e9f61614-2dae-419f-aff1-321e5260a20d",
+          "evidence": "Tons of unnecessary extra charges. \"Late night fees\", \"Small cart fees\""
+        },
+        {
+          "review_id": "2acdb24b-d7c8-45c2-af17-176f6f171a77",
+          "evidence": "I ordered smoked chicken with mustard from this one restaurant and I got some sandwich type thing and it was some left overs smelled sooo bad"
+        },
+        {
+          "review_id": "61c43ec7-6e41-4594-bbdd-e2735b966117",
+          "evidence": "why should I pay a cancellation fee of ₹230?"
+        },
+        {
+          "review_id": "61c43ec7-6e41-4594-bbdd-e2735b966117",
+          "evidence": "now you're forcing me to pay a penalty on my next order"
+        },
+        {
+          "review_id": "99de1926-3dd4-4b53-83cc-f8695ee68ca9",
+          "evidence": "deliveries never arrive on time"
+        }
+      ],
+      "top_positive_evidence": [
+        {
+          "review_id": "f9ffd34e-11ab-4d2c-a33b-207cf5e9d3bf",
+          "evidence": "veri testy food"
+        },
+        {
+          "review_id": "48f67851-ba8c-42e1-a5f7-379080b788c8",
+          "evidence": "nice service"
+        },
+        {
+          "review_id": "d9e39a4f-bf81-4d09-98da-6883eee250f2",
+          "evidence": "Excellent Services"
+        }
+      ]
+    }
+  },
+  "strengths": [
+    "Performance",
+    "User Interface",
+    "Ease of Use"
+  ],
+  "weaknesses": [
+    "Other",
+    "Customer Support",
+    "Features",
+    "Reliability",
+    "Privacy"
+  ],
+  "recommendations": [
+    {
+      "priority": 1,
+      "aspect": "Other",
+      "negative_mentions": 104,
+      "action": "Service-level feedback (fees, delivery, refunds) - route to operations rather than the app team"
+    },
+    {
+      "priority": 2,
+      "aspect": "Customer Support",
+      "negative_mentions": 61,
+      "action": "Review refund/complaint-resolution workflows and response quality"
+    },
+    {
+      "priority": 3,
+      "aspect": "Features",
+      "negative_mentions": 23,
+      "action": "Fix COD acceptance, offer availability and cancellation-fee policies"
+    },
+    {
+      "priority": 4,
+      "aspect": "Reliability",
+      "negative_mentions": 23,
+      "action": "Fix crashes, order failures and Instamart availability errors"
+    },
+    {
+      "priority": 5,
+      "aspect": "Privacy",
+      "negative_mentions": 1,
+      "action": "Review data-handling complaints"
+    }
+  ],
+  "top_topics": [
+    {
+      "topic": "general praise",
+      "count": 75
+    },
+    {
+      "topic": "delivery delay",
+      "count": 17
+    },
+    {
+      "topic": "food quality",
+      "count": 12
+    },
+    {
+      "topic": "order cancellation",
+      "count": 11
+    },
+    {
+      "topic": "unclear",
+      "count": 10
+    },
+    {
+      "topic": "delivery",
+      "count": 9
+    },
+    {
+      "topic": "customer support",
+      "count": 9
+    },
+    {
+      "topic": "offers",
+      "count": 8
+    },
+    {
+      "topic": "late delivery",
+      "count": 8
+    },
+    {
+      "topic": "order not delivered",
+      "count": 7
+    },
+    {
+      "topic": "service quality",
+      "count": 7
+    },
+    {
+      "topic": "food delivery",
+      "count": 7
+    },
+    {
+      "topic": "poor service",
+      "count": 6
+    },
+    {
+      "topic": "fast delivery",
+      "count": 6
+    },
+    {
+      "topic": "pricing",
+      "count": 6
+    }
+  ],
+  "feature_requests": [
+    {
+      "review_id": "61c43ec7-6e41-4594-bbdd-e2735b966117",
+      "rating": 1,
+      "snippet": "request",
+      "text": "Worst experience with Swiggy! I haven't even received or eaten the food, so why should I pay a cancellation fee of ₹230? I cancelled the order, and now you're forcing me to pay a penalty on my next order. This is complet"
+    },
+    {
+      "review_id": "f6ae4d8f-623f-48c2-8abb-c4c08306fa35",
+      "rating": 1,
+      "snippet": "add a",
+      "text": "one day I am add a burger 🍔 on my card it's cost is 9 ruppee but when I am paying so the amount increege 89 rupee very bad aap"
+    },
+    {
+      "review_id": "889b710b-e416-4a5f-bb30-10d4f96e8187",
+      "rating": 1,
+      "snippet": "order not delivered",
+      "text": "I placed an order on Swiggy and completed the online payment successfully. However, the delivery person took my order and left without delivering it to me. My payment has already been deducted, but I haven't received my "
+    },
+    {
+      "review_id": "025f9f90-9cbc-40c0-ad5f-96675af731d9",
+      "rating": 1,
+      "snippet": "delivery delay",
+      "text": "most orders are delivered delayed!. Swiggys delivery system is verry poor. it's feel disgusting that a order is delivered around one hour! bad experience and they have adding no improvement at all."
+    },
+    {
+      "review_id": "41629bc9-3da1-4f5e-808a-6fc2e2ab5e87",
+      "rating": 1,
+      "snippet": "photo upload error",
+      "text": "I am trying to upload photos as proof, but the Swiggy app keeps showing an error. Please help me resolve this issue. My complaint is regarding the inadequate portion size of the Chicken Biryani. Kindly review my complain"
+    },
+    {
+      "review_id": "20234aa7-13e8-40b4-9a46-2ddd7946d93f",
+      "rating": 5,
+      "snippet": "dark mode",
+      "text": "Please improve app ui for dark mode."
+    },
+    {
+      "review_id": "95f0096e-3adb-4675-9838-08335ed9d9bf",
+      "rating": 1,
+      "snippet": "expansion request",
+      "text": "Waiting for Blinkit, Swiggy and Zomato and more to arrive in Soro, Odisha, for more than 6 years, but still no proper support or availability updates. I sincerely hope swiggy takes notice and brings its own food delivery"
+    }
+  ],
+  "usability_issues": [
+    {
+      "review_id": "8043dfad-6004-473a-8c59-46d71e1f2795",
+      "rating": 1,
+      "text": "This is one of the most frustrating issues I've experienced in a food delivery app. When I'm searching for something like shawarma, I need to scroll through the restaurant list from top to bottom to compare ratings, pric"
+    },
+    {
+      "review_id": "6795dcf5-60c2-4280-adbf-3e2c75d713e5",
+      "rating": 2,
+      "text": "In the world of AI, it is very disheartening to see that Swiggy is relying on text based search. It leads to consistent confusion and repeatedly get lost in exploring through the search results."
+    },
+    {
+      "review_id": "14d9bfcb-cf77-467e-b48b-660acf4c7af2",
+      "rating": 1,
+      "text": "Just uninstalled Swiggy after using it since launch,Swiggy POP was a life saver back then.But now it seems like outright scamming.In past 30 days,5-6 times my order gets picked up,drivers either don't move or magically t"
+    }
+  ],
+  "rating_comparison": {
+    "note": "Ratings are compared with text-derived sentiment but never treated as ground truth.",
+    "by_rating": {
+      "1": {
+        "Negative": 125,
+        "Neutral": 8
+      },
+      "2": {
+        "Neutral": 1,
+        "Positive": 1,
+        "Negative": 5
+      },
+      "3": {
+        "Positive": 4,
+        "Negative": 1
+      },
+      "4": {
+        "Positive": 14,
+        "Neutral": 3
+      },
+      "5": {
+        "Positive": 97,
+        "Neutral": 27,
+        "Negative": 3
+      }
+    },
+    "mismatch_count": 48,
+    "mismatch_rate": 0.166,
+    "mismatches": [
+      {
+        "review_id": "1aaf62f6-bb1e-4c5a-a9cc-86aa654ce309",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "akhu"
+      },
+      {
+        "review_id": "21440b40-648f-41b5-a5d3-54a830dd4d99",
+        "rating": 1,
+        "rating_expected": "Negative",
+        "text_says": "Neutral",
+        "confidence": 0.2,
+        "text": "irrespectable person"
+      },
+      {
+        "review_id": "5cc5ef06-79b8-4578-b5f4-17fac7a793d3",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "not"
+      },
+      {
+        "review_id": "b25903c6-fb2a-4b89-927f-df96a7c959e7",
+        "rating": 2,
+        "rating_expected": "Negative",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "no orders"
+      },
+      {
+        "review_id": "35d19446-df21-4fb1-a8da-3817a37c34f3",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "v👌👌👌👌👌👌👌👌👌 l"
+      },
+      {
+        "review_id": "9189610b-c269-4139-9c79-b55ed9adb63f",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.3,
+        "text": "good good"
+      },
+      {
+        "review_id": "f5859788-9707-4719-81e4-4179e790451c",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "nic"
+      },
+      {
+        "review_id": "d298cb3b-525e-4d0e-a1fa-48178d258087",
+        "rating": 1,
+        "rating_expected": "Negative",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "😂😂😂😂😂"
+      },
+      {
+        "review_id": "9c0518bb-6731-4b63-bca3-90ac15226d2a",
+        "rating": 4,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.2,
+        "text": "very good morning"
+      },
+      {
+        "review_id": "3bbff191-75f5-46db-9dc5-1c23c14b6dbc",
+        "rating": 3,
+        "rating_expected": "Neutral",
+        "text_says": "Positive",
+        "confidence": 0.72,
+        "text": "very nice"
+      },
+      {
+        "review_id": "cae85923-0d39-4bf9-a9e2-ec24dd69f0d2",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "naiass"
+      },
+      {
+        "review_id": "7f47cb9d-749b-4428-b330-c9927fef19e5",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "gyf guys glycolic Sharif shockproof"
+      },
+      {
+        "review_id": "6ab754c7-8e71-4f6d-aecf-6a2262c9f118",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "on time"
+      },
+      {
+        "review_id": "971dcec6-0c16-4795-b82a-ad3d92bb97a9",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Negative",
+        "confidence": 0.6,
+        "text": "fast Karo delevery"
+      },
+      {
+        "review_id": "cdad08eb-4c36-41c8-896e-ba9ead856596",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.2,
+        "text": "valo"
+      },
+      {
+        "review_id": "40f83380-4664-4df7-9e85-aed65ff2fec0",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.3,
+        "text": "helpful"
+      },
+      {
+        "review_id": "3547adb1-a11e-4b3d-a5d6-9d53a13ac31a",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "Good Taste"
+      },
+      {
+        "review_id": "a394756f-2c97-4745-834f-759c43db20d8",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "quickly & healthy depends upon selection of food"
+      },
+      {
+        "review_id": "3542fead-5cc9-40e2-b1f8-7d78eb5a3cc0",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.2,
+        "text": "bale nagar bar ate ata caki"
+      },
+      {
+        "review_id": "1b8a3459-c43f-4033-8ce2-60ffd2112733",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "thank you"
+      },
+      {
+        "review_id": "7134feeb-b0ae-474b-afdb-5d9ed82d0da9",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "ivcf"
+      },
+      {
+        "review_id": "fdf9a201-5780-4f7a-ab7f-5676980f25ee",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.3,
+        "text": "I have ordered a mini chicken Biryani I am waiting for the delivery agent to arrive and have my dinner. Let's see what will be my experience."
+      },
+      {
+        "review_id": "d318bc15-edba-4a4e-83fa-254069b45f66",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.15,
+        "text": "delevery ke baad batata hu"
+      },
+      {
+        "review_id": "92350db6-b12b-48cb-87e6-0852baddafe4",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.15,
+        "text": "योगिक। ggkggkcgh"
+      },
+      {
+        "review_id": "e8fe5404-8dcd-475b-93b2-32adbff2db31",
+        "rating": 2,
+        "rating_expected": "Negative",
+        "text_says": "Positive",
+        "confidence": 0.6,
+        "text": "best aap"
+      },
+      {
+        "review_id": "156b620f-f4d2-474a-b165-76921947dfba",
+        "rating": 1,
+        "rating_expected": "Negative",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "better"
+      },
+      {
+        "review_id": "c9a50472-ae6b-4112-9b9a-50ab05452429",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "waw"
+      },
+      {
+        "review_id": "5ca161b5-a61a-4b9c-bb76-b66327ad6ff7",
+        "rating": 1,
+        "rating_expected": "Negative",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "Thankyou for your feedback!"
+      },
+      {
+        "review_id": "3b5718a2-f3cc-4921-8540-ce18c140a6c9",
+        "rating": 1,
+        "rating_expected": "Negative",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "most danger"
+      },
+      {
+        "review_id": "20234aa7-13e8-40b4-9a46-2ddd7946d93f",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Negative",
+        "confidence": 0.62,
+        "text": "Please improve app ui for dark mode."
+      },
+      {
+        "review_id": "c1845d23-2ef2-4556-8d18-3cac058cfee0",
+        "rating": 1,
+        "rating_expected": "Negative",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "no risvi order"
+      },
+      {
+        "review_id": "4bf386dd-44b5-4eb7-95a0-97529888fc65",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "osm"
+      },
+      {
+        "review_id": "20df847f-6f1a-472a-baf3-fc4085634432",
+        "rating": 4,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "Bharat Zinzavadiya"
+      },
+      {
+        "review_id": "ded8e838-6cd5-4744-ae72-68310c712188",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "giog"
+      },
+      {
+        "review_id": "e2d1dc14-77b5-4c0e-96ec-27a3132b32d3",
+        "rating": 1,
+        "rating_expected": "Negative",
+        "text_says": "Neutral",
+        "confidence": 0.2,
+        "text": "lul app"
+      },
+      {
+        "review_id": "fa2f799a-b2e2-46fc-890d-00a001b50e65",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "my personal best"
+      },
+      {
+        "review_id": "06c27cac-4c29-4319-bee1-03b350eb08f9",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Negative",
+        "confidence": 0.6,
+        "text": "good but payment dilivery charge extra add avsykta se jayda"
+      },
+      {
+        "review_id": "2e432912-f8a2-4aa5-97c9-3013acd17a27",
+        "rating": 3,
+        "rating_expected": "Neutral",
+        "text_says": "Negative",
+        "confidence": 0.5,
+        "text": "This App Not.Update Anything"
+      },
+      {
+        "review_id": "cbb0452d-b775-46f4-836f-fab4b1a7dde0",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "nasic"
+      },
+      {
+        "review_id": "041dda75-246c-4fde-a182-dc3bab1b48ca",
+        "rating": 3,
+        "rating_expected": "Neutral",
+        "text_says": "Positive",
+        "confidence": 0.5,
+        "text": "wonder full"
+      },
+      {
+        "review_id": "5f9db66d-fe57-4a6b-9ea1-93c16db3fffe",
+        "rating": 1,
+        "rating_expected": "Negative",
+        "text_says": "Neutral",
+        "confidence": 0.3,
+        "text": "Maine ek Biryani mangaya tha ek Biryani mein one piece ka anda Thoda Sa tha"
+      },
+      {
+        "review_id": "b19eebd4-1e3a-4b2f-9fad-617eccc5ce58",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.1,
+        "text": "gudd"
+      },
+      {
+        "review_id": "61d1c349-a641-423e-a834-594bd6d3003b",
+        "rating": 3,
+        "rating_expected": "Neutral",
+        "text_says": "Positive",
+        "confidence": 0.55,
+        "text": "accha hai"
+      },
+      {
+        "review_id": "83f55ac3-f380-44bf-8e40-9340a2ea1c88",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.2,
+        "text": "jo ok"
+      },
+      {
+        "review_id": "53e0d88c-d5fb-4918-a2d2-39b7f60089d9",
+        "rating": 4,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.2,
+        "text": "jaldi"
+      },
+      {
+        "review_id": "874dd91e-762a-450a-9316-9986de909ebd",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.2,
+        "text": "crazy"
+      },
+      {
+        "review_id": "41521c6b-ac54-432b-bb72-ebe2c4092529",
+        "rating": 5,
+        "rating_expected": "Positive",
+        "text_says": "Neutral",
+        "confidence": 0.25,
+        "text": "original app"
+      },
+      {
+        "review_id": "51b673cf-5929-4418-9802-04f07928338f",
+        "rating": 3,
+        "rating_expected": "Neutral",
+        "text_says": "Positive",
+        "confidence": 0.6,
+        "text": "very legit oder"
+      }
+    ]
+  }
+}

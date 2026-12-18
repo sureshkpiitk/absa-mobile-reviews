@@ -1,0 +1,5083 @@
+{
+ "770e607624d68926": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.55
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.55}"
+ },
+ "eece2ebf8c2f3abe": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear",
+    "no clear topic"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear\", \"no clear topic\"], \"confidence\": 0.1}"
+ },
+ "755217f93e7f4a75": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear feedback",
+    "no app detail"
+   ],
+   "confidence": 0.2
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear feedback\", \"no app detail\"], \"confidence\": 0.2}"
+ },
+ "d14eafb45039f3d5": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "swiggy refused to give me a refund"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "I ordered smoked chicken with mustard from this one restaurant and I got some sandwich type thing and it was some left overs smelled sooo bad"
+    }
+   ],
+   "key_topics": [
+    "wrong order",
+    "spoiled food",
+    "refund denied"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"swiggy refused to give me a refund\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"I ordered smoked chicken with mustard from this one restaurant and I got some sandwich type thing and it was some left overs smelled sooo bad\"}\n  ],\n  \"key_topics\": [\"wrong order\", \"spoiled food\", \"refund denied\"],\n  \"confidence\": 0.95\n}"
+ },
+ "8cfb914a33dfe795": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "app appreciation"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"app appreciation\"], \"confidence\": 0.82}"
+ },
+ "f53c50034b656a05": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Tons of unnecessary extra charges. \"Late night fees\", \"Small cart fees\""
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "And tell me why is something always wrong with Instamart when I'm trying to order?"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "Either it doesn't accept COD or the offers I HAVE are not available"
+    }
+   ],
+   "key_topics": [
+    "extra charges",
+    "fees",
+    "COD not accepted",
+    "offers not working"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Tons of unnecessary extra charges. \\\"Late night fees\\\", \\\"Small cart fees\\\"\"},\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"And tell me why is something always wrong with Instamart when I'm trying to order?\"},\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"Either it doesn't accept COD or the offers I HAVE are not available\"}\n  ],\n  \"key_topics\": [\"extra charges\", \"fees\", \"COD not accepted\", \"offers not working\"],\n  \"confidence\": 0.95\n}"
+ },
+ "9335dbf088219fa9": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "veri testy food"
+    }
+   ],
+   "key_topics": [
+    "tasty food",
+    "food quality"
+   ],
+   "confidence": 0.55
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"veri testy food\"}], \"key_topics\": [\"tasty food\", \"food quality\"], \"confidence\": 0.55}"
+ },
+ "3a365b46d96859ea": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "committed to refund but not given after canceled"
+    }
+   ],
+   "key_topics": [
+    "order cancellation",
+    "refund not received",
+    "unfulfilled promise"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"committed to refund but not given after canceled\"}], \"key_topics\": [\"order cancellation\", \"refund not received\", \"unfulfilled promise\"], \"confidence\": 0.82}"
+ },
+ "5107302276d7b972": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "why should I pay a cancellation fee of ₹230?"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "now you're forcing me to pay a penalty on my next order"
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "I haven't even received or eaten the food"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Please explain why I'm being charged for an order I never received."
+    }
+   ],
+   "key_topics": [
+    "cancellation fee",
+    "order not received",
+    "unfair penalty",
+    "refund request"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"why should I pay a cancellation fee of ₹230?\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"now you're forcing me to pay a penalty on my next order\"}, {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"I haven't even received or eaten the food\"}, {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Please explain why I'm being charged for an order I never received.\"}], \"key_topics\": [\"cancellation fee\", \"order not received\", \"unfair penalty\", \"refund request\"], \"confidence\": 0.95}"
+ },
+ "866d9dc9215af2fa": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "deliveries never arrive on time",
+     "evidence_note": null
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "The delivery partners or drivers are very unprofessional"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "The estimated delivery time is useless"
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "late orders",
+    "unprofessional drivers",
+    "ETA inaccurate"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"deliveries never arrive on time\", \"evidence_note\": null},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"The delivery partners or drivers are very unprofessional\"},\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"The estimated delivery time is useless\"}\n  ],\n  \"key_topics\": [\"delivery delay\", \"late orders\", \"unprofessional drivers\", \"ETA inaccurate\"],\n  \"confidence\": 0.95\n}"
+ },
+ "4d3c2ac9b571c9cb": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "delivery in village that good point"
+    }
+   ],
+   "key_topics": [
+    "village delivery",
+    "service coverage",
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"delivery in village that good point\"}\n  ],\n  \"key_topics\": [\"village delivery\", \"service coverage\", \"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "776f69a8122fb2d9": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.55
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.55}"
+ },
+ "254bb97b57f12e16": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear",
+    "too short"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear\", \"too short\"], \"confidence\": 0.1}"
+ },
+ "1a7d1283d009fb70": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "very poor service"
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "delivery partner not updated"
+    }
+   ],
+   "key_topics": [
+    "poor delivery service",
+    "delivery status not updated",
+    "recommendation to avoid"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"very poor service\"}, {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"delivery partner not updated\"}], \"key_topics\": [\"poor delivery service\", \"delivery status not updated\", \"recommendation to avoid\"], \"confidence\": 0.9}"
+ },
+ "d4b2a436a54d521d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.65
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.65}"
+ },
+ "fac7f938907d29c8": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "There is no offers in swiggy always on high cost"
+    }
+   ],
+   "key_topics": [
+    "no offers",
+    "high prices"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"There is no offers in swiggy always on high cost\"}], \"key_topics\": [\"no offers\", \"high prices\"], \"confidence\": 0.85}"
+ },
+ "69188d7d54f33fc2": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "no orders"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Neutral\",\n  \"aspects\": [],\n  \"key_topics\": [\"no orders\"],\n  \"confidence\": 0.25\n}"
+ },
+ "244cb7dacbf06e9c": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "The app promises quick delivery, but the actual delivery takes much longer than the time shown"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Showing unrealistic delivery times is misleading and wastes customers' time"
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "misleading delivery time",
+    "false promises"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"The app promises quick delivery, but the actual delivery takes much longer than the time shown\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Showing unrealistic delivery times is misleading and wastes customers' time\"}], \"key_topics\": [\"delivery delay\", \"misleading delivery time\", \"false promises\"], \"confidence\": 0.95}"
+ },
+ "34b41144d86b8484": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "one day I am add a burger 🍔 on my card it's cost is 9 ruppee but when I am paying so the amount increege 89 rupee"
+    }
+   ],
+   "key_topics": [
+    "price mismatch",
+    "checkout",
+    "hidden charges"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"one day I am add a burger 🍔 on my card it's cost is 9 ruppee but when I am paying so the amount increege 89 rupee\"}\n  ],\n  \"key_topics\": [\"price mismatch\", \"checkout\", \"hidden charges\"],\n  \"confidence\": 0.85\n}"
+ },
+ "73d1b1b1bc1dabfb": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "fa8490ce5f3a6ea1": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.75
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.75\n}"
+ },
+ "c9e0b580c1e761b4": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "was hit by \"if you cancel your order right now COD WILL BE BLOCKED on your future orders and a cancellation fee will apply\", way to go"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Blatantly unprofessional behavior."
+    }
+   ],
+   "key_topics": [
+    "order cancellation",
+    "COD blocked",
+    "cancellation fee",
+    "unprofessional handling"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"was hit by \\\"if you cancel your order right now COD WILL BE BLOCKED on your future orders and a cancellation fee will apply\\\", way to go\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Blatantly unprofessional behavior.\"}], \"key_topics\": [\"order cancellation\", \"COD blocked\", \"cancellation fee\", \"unprofessional handling\"], \"confidence\": 0.9}"
+ },
+ "e186022d0931afe9": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.65
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.65}"
+ },
+ "54fe1f6b01483a89": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Positive",
+     "evidence": "Good Service with Good support"
+    }
+   ],
+   "key_topics": [
+    "good support",
+    "overall experience"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Positive\", \"evidence\": \"Good Service with Good support\"}\n  ],\n  \"key_topics\": [\"good support\", \"overall experience\"],\n  \"confidence\": 0.85\n}"
+ },
+ "d0ae1138de995b32": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "emoji only",
+    "no descriptive text"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"emoji only\", \"no descriptive text\"], \"confidence\": 0.25}"
+ },
+ "7da884a770a0ff23": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "not in My area"
+    }
+   ],
+   "key_topics": [
+    "service availability",
+    "area coverage"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"not in My area\"}], \"key_topics\": [\"service availability\", \"area coverage\"], \"confidence\": 0.5}"
+ },
+ "934d38348ca1cc7a": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "5801a6c31884f396": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Performance",
+     "sentiment": "Positive",
+     "evidence": "very fast 😁"
+    }
+   ],
+   "key_topics": [
+    "speed",
+    "performance"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Performance\", \"sentiment\": \"Positive\", \"evidence\": \"very fast 😁\"}], \"key_topics\": [\"speed\", \"performance\"], \"confidence\": 0.6}"
+ },
+ "2452eeece59d61f2": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "worst service"
+    }
+   ],
+   "key_topics": [
+    "poor service"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"worst service\"}\n  ],\n  \"key_topics\": [\"poor service\"],\n  \"confidence\": 0.72\n}"
+ },
+ "6d1e4105f3122a3c": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "a5587cb9de8c2f6c": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "I want to talk to Swiggy customer care for support and refund but they didn't have call service. Swiggy connecting me with mail agents to solve however they know only how to send mail not How to resolve the issue."
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "I ordered 4 thalis, but they only sent 2 ... they didn't even provide a refund for the missing ones"
+    }
+   ],
+   "key_topics": [
+    "missing items",
+    "no refund",
+    "no call support",
+    "unhelpful email agents"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"I want to talk to Swiggy customer care for support and refund but they didn't have call service. Swiggy connecting me with mail agents to solve however they know only how to send mail not How to resolve the issue.\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"I ordered 4 thalis, but they only sent 2 ... they didn't even provide a refund for the missing ones\"}\n  ],\n  \"key_topics\": [\"missing items\", \"no refund\", \"no call support\", \"unhelpful email agents\"],\n  \"confidence\": 0.93\n}"
+ },
+ "6ae989a3370c3d51": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.8
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.8\n}"
+ },
+ "52e2bce141224454": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.7}"
+ },
+ "3caf4055c01337ac": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Instamart's cancellation policy is nothing but a way to loot customers' hard-earned money."
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "charging cancellation fees or refusing refunds in the name of cancellation is absolutely ridiculous and unethical"
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "You cannot simply keep people's money without providing the service."
+    }
+   ],
+   "key_topics": [
+    "cancellation policy",
+    "refund refusal",
+    "cancellation fees",
+    "customer trust"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Instamart's cancellation policy is nothing but a way to loot customers' hard-earned money.\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"charging cancellation fees or refusing refunds in the name of cancellation is absolutely ridiculous and unethical\"}, {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"You cannot simply keep people's money without providing the service.\"}], \"key_topics\": [\"cancellation policy\", \"refund refusal\", \"cancellation fees\", \"customer trust\"], \"confidence\": 0.95}"
+ },
+ "2ea9609f90ee03a6": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "the delivery person took my order and left without delivering it to me"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "My payment has already been deducted, but I haven't received my order."
+    }
+   ],
+   "key_topics": [
+    "order not delivered",
+    "payment deducted",
+    "refund request",
+    "delivery staff behaviour"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"the delivery person took my order and left without delivering it to me\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"My payment has already been deducted, but I haven't received my order.\"}\n  ],\n  \"key_topics\": [\"order not delivered\", \"payment deducted\", \"refund request\", \"delivery staff behaviour\"],\n  \"confidence\": 0.93\n}"
+ },
+ "f02b95ed0b00ce45": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "fraud"
+    }
+   ],
+   "key_topics": [
+    "fraud",
+    "scam accusation"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"fraud\"}], \"key_topics\": [\"fraud\", \"scam accusation\"], \"confidence\": 0.6}"
+ },
+ "83aedc1cab71ba38": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "User Interface",
+     "sentiment": "Positive",
+     "evidence": "super cute"
+    }
+   ],
+   "key_topics": [
+    "cute design",
+    "appearance"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"User Interface\", \"sentiment\": \"Positive\", \"evidence\": \"super cute\"}], \"key_topics\": [\"cute design\", \"appearance\"], \"confidence\": 0.6}"
+ },
+ "a2f1c846b4f1867b": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "2fe7a3aef287e391": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Poor service with delayed orders and cold food delivered at home."
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "cold food",
+    "service quality"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Poor service with delayed orders and cold food delivered at home.\"}], \"key_topics\": [\"delivery delay\", \"cold food\", \"service quality\"], \"confidence\": 0.9}"
+ },
+ "a5a64f9cf1ca053d": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "general dissatisfaction",
+    "poor quality"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [], \"key_topics\": [\"general dissatisfaction\", \"poor quality\"], \"confidence\": 0.85}"
+ },
+ "f0aac2804cdb0743": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "946cd1b26e23312c": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.8
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.8}"
+ },
+ "e1fe2ff65d289e3a": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "nice service"
+    }
+   ],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"nice service\"}\n  ],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.7\n}"
+ },
+ "bcc11dd25022f132": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "unprofessional"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [], \"key_topics\": [\"unprofessional\"], \"confidence\": 0.7}"
+ },
+ "68be753ef382438f": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "service quality"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"service quality\"], \"confidence\": 0.72}"
+ },
+ "7bb798a84884b204": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "Excellent Services"
+    }
+   ],
+   "key_topics": [
+    "general praise",
+    "service quality"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"Excellent Services\"}], \"key_topics\": [\"general praise\", \"service quality\"], \"confidence\": 0.7}"
+ },
+ "b4720c82d9145c14": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "533a6edca99b8855": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "624d026dc13e1e18": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.65
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.65}"
+ },
+ "a30d92f224a497d1": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Performance",
+     "sentiment": "Positive",
+     "evidence": "very prompt service"
+    }
+   ],
+   "key_topics": [
+    "prompt service",
+    "responsiveness"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Performance\", \"sentiment\": \"Positive\", \"evidence\": \"very prompt service\"}], \"key_topics\": [\"prompt service\", \"responsiveness\"], \"confidence\": 0.72}"
+ },
+ "dcaf2d0b13dd460d": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "generic praise"
+   ],
+   "confidence": 0.3
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"generic praise\"], \"confidence\": 0.3}"
+ },
+ "25288b7e3f167dcc": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "There is no customer support my money has got stuck"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "My refund of the failed order not credited to my bank. The RRN number given has not been validated by my bank."
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "Worst food delivery service."
+    }
+   ],
+   "key_topics": [
+    "refund not credited",
+    "failed order",
+    "no customer support",
+    "money stuck"
+   ],
+   "confidence": 0.96
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"There is no customer support my money has got stuck\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"My refund of the failed order not credited to my bank. The RRN number given has not been validated by my bank.\"},\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"Worst food delivery service.\"}\n  ],\n  \"key_topics\": [\"refund not credited\", \"failed order\", \"no customer support\", \"money stuck\"],\n  \"confidence\": 0.96\n}"
+ },
+ "36b0de9a59f3963d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "8f4375ec65c2c409": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "9e011c40fc23cd31": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "best offer my life"
+    }
+   ],
+   "key_topics": [
+    "offers",
+    "deals"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"best offer my life\"}], \"key_topics\": [\"offers\", \"deals\"], \"confidence\": 0.6}"
+ },
+ "a8d997d72546e47c": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "food quality",
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"food quality\", \"general praise\"], \"confidence\": 0.85}"
+ },
+ "0178fa91fd0fe5bd": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.85}"
+ },
+ "0e1733efb669979a": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear",
+    "too short"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear\", \"too short\"], \"confidence\": 0.25}"
+ },
+ "6cbaa186880656c6": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "491434d46973320c": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "208b83cc8f57e866": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Ease of Use",
+     "sentiment": "Positive",
+     "evidence": "easy and best experience of ordering food"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "best experience of ordering food"
+    }
+   ],
+   "key_topics": [
+    "food ordering",
+    "ease of use"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Ease of Use\", \"sentiment\": \"Positive\", \"evidence\": \"easy and best experience of ordering food\"},\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"best experience of ordering food\"}\n  ],\n  \"key_topics\": [\"food ordering\", \"ease of use\"],\n  \"confidence\": 0.82\n}"
+ },
+ "5297ed191fa31b36": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "emoji only",
+    "no text content"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Neutral\",\n  \"aspects\": [],\n  \"key_topics\": [\"emoji only\", \"no text content\"],\n  \"confidence\": 0.1\n}"
+ },
+ "1de5af52bad46a17": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "best dilawary"
+    }
+   ],
+   "key_topics": [
+    "delivery"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"best dilawary\"}], \"key_topics\": [\"delivery\"], \"confidence\": 0.7}"
+ },
+ "94590bfbeaecaccd": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.5}"
+ },
+ "aea4fb56b03bb4fc": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "d1faee9d39a09fb1": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "greeting"
+   ],
+   "confidence": 0.2
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Neutral\",\n  \"aspects\": [],\n  \"key_topics\": [\"greeting\"],\n  \"confidence\": 0.2\n}"
+ },
+ "10e19ce4dc5f83c1": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "most orders are delivered delayed!. Swiggys delivery system is verry poor."
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "poor delivery system",
+    "no improvement",
+    "bad experience"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"most orders are delivered delayed!. Swiggys delivery system is verry poor.\"}], \"key_topics\": [\"delivery delay\", \"poor delivery system\", \"no improvement\", \"bad experience\"], \"confidence\": 0.92}"
+ },
+ "b0f1b836c4e79814": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "nice delivery of the day"
+    }
+   ],
+   "key_topics": [
+    "delivery"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"nice delivery of the day\"}], \"key_topics\": [\"delivery\"], \"confidence\": 0.7}"
+ },
+ "be347c4495b90c71": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "one of the worst and bastard customer service ever"
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "one of my product is missing which costs Rs.180 but Swiggy app did not give refund"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "when I mailed it swiggy told that they could not give me refund .why should I pay to swiggy when I haven't got my product"
+    }
+   ],
+   "key_topics": [
+    "missing item",
+    "refund denied",
+    "poor customer service",
+    "recommends switching apps"
+   ],
+   "confidence": 0.96
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"one of the worst and bastard customer service ever\"},\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"one of my product is missing which costs Rs.180 but Swiggy app did not give refund\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"when I mailed it swiggy told that they could not give me refund .why should I pay to swiggy when I haven't got my product\"}\n  ],\n  \"key_topics\": [\"missing item\", \"refund denied\", \"poor customer service\", \"recommends switching apps\"],\n  \"confidence\": 0.96\n}"
+ },
+ "45bfd7d6b0db6049": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.5}"
+ },
+ "b8b261b5c358ff08": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "when we seek for help then these people say these item is not eligible for return"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "these people are very poor quality products"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "these item is not eligible for return please don't order from this app"
+    }
+   ],
+   "key_topics": [
+    "poor quality products",
+    "return refused",
+    "scam warning",
+    "customer support"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"when we seek for help then these people say these item is not eligible for return\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"these people are very poor quality products\"},\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"these item is not eligible for return please don't order from this app\"}\n  ],\n  \"key_topics\": [\"poor quality products\", \"return refused\", \"scam warning\", \"customer support\"],\n  \"confidence\": 0.92\n}"
+ },
+ "b9e14cf131d60e26": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "positive experience"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\", \"positive experience\"],\n  \"confidence\": 0.72\n}"
+ },
+ "29fa0bc1b4a150d9": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "User Interface",
+     "sentiment": "Positive",
+     "evidence": "specially accessibility"
+    },
+    {
+     "aspect_name": "Ease of Use",
+     "sentiment": "Positive",
+     "evidence": "this app is very good for the senior citizens"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "prompt service in tamil Nadu and kerala"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "though I had bitter experience in kerala"
+    }
+   ],
+   "key_topics": [
+    "accessibility",
+    "senior citizens",
+    "regional service",
+    "service experience"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"User Interface\", \"sentiment\": \"Positive\", \"evidence\": \"specially accessibility\"},\n    {\"aspect_name\": \"Ease of Use\", \"sentiment\": \"Positive\", \"evidence\": \"this app is very good for the senior citizens\"},\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"prompt service in tamil Nadu and kerala\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"though I had bitter experience in kerala\"}\n  ],\n  \"key_topics\": [\"accessibility\", \"senior citizens\", \"regional service\", \"service experience\"],\n  \"confidence\": 0.7\n}"
+ },
+ "70621a8e2ad74258": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Except the nectr vegetable section, every other item delivered by them are always expired."
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "they dont replace or refund for that too"
+    }
+   ],
+   "key_topics": [
+    "expired items",
+    "no refund",
+    "no replacement",
+    "delivery quality"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Except the nectr vegetable section, every other item delivered by them are always expired.\"}, {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"they dont replace or refund for that too\"}], \"key_topics\": [\"expired items\", \"no refund\", \"no replacement\", \"delivery quality\"], \"confidence\": 0.93}"
+ },
+ "f6ee2d47006a5482": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "the resolution agent took forever to reply and then lied at the end about crediting a coupon which never arrived"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Delivered the wrong order, plus the food was cold"
+    }
+   ],
+   "key_topics": [
+    "wrong order",
+    "cold food",
+    "slow support response",
+    "coupon not credited"
+   ],
+   "confidence": 0.96
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"the resolution agent took forever to reply and then lied at the end about crediting a coupon which never arrived\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Delivered the wrong order, plus the food was cold\"}], \"key_topics\": [\"wrong order\", \"cold food\", \"slow support response\", \"coupon not credited\"], \"confidence\": 0.96}"
+ },
+ "e08879e15c089f2b": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "best app for food delivery"
+    }
+   ],
+   "key_topics": [
+    "food delivery",
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"best app for food delivery\"}\n  ],\n  \"key_topics\": [\"food delivery\", \"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "5fe78c989934d7c0": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "I discovered that it is not possible to delete a Swiggy account once Swiggy Money has been activated"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "the backend support team appears unwilling to process account deletion requests"
+    },
+    {
+     "aspect_name": "Privacy",
+     "sentiment": "Negative",
+     "evidence": "effectively forcing users to retain their accounts even when consumer court grievances are raised"
+    }
+   ],
+   "key_topics": [
+    "account deletion",
+    "unresponsive support",
+    "Swiggy Money",
+    "forced account retention"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"I discovered that it is not possible to delete a Swiggy account once Swiggy Money has been activated\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"the backend support team appears unwilling to process account deletion requests\"},\n    {\"aspect_name\": \"Privacy\", \"sentiment\": \"Negative\", \"evidence\": \"effectively forcing users to retain their accounts even when consumer court grievances are raised\"}\n  ],\n  \"key_topics\": [\"account deletion\", \"unresponsive support\", \"Swiggy Money\", \"forced account retention\"],\n  \"confidence\": 0.92\n}"
+ },
+ "405b2a0924f256ab": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "no support from swiggy customer service"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "items are missing"
+    }
+   ],
+   "key_topics": [
+    "missing items",
+    "poor customer support",
+    "bad experience"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"no support from swiggy customer service\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"items are missing\"}\n  ],\n  \"key_topics\": [\"missing items\", \"poor customer support\", \"bad experience\"],\n  \"confidence\": 0.93\n}"
+ },
+ "343614bcdb829f7e": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.72\n}"
+ },
+ "4e819dfdad0d6126": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "making fraud to customer by taking money in advance and not providing the orders"
+    }
+   ],
+   "key_topics": [
+    "fraud",
+    "advance payment",
+    "order not delivered"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"making fraud to customer by taking money in advance and not providing the orders\"}\n  ],\n  \"key_topics\": [\"fraud\", \"advance payment\", \"order not delivered\"],\n  \"confidence\": 0.92\n}"
+ },
+ "a5447113f1aab234": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "no delivery partners are found, waited for 2 hours still"
+    }
+   ],
+   "key_topics": [
+    "no delivery partners",
+    "long wait time",
+    "winter service"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\"overall_sentiment\":\"Negative\",\"aspects\":[{\"aspect_name\":\"Reliability\",\"sentiment\":\"Negative\",\"evidence\":\"no delivery partners are found, waited for 2 hours still\"}],\"key_topics\":[\"no delivery partners\",\"long wait time\",\"winter service\"],\"confidence\":0.9}"
+ },
+ "982697d0a4bb754d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "0928892157c6cd73": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "it has more offers"
+    }
+   ],
+   "key_topics": [
+    "offers",
+    "general praise"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"it has more offers\"}\n  ],\n  \"key_topics\": [\"offers\", \"general praise\"],\n  \"confidence\": 0.82\n}"
+ },
+ "248a85670cdd1421": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "worst customer support"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Scammers have deal with Restaurant guys and perform cheap tricks"
+    }
+   ],
+   "key_topics": [
+    "customer support",
+    "scam",
+    "restaurant partner"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"worst customer support\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Scammers have deal with Restaurant guys and perform cheap tricks\"}\n  ],\n  \"key_topics\": [\"customer support\", \"scam\", \"restaurant partner\"],\n  \"confidence\": 0.92\n}"
+ },
+ "979a38811290d649": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear",
+    "too short"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear\", \"too short\"], \"confidence\": 0.25}"
+ },
+ "0de31734613e0975": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "mai 2:30 ghante wait kiya apne order ke liye last me swiggy ne cancel kar diya aur mujhe bhukha hi sone pada"
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "order cancelled",
+    "bad experience"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"mai 2:30 ghante wait kiya apne order ke liye last me swiggy ne cancel kar diya aur mujhe bhukha hi sone pada\"}], \"key_topics\": [\"delivery delay\", \"order cancelled\", \"bad experience\"], \"confidence\": 0.95}"
+ },
+ "911401db109b5fa3": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "their policies are completely against both users and delivery boys"
+    }
+   ],
+   "key_topics": [
+    "company policies",
+    "delivery staff treatment",
+    "profit/exploitation"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"their policies are completely against both users and delivery boys\"}\n  ],\n  \"key_topics\": [\"company policies\", \"delivery staff treatment\", \"profit/exploitation\"],\n  \"confidence\": 0.85\n}"
+ },
+ "d47e5d86efbf9184": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "no helmet , danger riding , not safe to common people"
+    }
+   ],
+   "key_topics": [
+    "safety",
+    "no helmet",
+    "dangerous riding"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"no helmet , danger riding , not safe to common people\"}], \"key_topics\": [\"safety\", \"no helmet\", \"dangerous riding\"], \"confidence\": 0.82}"
+ },
+ "0f0c79bbc6720f02": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "proper Customer support not"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "most time incorrect item send"
+    }
+   ],
+   "key_topics": [
+    "wrong item delivered",
+    "poor customer support",
+    "order accuracy"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"proper Customer support not\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"most time incorrect item send\"}\n  ],\n  \"key_topics\": [\"wrong item delivered\", \"poor customer support\", \"order accuracy\"],\n  \"confidence\": 0.85\n}"
+ },
+ "4e3795d05d9d3ed2": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "general dissatisfaction"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [], \"key_topics\": [\"general dissatisfaction\"], \"confidence\": 0.6}"
+ },
+ "2dcf9e96eab20d10": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "trust warning",
+    "scam"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [], \"key_topics\": [\"trust warning\", \"scam\"], \"confidence\": 0.85}"
+ },
+ "bd41aa2e99382f7e": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Swiggy is selling same food too expensive they are increasing the price of same food without any reason so just avoid this app"
+    }
+   ],
+   "key_topics": [
+    "high prices",
+    "price increase",
+    "avoid app"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Swiggy is selling same food too expensive they are increasing the price of same food without any reason so just avoid this app\"}], \"key_topics\": [\"high prices\", \"price increase\", \"avoid app\"], \"confidence\": 0.92}"
+ },
+ "f5d74ca08a1d8836": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear review",
+    "gibberish text"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear review\", \"gibberish text\"], \"confidence\": 0.1}"
+ },
+ "3c06d2ca25daddfc": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "recently the services in terms of timely deliveries, this is utterly disappointing"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Don't even get me started on customer support which have lost the empathies completely"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "no compensation for last minute resto cancellations"
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "unreliable ETAs",
+    "poor customer support",
+    "no compensation"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"recently the services in terms of timely deliveries, this is utterly disappointing\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Don't even get me started on customer support which have lost the empathies completely\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"no compensation for last minute resto cancellations\"}\n  ],\n  \"key_topics\": [\"delivery delay\", \"unreliable ETAs\", \"poor customer support\", \"no compensation\"],\n  \"confidence\": 0.92\n}"
+ },
+ "dec0db47d0b93aeb": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "when am raised complaint simply igonred by saying that they can't validate my claim"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "delivering damaged items in instamart"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "paid handling charges also for delivery still getting damaged products worst service ever received"
+    }
+   ],
+   "key_topics": [
+    "damaged items",
+    "complaint ignored",
+    "delivery quality",
+    "handling charges"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"when am raised complaint simply igonred by saying that they can't validate my claim\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"delivering damaged items in instamart\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"paid handling charges also for delivery still getting damaged products worst service ever received\"}\n  ],\n  \"key_topics\": [\"damaged items\", \"complaint ignored\", \"delivery quality\", \"handling charges\"],\n  \"confidence\": 0.95\n}"
+ },
+ "eaf3f8ee76f3b594": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Too bad customer support."
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "Refunded less amount and that too without my confirmation. When you can charge platform fee and restaurant charges why not refund a part of it when items are missing."
+    }
+   ],
+   "key_topics": [
+    "refund",
+    "missing items",
+    "platform fee",
+    "customer support"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Too bad customer support.\"}, {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"Refunded less amount and that too without my confirmation. When you can charge platform fee and restaurant charges why not refund a part of it when items are missing.\"}], \"key_topics\": [\"refund\", \"missing items\", \"platform fee\", \"customer support\"], \"confidence\": 0.93}"
+ },
+ "735199b48bd3cbb9": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "no first order deliver"
+    }
+   ],
+   "key_topics": [
+    "order not delivered",
+    "first order",
+    "delivery failure"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"no first order deliver\"}\n  ],\n  \"key_topics\": [\"order not delivered\", \"first order\", \"delivery failure\"],\n  \"confidence\": 0.6\n}"
+ },
+ "cbc49822b20a96eb": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "the delivery boy's behavior was very bad"
+    }
+   ],
+   "key_topics": [
+    "delivery staff behavior",
+    "rude delivery agent",
+    "uniforms"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"the delivery boy's behavior was very bad\"}], \"key_topics\": [\"delivery staff behavior\", \"rude delivery agent\", \"uniforms\"], \"confidence\": 0.92}"
+ },
+ "15aec1a62d9b64bf": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "this app does not care about customers. Even though the customer is already complaining."
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "I complained about the order cancel due to it will take time to assign delivery partner as well as location of delivery partner, delivery address and the restorent."
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "this app is care about restorent and it's comission in the name of wastage of food"
+    }
+   ],
+   "key_topics": [
+    "order cancellation",
+    "delivery partner assignment",
+    "restaurant commission",
+    "ignored complaint"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\"overall_sentiment\":\"Negative\",\"aspects\":[{\"aspect_name\":\"Customer Support\",\"sentiment\":\"Negative\",\"evidence\":\"this app does not care about customers. Even though the customer is already complaining.\"},{\"aspect_name\":\"Features\",\"sentiment\":\"Negative\",\"evidence\":\"I complained about the order cancel due to it will take time to assign delivery partner as well as location of delivery partner, delivery address and the restorent.\"},{\"aspect_name\":\"Other\",\"sentiment\":\"Negative\",\"evidence\":\"this app is care about restorent and it's comission in the name of wastage of food\"}],\"key_topics\":[\"order cancellation\",\"delivery partner assignment\",\"restaurant commission\",\"ignored complaint\"],\"confidence\":0.92}"
+ },
+ "6d45b69c0cd7c283": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "bad service"
+    }
+   ],
+   "key_topics": [
+    "bad service"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"bad service\"}\n  ],\n  \"key_topics\": [\"bad service\"],\n  \"confidence\": 0.6\n}"
+ },
+ "b2fcfde0e4e4f802": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Swiggy's pathetic cancellation process and customer support"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "₹20 in fees for zero service! No burger, no solution, just excuses."
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "Waited 40 minutes for a burger due to KS Bakers' poor stock management"
+    }
+   ],
+   "key_topics": [
+    "order cancellation",
+    "customer support",
+    "fees",
+    "lost trust"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Swiggy's pathetic cancellation process and customer support\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"₹20 in fees for zero service! No burger, no solution, just excuses.\"},\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"Waited 40 minutes for a burger due to KS Bakers' poor stock management\"}\n  ],\n  \"key_topics\": [\"order cancellation\", \"customer support\", \"fees\", \"lost trust\"],\n  \"confidence\": 0.95\n}"
+ },
+ "8ecb0d336e9b015a": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "App has gone downhill since last few months"
+    }
+   ],
+   "key_topics": [
+    "app quality decline",
+    "regression"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"App has gone downhill since last few months\"}], \"key_topics\": [\"app quality decline\", \"regression\"], \"confidence\": 0.85}"
+ },
+ "16f9e9094529150d": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "timeliness"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"timeliness\"], \"confidence\": 0.25}"
+ },
+ "4ab45c2d7e54d0c1": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "pathetic service"
+    }
+   ],
+   "key_topics": [
+    "poor service"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"pathetic service\"}], \"key_topics\": [\"poor service\"], \"confidence\": 0.72}"
+ },
+ "3b1992bc1a0e8901": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "pathetic customer service"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "worst food delivery app"
+    }
+   ],
+   "key_topics": [
+    "customer service",
+    "food delivery",
+    "app quality"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"pathetic customer service\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"worst food delivery app\"}\n  ],\n  \"key_topics\": [\"customer service\", \"food delivery\", \"app quality\"],\n  \"confidence\": 0.92\n}"
+ },
+ "345991e355a9e361": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.65
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.65}"
+ },
+ "ebf6ea0d6b76ce2c": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "good way to order food whenever you are not interested to cook for yourself 😊"
+    }
+   ],
+   "key_topics": [
+    "food ordering",
+    "convenience"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"good way to order food whenever you are not interested to cook for yourself 😊\"}\n  ],\n  \"key_topics\": [\"food ordering\", \"convenience\"],\n  \"confidence\": 0.82\n}"
+ },
+ "ef7a6781102389f8": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Positive",
+     "evidence": "super service"
+    }
+   ],
+   "key_topics": [
+    "service quality"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Positive\", \"evidence\": \"super service\"}], \"key_topics\": [\"service quality\"], \"confidence\": 0.6}"
+ },
+ "649e9b955dcb7ab9": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "poor service",
+    "general dissatisfaction"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [], \"key_topics\": [\"poor service\", \"general dissatisfaction\"], \"confidence\": 0.7}"
+ },
+ "605fa7a6076db62b": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "food quality"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"food quality\"], \"confidence\": 0.5}"
+ },
+ "bd5d3f02b4055dd1": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "The delivery is super fast, and the service is excellent."
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "My order arrived on time, and the delivery partner was very polite and friendly."
+    }
+   ],
+   "key_topics": [
+    "fast delivery",
+    "on-time order",
+    "polite delivery partner"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"The delivery is super fast, and the service is excellent.\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"My order arrived on time, and the delivery partner was very polite and friendly.\"}], \"key_topics\": [\"fast delivery\", \"on-time order\", \"polite delivery partner\"], \"confidence\": 0.95}"
+ },
+ "33a6af7397d6ac5d": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "I am not able to login again showing loging using previous account still using same old no."
+    }
+   ],
+   "key_topics": [
+    "login failure",
+    "old account number",
+    "account switching"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"I am not able to login again showing loging using previous account still using same old no.\"}\n  ],\n  \"key_topics\": [\"login failure\", \"old account number\", \"account switching\"],\n  \"confidence\": 0.82\n}"
+ },
+ "2a836586135c2a57": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "fast Karo delevery"
+    }
+   ],
+   "key_topics": [
+    "slow delivery",
+    "delivery speed"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"fast Karo delevery\"}\n  ],\n  \"key_topics\": [\"slow delivery\", \"delivery speed\"],\n  \"confidence\": 0.6\n}"
+ },
+ "c8cd74643be51636": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "ambiguous"
+   ],
+   "confidence": 0.2
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"ambiguous\"], \"confidence\": 0.2}"
+ },
+ "9a81c79a4f0807b3": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "coco cola was ultimate nice i give five star ⭐⭐⭐⭐⭐ nice order many order panunga nice very nice the taste was ultimate"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "the pizza was damage"
+    }
+   ],
+   "key_topics": [
+    "damaged item",
+    "food taste",
+    "repeat order"
+   ],
+   "confidence": 0.74
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"coco cola was ultimate nice i give five star ⭐⭐⭐⭐⭐ nice order many order panunga nice very nice the taste was ultimate\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"the pizza was damage\"}\n  ],\n  \"key_topics\": [\"damaged item\", \"food taste\", \"repeat order\"],\n  \"confidence\": 0.74\n}"
+ },
+ "8678e47531eae3d2": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "helpful"
+   ],
+   "confidence": 0.3
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"helpful\"], \"confidence\": 0.3}"
+ },
+ "c82574735f1f67e4": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "delivery is very bad swiggy"
+    }
+   ],
+   "key_topics": [
+    "delivery quality",
+    "late delivery"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"delivery is very bad swiggy\"}\n  ],\n  \"key_topics\": [\"delivery quality\", \"late delivery\"],\n  \"confidence\": 0.9\n}"
+ },
+ "e57e4b6ae5a1614a": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "60min me order aayga bol 90min kar diye aur phir bolte hai Order cancel kar do pura refund mil jyga."
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "order cancellation",
+    "refund"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"60min me order aayga bol 90min kar diye aur phir bolte hai Order cancel kar do pura refund mil jyga.\"}], \"key_topics\": [\"delivery delay\", \"order cancellation\", \"refund\"], \"confidence\": 0.85}"
+ },
+ "d8776e3c13bb8bf9": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "User Interface",
+     "sentiment": "Positive",
+     "evidence": "most beautiful app for food"
+    }
+   ],
+   "key_topics": [
+    "beautiful design",
+    "food app"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"User Interface\", \"sentiment\": \"Positive\", \"evidence\": \"most beautiful app for food\"}\n  ],\n  \"key_topics\": [\"beautiful design\", \"food app\"],\n  \"confidence\": 0.85\n}"
+ },
+ "ee3a54a7b96c1c1c": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "vague praise",
+    "taste"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"vague praise\", \"taste\"], \"confidence\": 0.25}"
+ },
+ "90efa664ea9860da": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Performance",
+     "sentiment": "Positive",
+     "evidence": "quickly dishes"
+    }
+   ],
+   "key_topics": [
+    "fast service",
+    "enjoyable experience"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Performance\", \"sentiment\": \"Positive\", \"evidence\": \"quickly dishes\"}\n  ],\n  \"key_topics\": [\"fast service\", \"enjoyable experience\"],\n  \"confidence\": 0.72\n}"
+ },
+ "24a44b91e800162b": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "food selection",
+    "healthy food",
+    "delivery speed"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"food selection\", \"healthy food\", \"delivery speed\"], \"confidence\": 0.25}"
+ },
+ "ce073b56e25d867b": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general satisfaction"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general satisfaction\"], \"confidence\": 0.72}"
+ },
+ "7a72b874bfdd76ec": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear text",
+    "ambiguous"
+   ],
+   "confidence": 0.2
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Neutral\",\n  \"aspects\": [],\n  \"key_topics\": [\"unclear text\", \"ambiguous\"],\n  \"confidence\": 0.2\n}"
+ },
+ "720fac4f0231ca9d": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Worst Customer Support."
+    }
+   ],
+   "key_topics": [
+    "customer support",
+    "switching to competitor",
+    "food delivery"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Worst Customer Support.\"}\n  ],\n  \"key_topics\": [\"customer support\", \"switching to competitor\", \"food delivery\"],\n  \"confidence\": 0.93\n}"
+ },
+ "ca36c7d877dba02b": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "I want to cancel swiggy plus"
+    }
+   ],
+   "key_topics": [
+    "subscription cancellation",
+    "swiggy plus",
+    "membership"
+   ],
+   "confidence": 0.55
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"I want to cancel swiggy plus\"}], \"key_topics\": [\"subscription cancellation\", \"swiggy plus\", \"membership\"], \"confidence\": 0.55}"
+ },
+ "844347e54f00c4b9": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "general feedback"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"general feedback\"], \"confidence\": 0.25}"
+ },
+ "2ab8550ce0ca58b4": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "the app randomly refreshes and takes me back to the home page, forcing me to start all over again"
+    },
+    {
+     "aspect_name": "User Interface",
+     "sentiment": "Negative",
+     "evidence": "I need to scroll through the restaurant list from top to bottom to compare ratings, prices and reviews before deciding"
+    },
+    {
+     "aspect_name": "Ease of Use",
+     "sentiment": "Negative",
+     "evidence": "It's extremely annoying and wastes a lot of time."
+    }
+   ],
+   "key_topics": [
+    "app randomly refreshes",
+    "lost browsing position",
+    "restaurant comparison",
+    "competitor comparison"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\n      \"aspect_name\": \"Reliability\",\n      \"sentiment\": \"Negative\",\n      \"evidence\": \"the app randomly refreshes and takes me back to the home page, forcing me to start all over again\"\n    },\n    {\n      \"aspect_name\": \"User Interface\",\n      \"sentiment\": \"Negative\",\n      \"evidence\": \"I need to scroll through the restaurant list from top to bottom to compare ratings, prices and reviews before deciding\"\n    },\n    {\n      \"aspect_name\": \"Ease of Use\",\n      \"sentiment\": \"Negative\",\n      \"evidence\": \"It's extremely annoying and wastes a lot of time.\"\n    }\n  ],\n  \"key_topics\": [\"app randomly refreshes\", \"lost browsing position\", \"restaurant comparison\", \"competitor comparison\"],\n  \"confidence\": 0.93\n}"
+ },
+ "1e754a850a2f94cc": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "User Interface",
+     "sentiment": "Positive",
+     "evidence": "very butyfull appp"
+    }
+   ],
+   "key_topics": [
+    "beautiful design",
+    "appearance"
+   ],
+   "confidence": 0.8
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"User Interface\", \"sentiment\": \"Positive\", \"evidence\": \"very butyfull appp\"}], \"key_topics\": [\"beautiful design\", \"appearance\"], \"confidence\": 0.8}"
+ },
+ "3a6c609cbdabd3e7": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear",
+    "no meaningful content"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Neutral\",\n  \"aspects\": [],\n  \"key_topics\": [\"unclear\", \"no meaningful content\"],\n  \"confidence\": 0.1\n}"
+ },
+ "0da51f7599d60b5e": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "good discounts"
+    }
+   ],
+   "key_topics": [
+    "discounts",
+    "offers"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"good discounts\"}\n  ],\n  \"key_topics\": [\"discounts\", \"offers\"],\n  \"confidence\": 0.72\n}"
+ },
+ "73513246fba39af1": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "rate is too much don't buy on Swiggy"
+    }
+   ],
+   "key_topics": [
+    "high price",
+    "pricing",
+    "not recommended"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"rate is too much don't buy on Swiggy\"}], \"key_topics\": [\"high price\", \"pricing\", \"not recommended\"], \"confidence\": 0.72}"
+ },
+ "3ef4bf8059b6e1bd": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "food order",
+    "delivery pending"
+   ],
+   "confidence": 0.3
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"food order\", \"delivery pending\"], \"confidence\": 0.3}"
+ },
+ "705db0603fd54314": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.8
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.8\n}"
+ },
+ "cc6c473a90941f23": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "when complained waisted my tim saying to wait for delivery"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Didn't not deliver my order multiple times"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "last refund also I am yet to receive"
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "Again my order is not being delivered neither is it being confirm whether delivery will be done"
+    }
+   ],
+   "key_topics": [
+    "order not delivered",
+    "refund pending",
+    "order cancellation",
+    "poor support response"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"when complained waisted my tim saying to wait for delivery\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Didn't not deliver my order multiple times\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"last refund also I am yet to receive\"},\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"Again my order is not being delivered neither is it being confirm whether delivery will be done\"}\n  ],\n  \"key_topics\": [\"order not delivered\", \"refund pending\", \"order cancellation\", \"poor support response\"],\n  \"confidence\": 0.95\n}"
+ },
+ "87f78efd13aa4335": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Terrible Terrible Customer Service"
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "no accountability for the orders you've placed"
+    }
+   ],
+   "key_topics": [
+    "poor customer service",
+    "order accountability",
+    "trust/safety warning"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Terrible Terrible Customer Service\"},\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"no accountability for the orders you've placed\"}\n  ],\n  \"key_topics\": [\"poor customer service\", \"order accountability\", \"trust/safety warning\"],\n  \"confidence\": 0.93\n}"
+ },
+ "59ebb5e916676ab5": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "pending review",
+    "delivery"
+   ],
+   "confidence": 0.15
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"pending review\", \"delivery\"], \"confidence\": 0.15}"
+ },
+ "1b8348dd12fbc285": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "too much GST and charges"
+    }
+   ],
+   "key_topics": [
+    "extra charges",
+    "GST",
+    "pricing"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"too much GST and charges\"}\n  ],\n  \"key_topics\": [\"extra charges\", \"GST\", \"pricing\"],\n  \"confidence\": 0.72\n}"
+ },
+ "b518dc4b4fb369e5": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear",
+    "gibberish text"
+   ],
+   "confidence": 0.15
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear\", \"gibberish text\"], \"confidence\": 0.15}"
+ },
+ "8528f5e2122424c4": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "This is the second time my order has been delayed by over an hour. Even at 8:32 PM, it was still undelivered."
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "The delivery partner asked me to contact the company, saying he had other orders to pick up. What about hungry customers who have already paid? No accountability, no proper service."
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "no accountability",
+    "customer support",
+    "lost trust"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"This is the second time my order has been delayed by over an hour. Even at 8:32 PM, it was still undelivered.\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"The delivery partner asked me to contact the company, saying he had other orders to pick up. What about hungry customers who have already paid? No accountability, no proper service.\"}\n  ],\n  \"key_topics\": [\"delivery delay\", \"no accountability\", \"customer support\", \"lost trust\"],\n  \"confidence\": 0.95\n}"
+ },
+ "17dcfde390cb3e89": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "unable to deliver food on-time"
+    }
+   ],
+   "key_topics": [
+    "late delivery",
+    "food delivery"
+   ],
+   "confidence": 0.88
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"unable to deliver food on-time\"}\n  ],\n  \"key_topics\": [\"late delivery\", \"food delivery\"],\n  \"confidence\": 0.88\n}"
+ },
+ "869ad32d9b38b6e5": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "Unreliable service."
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "when I reached out to their support team for an issue they asked me to select an option to proceed further and the options were never displayed!"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Still they took 56 min to resolve my issue! Pathetic!"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "non working or buggy \"Order not delivered\" option"
+    }
+   ],
+   "key_topics": [
+    "unreliable service",
+    "support options not displayed",
+    "buggy order not delivered option",
+    "slow issue resolution"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"Unreliable service.\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"when I reached out to their support team for an issue they asked me to select an option to proceed further and the options were never displayed!\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Still they took 56 min to resolve my issue! Pathetic!\"},\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"non working or buggy \\\"Order not delivered\\\" option\"}\n  ],\n  \"key_topics\": [\"unreliable service\", \"support options not displayed\", \"buggy order not delivered option\", \"slow issue resolution\"],\n  \"confidence\": 0.95\n}"
+ },
+ "2f8d699ccc60ac14": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Ease of Use",
+     "sentiment": "Positive",
+     "evidence": "very nice, convenient app thanks Swiggy"
+    }
+   ],
+   "key_topics": [
+    "convenience",
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Ease of Use\", \"sentiment\": \"Positive\", \"evidence\": \"very nice, convenient app thanks Swiggy\"}\n  ],\n  \"key_topics\": [\"convenience\", \"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "810f1b51229db81d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "delivery excellent Budget friendly"
+    }
+   ],
+   "key_topics": [
+    "fast delivery",
+    "affordable pricing"
+   ],
+   "confidence": 0.78
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"delivery excellent Budget friendly\"}\n  ],\n  \"key_topics\": [\"fast delivery\", \"affordable pricing\"],\n  \"confidence\": 0.78\n}"
+ },
+ "b69c3b2764ad9d7e": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Worst customer care support with no resolution."
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Just eats the people money along with restaurant."
+    }
+   ],
+   "key_topics": [
+    "poor customer support",
+    "no resolution",
+    "money loss",
+    "switching to competitor"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Worst customer care support with no resolution.\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Just eats the people money along with restaurant.\"}\n  ],\n  \"key_topics\": [\"poor customer support\", \"no resolution\", \"money loss\", \"switching to competitor\"],\n  \"confidence\": 0.95\n}"
+ },
+ "df19ac2ef8fd94cb": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "the Swiggy app keeps showing an error"
+    }
+   ],
+   "key_topics": [
+    "photo upload error",
+    "refund request",
+    "complaint"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"the Swiggy app keeps showing an error\"}], \"key_topics\": [\"photo upload error\", \"refund request\", \"complaint\"], \"confidence\": 0.85}"
+ },
+ "ac621ece29af37cc": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "12df3b7270ddd6eb": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "its always taste amazing"
+    }
+   ],
+   "key_topics": [
+    "food taste",
+    "quality"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"its always taste amazing\"}], \"key_topics\": [\"food taste\", \"quality\"], \"confidence\": 0.72}"
+ },
+ "6626cb5979878c53": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "Never updates the delivery time based on the delays"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Always show 10 minutes delivery for food but takes more than 30 minutes at the least."
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "inaccurate delivery time",
+    "ETA not updated"
+   ],
+   "confidence": 0.88
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"Never updates the delivery time based on the delays\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Always show 10 minutes delivery for food but takes more than 30 minutes at the least.\"}], \"key_topics\": [\"delivery delay\", \"inaccurate delivery time\", \"ETA not updated\"], \"confidence\": 0.88}"
+ },
+ "a9484bfb891377d0": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "charges is very high"
+    }
+   ],
+   "key_topics": [
+    "high charges",
+    "pricing"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"charges is very high\"}\n  ],\n  \"key_topics\": [\"high charges\", \"pricing\"],\n  \"confidence\": 0.72\n}"
+ },
+ "58828202159b3508": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "d9ba1864269b5cf5": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "order Le Lo aur FIR delivery partner apni location band kar deta hai FIR Samne wala customer bus wait Karta rahata Hai kab order aaega aur order Lekar Aata hi nahin hai"
+    }
+   ],
+   "key_topics": [
+    "order not delivered",
+    "delivery partner location off",
+    "customer waiting"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"order Le Lo aur FIR delivery partner apni location band kar deta hai FIR Samne wala customer bus wait Karta rahata Hai kab order aaega aur order Lekar Aata hi nahin hai\"}], \"key_topics\": [\"order not delivered\", \"delivery partner location off\", \"customer waiting\"], \"confidence\": 0.85}"
+ },
+ "1003bef40087acdc": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.85}"
+ },
+ "d7d5dcc369426e2e": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "vague praise"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"vague praise\"], \"confidence\": 0.25}"
+ },
+ "23384e6ae85686b7": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "ambiguous",
+    "no detail"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"ambiguous\", \"no detail\"], \"confidence\": 0.25}"
+ },
+ "54d519e796e1733d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "good offer"
+    }
+   ],
+   "key_topics": [
+    "offers",
+    "deals"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"good offer\"}\n  ],\n  \"key_topics\": [\"offers\", \"deals\"],\n  \"confidence\": 0.6\n}"
+ },
+ "3475ee8e72347936": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "Swiggy is not delivering the same product and they don't resolve complain showed chilled soft drink and delivered hot"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "they don't resolve complain"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "they are forcing gig worker to deliver forcely. they deducted almost 300 from his salary. it is atrocity and peak exploitation of delivery man"
+    }
+   ],
+   "key_topics": [
+    "wrong product delivered",
+    "unresolved complaint",
+    "delivery partner penalty",
+    "worker exploitation"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"Swiggy is not delivering the same product and they don't resolve complain showed chilled soft drink and delivered hot\"}, {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"they don't resolve complain\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"they are forcing gig worker to deliver forcely. they deducted almost 300 from his salary. it is atrocity and peak exploitation of delivery man\"}], \"key_topics\": [\"wrong product delivered\", \"unresolved complaint\", \"delivery partner penalty\", \"worker exploitation\"], \"confidence\": 0.93}"
+ },
+ "5e7044c7bbe35641": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "khane ke badle me voucher de rhe h upr se non refundable h"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "mujhe mere paise vps chiye 😭😭😭 m student hu mere pass itne paise nhi h"
+    }
+   ],
+   "key_topics": [
+    "refund",
+    "voucher instead of food",
+    "non-refundable",
+    "money loss"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"khane ke badle me voucher de rhe h upr se non refundable h\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"mujhe mere paise vps chiye 😭😭😭 m student hu mere pass itne paise nhi h\"}], \"key_topics\": [\"refund\", \"voucher instead of food\", \"non-refundable\", \"money loss\"], \"confidence\": 0.92}"
+ },
+ "398586014924ca8f": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "the app shows arrived at location when delivery guy is at restaurant"
+    }
+   ],
+   "key_topics": [
+    "delivery status tracking",
+    "inaccurate location",
+    "order tracking"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"the app shows arrived at location when delivery guy is at restaurant\"}], \"key_topics\": [\"delivery status tracking\", \"inaccurate location\", \"order tracking\"], \"confidence\": 0.82}"
+ },
+ "e32213b2dc3c2679": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "response",
+    "general praise"
+   ],
+   "confidence": 0.4
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"response\", \"general praise\"], \"confidence\": 0.4}"
+ },
+ "836b6147506a3738": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "good food delivery service app"
+    }
+   ],
+   "key_topics": [
+    "food delivery",
+    "general praise"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"good food delivery service app\"}], \"key_topics\": [\"food delivery\", \"general praise\"], \"confidence\": 0.72}"
+ },
+ "a0552fb5a99f2c42": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "good delivery person"
+    }
+   ],
+   "key_topics": [
+    "delivery"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"good delivery person\"}], \"key_topics\": [\"delivery\"], \"confidence\": 0.5}"
+ },
+ "cebbc974d4876339": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "super late as always"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "high price"
+    }
+   ],
+   "key_topics": [
+    "late delivery",
+    "high price",
+    "recurring issue"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"super late as always\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"high price\"}\n  ],\n  \"key_topics\": [\"late delivery\", \"high price\", \"recurring issue\"],\n  \"confidence\": 0.72\n}"
+ },
+ "97d5411d647adc6c": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "general thanks",
+    "no app detail"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Neutral\",\n  \"aspects\": [],\n  \"key_topics\": [\"general thanks\", \"no app detail\"],\n  \"confidence\": 0.25\n}"
+ },
+ "e26b12b85f77ded1": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "it is very disheartening to see that Swiggy is relying on text based search"
+    },
+    {
+     "aspect_name": "Ease of Use",
+     "sentiment": "Negative",
+     "evidence": "It leads to consistent confusion and repeatedly get lost in exploring through the search results"
+    }
+   ],
+   "key_topics": [
+    "search functionality",
+    "text-based search",
+    "confusing results",
+    "navigation"
+   ],
+   "confidence": 0.88
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"it is very disheartening to see that Swiggy is relying on text based search\"}, {\"aspect_name\": \"Ease of Use\", \"sentiment\": \"Negative\", \"evidence\": \"It leads to consistent confusion and repeatedly get lost in exploring through the search results\"}], \"key_topics\": [\"search functionality\", \"text-based search\", \"confusing results\", \"navigation\"], \"confidence\": 0.88}"
+ },
+ "047df9c164214b5c": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "vague comment",
+    "safety concern"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"vague comment\", \"safety concern\"], \"confidence\": 0.25}"
+ },
+ "b4d333c375e99e94": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "delivery late"
+    }
+   ],
+   "key_topics": [
+    "delivery delay"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"delivery late\"}\n  ],\n  \"key_topics\": [\"delivery delay\"],\n  \"confidence\": 0.7\n}"
+ },
+ "f0066019438a77f8": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "In their help support they literally closed my chat saying that they'll get back via email but no response from your team even though I emailed still no updates yet"
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "what's wrong with the service? I'm disappointed. it's my mom's birthday and all ruined thanks to Swiggy"
+    }
+   ],
+   "key_topics": [
+    "failed service",
+    "unresponsive support",
+    "no email reply",
+    "uninstalling app"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"In their help support they literally closed my chat saying that they'll get back via email but no response from your team even though I emailed still no updates yet\"},\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"what's wrong with the service? I'm disappointed. it's my mom's birthday and all ruined thanks to Swiggy\"}\n  ],\n  \"key_topics\": [\"failed service\", \"unresponsive support\", \"no email reply\", \"uninstalling app\"],\n  \"confidence\": 0.95\n}"
+ },
+ "a330e49c420e3c13": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "fast delivery with polite manner"
+    }
+   ],
+   "key_topics": [
+    "fast delivery",
+    "polite staff"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"fast delivery with polite manner\"}], \"key_topics\": [\"fast delivery\", \"polite staff\"], \"confidence\": 0.72}"
+ },
+ "87fe4b9fd92d0d05": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "very less discount"
+    }
+   ],
+   "key_topics": [
+    "discount",
+    "offers"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"very less discount\"}], \"key_topics\": [\"discount\", \"offers\"], \"confidence\": 0.6}"
+ },
+ "09b4b1a564369970": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "User Interface",
+     "sentiment": "Negative",
+     "evidence": "Please improve app ui for dark mode."
+    }
+   ],
+   "key_topics": [
+    "dark mode",
+    "UI improvement"
+   ],
+   "confidence": 0.62
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"User Interface\", \"sentiment\": \"Negative\", \"evidence\": \"Please improve app ui for dark mode.\"}\n  ],\n  \"key_topics\": [\"dark mode\", \"UI improvement\"],\n  \"confidence\": 0.62\n}"
+ },
+ "73e1c27fb02d5064": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Delivery partners so late not on time food vo kfc waste of money"
+    }
+   ],
+   "key_topics": [
+    "late delivery",
+    "waste of money",
+    "food quality"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Delivery partners so late not on time food vo kfc waste of money\"}\n  ],\n  \"key_topics\": [\"late delivery\", \"waste of money\", \"food quality\"],\n  \"confidence\": 0.92\n}"
+ },
+ "53e17a1d57b51b0b": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "general dissatisfaction",
+    "no specific issue mentioned"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [],\n  \"key_topics\": [\"general dissatisfaction\", \"no specific issue mentioned\"],\n  \"confidence\": 0.85\n}"
+ },
+ "053c5ad8e819098e": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "fast delivery"
+    }
+   ],
+   "key_topics": [
+    "fast delivery",
+    "order fulfillment"
+   ],
+   "confidence": 0.65
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"fast delivery\"}], \"key_topics\": [\"fast delivery\", \"order fulfillment\"], \"confidence\": 0.65}"
+ },
+ "23abf31184344e70": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "very bad roll no taste 🤮"
+    }
+   ],
+   "key_topics": [
+    "food quality",
+    "taste",
+    "bad product"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"very bad roll no taste 🤮\"}], \"key_topics\": [\"food quality\", \"taste\", \"bad product\"], \"confidence\": 0.85}"
+ },
+ "f9da50f9fd205a10": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "food quality",
+    "taste"
+   ],
+   "confidence": 0.8
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"food quality\", \"taste\"], \"confidence\": 0.8}"
+ },
+ "e96e4ad4d0bc64bc": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "recommendation"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"recommendation\"], \"confidence\": 0.9}"
+ },
+ "1b9ec080e7371ec3": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Charging an unnecessary ₹18 platform fee on every order alongside ₹15–₹25 extra for basic food packaging is completely unfair."
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Delivering food in a spill-free container is a basic obligation, not an optional add-on"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "even paid memberships do not stop these layered checkout surcharges"
+    }
+   ],
+   "key_topics": [
+    "platform fee",
+    "packaging charges",
+    "membership benefits",
+    "checkout surcharges"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Charging an unnecessary ₹18 platform fee on every order alongside ₹15–₹25 extra for basic food packaging is completely unfair.\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Delivering food in a spill-free container is a basic obligation, not an optional add-on\"}, {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"even paid memberships do not stop these layered checkout surcharges\"}], \"key_topics\": [\"platform fee\", \"packaging charges\", \"membership benefits\", \"checkout surcharges\"], \"confidence\": 0.95}"
+ },
+ "6aa8c1babbcbf803": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "worst app for food delivery"
+    }
+   ],
+   "key_topics": [
+    "food delivery",
+    "worst experience",
+    "no zero star option"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"worst app for food delivery\"}], \"key_topics\": [\"food delivery\", \"worst experience\", \"no zero star option\"], \"confidence\": 0.95}"
+ },
+ "fafe97f7def328bb": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.65
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.65}"
+ },
+ "f66600b9fe43256a": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "app quality"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"app quality\"], \"confidence\": 0.85}"
+ },
+ "5fbc100e2bdfeff1": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "best products"
+    }
+   ],
+   "key_topics": [
+    "product quality"
+   ],
+   "confidence": 0.62
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"best products\"}\n  ],\n  \"key_topics\": [\"product quality\"],\n  \"confidence\": 0.62\n}"
+ },
+ "4bfddc7885b80574": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "this is the best food delivery app as compared to other delivery app"
+    }
+   ],
+   "key_topics": [
+    "food delivery",
+    "app comparison"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"this is the best food delivery app as compared to other delivery app\"}], \"key_topics\": [\"food delivery\", \"app comparison\"], \"confidence\": 0.85}"
+ },
+ "c92efdc1d7eb9a2b": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "I have today given images but no response customer care"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "don't buy expiry products given"
+    }
+   ],
+   "key_topics": [
+    "expired products",
+    "no customer care response",
+    "food quality"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"I have today given images but no response customer care\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"don't buy expiry products given\"}\n  ],\n  \"key_topics\": [\"expired products\", \"no customer care response\", \"food quality\"],\n  \"confidence\": 0.92\n}"
+ },
+ "483f5cef5f2f71ce": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.7}"
+ },
+ "9e9b49667441cd9c": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "order on train food is very bad"
+    }
+   ],
+   "key_topics": [
+    "train food order",
+    "poor service"
+   ],
+   "confidence": 0.75
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"order on train food is very bad\"}\n  ],\n  \"key_topics\": [\"train food order\", \"poor service\"],\n  \"confidence\": 0.75\n}"
+ },
+ "24be46fb34942206": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "didn't pick customer executive calls"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "the delivery partner( Karan) Nakodar, Jalandhar pick the order and didn't delivered"
+    }
+   ],
+   "key_topics": [
+    "order not delivered",
+    "unresponsive support",
+    "delivery partner"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"didn't pick customer executive calls\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"the delivery partner( Karan) Nakodar, Jalandhar pick the order and didn't delivered\"}], \"key_topics\": [\"order not delivered\", \"unresponsive support\", \"delivery partner\"], \"confidence\": 0.92}"
+ },
+ "19784b74a4f8cae0": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "fast delivery boy"
+    }
+   ],
+   "key_topics": [
+    "fast delivery",
+    "delivery staff"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"fast delivery boy\"}], \"key_topics\": [\"fast delivery\", \"delivery staff\"], \"confidence\": 0.6}"
+ },
+ "f85b43067a280d4c": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "ca047e9889ec5659": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Worst customer care experience. They never resolve your issue."
+    }
+   ],
+   "key_topics": [
+    "customer support",
+    "unresolved issue"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Worst customer care experience. They never resolve your issue.\"}], \"key_topics\": [\"customer support\", \"unresolved issue\"], \"confidence\": 0.95}"
+ },
+ "7337e5348e6ecc1d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "affection for app"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"affection for app\"], \"confidence\": 0.7}"
+ },
+ "bdcd6b020f116a49": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "excess GST charges"
+    }
+   ],
+   "key_topics": [
+    "excess GST charges",
+    "billing",
+    "pricing"
+   ],
+   "confidence": 0.62
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"excess GST charges\"}\n  ],\n  \"key_topics\": [\"excess GST charges\", \"billing\", \"pricing\"],\n  \"confidence\": 0.62\n}"
+ },
+ "9cf882de1731e168": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "support is non existent"
+    }
+   ],
+   "key_topics": [
+    "customer support",
+    "no assistance"
+   ],
+   "confidence": 0.88
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"support is non existent\"}\n  ],\n  \"key_topics\": [\"customer support\", \"no assistance\"],\n  \"confidence\": 0.88\n}"
+ },
+ "7a9abd2f4e5801cb": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "fasts delivery"
+    }
+   ],
+   "key_topics": [
+    "fast delivery",
+    "speed"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"fasts delivery\"}], \"key_topics\": [\"fast delivery\", \"speed\"], \"confidence\": 0.5}"
+ },
+ "f41f920d89a678aa": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "no order",
+    "unclear complaint"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"no order\", \"unclear complaint\"], \"confidence\": 0.25}"
+ },
+ "243b7df14a5fcc7e": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "Waiting for Blinkit, Swiggy and Zomato and more to arrive in Soro, Odisha, for more than 6 years"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "but still no proper support or availability updates"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Small towns deserve better choices seriously"
+    }
+   ],
+   "key_topics": [
+    "expansion request",
+    "service availability",
+    "small towns",
+    "no updates"
+   ],
+   "confidence": 0.62
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"Waiting for Blinkit, Swiggy and Zomato and more to arrive in Soro, Odisha, for more than 6 years\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"but still no proper support or availability updates\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Small towns deserve better choices seriously\"}\n  ],\n  \"key_topics\": [\"expansion request\", \"service availability\", \"small towns\", \"no updates\"],\n  \"confidence\": 0.62\n}"
+ },
+ "5f96ed3f63d91e5b": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "taking too long to cancel the order"
+    }
+   ],
+   "key_topics": [
+    "order cancellation",
+    "slow process"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"taking too long to cancel the order\"}], \"key_topics\": [\"order cancellation\", \"slow process\"], \"confidence\": 0.72}"
+ },
+ "3ea69fcbc395c5e2": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.75
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.75}"
+ },
+ "8197f22f102b4b85": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Pricing is very high as per quality."
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Most of the Ads are SCAM."
+    }
+   ],
+   "key_topics": [
+    "pricing",
+    "value for money",
+    "scam ads"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Pricing is very high as per quality.\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Most of the Ads are SCAM.\"}\n  ],\n  \"key_topics\": [\"pricing\", \"value for money\", \"scam ads\"],\n  \"confidence\": 0.9\n}"
+ },
+ "c602f43e1daf86aa": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "service quality"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"service quality\"], \"confidence\": 0.6}"
+ },
+ "2b41b12fd9bcf023": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "so much good service"
+    }
+   ],
+   "key_topics": [
+    "good service",
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"so much good service\"}\n  ],\n  \"key_topics\": [\"good service\", \"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "6d785acc7d4ce49f": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.8
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.8}"
+ },
+ "50cc4507cacfe50e": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "trust"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\", \"trust\"],\n  \"confidence\": 0.6\n}"
+ },
+ "e37ea3e6c889009a": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.65
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.65}"
+ },
+ "c54282f67d7bf70c": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "I ordered a burger and fries from McDonald's and the pizza from Pizza Hut were completely oily."
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "It felt like it had been made for 2 days or something and this is not the first time this has happened to me."
+    }
+   ],
+   "key_topics": [
+    "food quality",
+    "oily/stale food",
+    "repeat issue",
+    "bad experience"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"I ordered a burger and fries from McDonald's and the pizza from Pizza Hut were completely oily.\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"It felt like it had been made for 2 days or something and this is not the first time this has happened to me.\"}\n  ],\n  \"key_topics\": [\"food quality\", \"oily/stale food\", \"repeat issue\", \"bad experience\"],\n  \"confidence\": 0.9\n}"
+ },
+ "7e35c55c19dca5cb": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear",
+    "no meaningful content"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear\", \"no meaningful content\"], \"confidence\": 0.1}"
+ },
+ "268077587d837bb5": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "emoji only"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"emoji only\"], \"confidence\": 0.6}"
+ },
+ "b9760c8d6ad61874": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "very good product"
+    }
+   ],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"very good product\"}\n  ],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "661c8cc16ebe6d99": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "always late food is not hot"
+    }
+   ],
+   "key_topics": [
+    "late delivery",
+    "cold food"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"always late food is not hot\"}], \"key_topics\": [\"late delivery\", \"cold food\"], \"confidence\": 0.85}"
+ },
+ "c5c3a5d2ec84793d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Performance",
+     "sentiment": "Positive",
+     "evidence": "Super fast"
+    },
+    {
+     "aspect_name": "Ease of Use",
+     "sentiment": "Positive",
+     "evidence": "super easy"
+    }
+   ],
+   "key_topics": [
+    "speed",
+    "ease of use"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Performance\", \"sentiment\": \"Positive\", \"evidence\": \"Super fast\"},\n    {\"aspect_name\": \"Ease of Use\", \"sentiment\": \"Positive\", \"evidence\": \"super easy\"}\n  ],\n  \"key_topics\": [\"speed\", \"ease of use\"],\n  \"confidence\": 0.82\n}"
+ },
+ "b0a3f14ba58a2463": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "service quality"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"service quality\"], \"confidence\": 0.72}"
+ },
+ "7d53ced1ab310fd2": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "dilevery cjarge high"
+    }
+   ],
+   "key_topics": [
+    "delivery charge",
+    "high fees"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"dilevery cjarge high\"}\n  ],\n  \"key_topics\": [\"delivery charge\", \"high fees\"],\n  \"confidence\": 0.72\n}"
+ },
+ "7dd43205f44e88f8": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "no content"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"no content\"], \"confidence\": 0.1}"
+ },
+ "00ae56485a61c731": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "where is the order"
+    }
+   ],
+   "key_topics": [
+    "order status",
+    "delivery delay"
+   ],
+   "confidence": 0.55
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"where is the order\"}], \"key_topics\": [\"order status\", \"delivery delay\"], \"confidence\": 0.55}"
+ },
+ "01fb060c0be68c8e": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "no response from swiggy delivery boy"
+    }
+   ],
+   "key_topics": [
+    "delivery",
+    "no response",
+    "delivery boy"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"no response from swiggy delivery boy\"}\n  ],\n  \"key_topics\": [\"delivery\", \"no response\", \"delivery boy\"],\n  \"confidence\": 0.72\n}"
+ },
+ "c34045c1a1db8d1b": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.5}"
+ },
+ "b97d0aa83338e01c": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "service quality"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"service quality\"], \"confidence\": 0.6}"
+ },
+ "9eded845efab0928": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "timely delivery"
+    }
+   ],
+   "key_topics": [
+    "delivery",
+    "timeliness"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"timely delivery\"}], \"key_topics\": [\"delivery\", \"timeliness\"], \"confidence\": 0.6}"
+ },
+ "f29c460751802a45": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear text"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear text\"], \"confidence\": 0.1}"
+ },
+ "fae58bf754a7b109": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear",
+    "too short"
+   ],
+   "confidence": 0.2
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear\", \"too short\"], \"confidence\": 0.2}"
+ },
+ "5276d8efc83c00e6": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "too short"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"general praise\", \"too short\"], \"confidence\": 0.25}"
+ },
+ "8c0d299e98257b27": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.85}"
+ },
+ "33cdb0b084babe94": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "everytime driver cancels the order"
+    }
+   ],
+   "key_topics": [
+    "order cancellation",
+    "driver cancels",
+    "worst app"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"everytime driver cancels the order\"}\n  ],\n  \"key_topics\": [\"order cancellation\", \"driver cancels\", \"worst app\"],\n  \"confidence\": 0.9\n}"
+ },
+ "115dc3606fbf8691": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Performance",
+     "sentiment": "Positive",
+     "evidence": "fast"
+    }
+   ],
+   "key_topics": [
+    "speed"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Performance\", \"sentiment\": \"Positive\", \"evidence\": \"fast\"}], \"key_topics\": [\"speed\"], \"confidence\": 0.5}"
+ },
+ "a6800d3d120327ca": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "missing item",
+    "order issue"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [], \"key_topics\": [\"missing item\", \"order issue\"], \"confidence\": 0.6}"
+ },
+ "3cfd1f9155136511": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "very taste and good food"
+    }
+   ],
+   "key_topics": [
+    "food quality",
+    "taste"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"very taste and good food\"}], \"key_topics\": [\"food quality\", \"taste\"], \"confidence\": 0.72}"
+ },
+ "bc4159bea41e075d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.55
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.55\n}"
+ },
+ "050ffca10dada632": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "very few times swiggy provides discount."
+    }
+   ],
+   "key_topics": [
+    "discounts",
+    "offers",
+    "competitor comparison"
+   ],
+   "confidence": 0.7
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"very few times swiggy provides discount.\"}\n  ],\n  \"key_topics\": [\"discounts\", \"offers\", \"competitor comparison\"],\n  \"confidence\": 0.7\n}"
+ },
+ "c8c9ab28196bf6a8": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "payment dilivery charge extra add avsykta se jayda"
+    }
+   ],
+   "key_topics": [
+    "delivery charges",
+    "extra fees",
+    "pricing"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"payment dilivery charge extra add avsykta se jayda\"}], \"key_topics\": [\"delivery charges\", \"extra fees\", \"pricing\"], \"confidence\": 0.6}"
+ },
+ "da69e8794f91c4f4": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "good delivery"
+    }
+   ],
+   "key_topics": [
+    "delivery"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"good delivery\"}], \"key_topics\": [\"delivery\"], \"confidence\": 0.6}"
+ },
+ "5e6739ee90622409": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "This App Not.Update Anything"
+    }
+   ],
+   "key_topics": [
+    "no updates",
+    "stale content"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"This App Not.Update Anything\"}], \"key_topics\": [\"no updates\", \"stale content\"], \"confidence\": 0.5}"
+ },
+ "d8a04680be5449ad": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "competitor comparison",
+    "preference"
+   ],
+   "confidence": 0.55
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"competitor comparison\", \"preference\"],\n  \"confidence\": 0.55\n}"
+ },
+ "a6c3a0881645a494": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "I immediately report it its says sorry for your inconvenience but we cnt replace or return"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "this app is n0t usefull whn they send you rotten things"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "rice bought when I opened it was full of worms"
+    }
+   ],
+   "key_topics": [
+    "rotten product",
+    "worms in rice",
+    "no return or refund",
+    "health risk"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"I immediately report it its says sorry for your inconvenience but we cnt replace or return\"}, {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"this app is n0t usefull whn they send you rotten things\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"rice bought when I opened it was full of worms\"}], \"key_topics\": [\"rotten product\", \"worms in rice\", \"no return or refund\", \"health risk\"], \"confidence\": 0.95}"
+ },
+ "2830598cf44514c0": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "The automated system gives customers no real way to sort out complaints or issues."
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "it just says your ticket was closed without any resolution. That's not support."
+    }
+   ],
+   "key_topics": [
+    "complaint resolution",
+    "chat support",
+    "ticket closed without resolution",
+    "automated system"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"The automated system gives customers no real way to sort out complaints or issues.\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"it just says your ticket was closed without any resolution. That's not support.\"}\n  ],\n  \"key_topics\": [\"complaint resolution\", \"chat support\", \"ticket closed without resolution\", \"automated system\"],\n  \"confidence\": 0.95\n}"
+ },
+ "b8a16691144dbaee": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear\"], \"confidence\": 0.1}"
+ },
+ "d5290f58e63df72c": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.5}"
+ },
+ "37f6016ec93ae677": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "97a819657ef9b154": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "food quality",
+    "order contents",
+    "missing item"
+   ],
+   "confidence": 0.3
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"food quality\", \"order contents\", \"missing item\"], \"confidence\": 0.3}"
+ },
+ "4619f1b859851f9a": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "their help desk will just take feedback for spoilt products, don't give replacement of product or refund"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "the help desk will keep writing \"I completely understand \" multiple times using a templated message. they have no intention to resolve the customer issue"
+    }
+   ],
+   "key_topics": [
+    "no refund",
+    "no replacement",
+    "templated support replies",
+    "membership charges"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"their help desk will just take feedback for spoilt products, don't give replacement of product or refund\"}, {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"the help desk will keep writing \\\"I completely understand \\\" multiple times using a templated message. they have no intention to resolve the customer issue\"}], \"key_topics\": [\"no refund\", \"no replacement\", \"templated support replies\", \"membership charges\"], \"confidence\": 0.95}"
+ },
+ "6b801a632ad0da49": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Tried contacting customer support but I still didn't get the money or food"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Kulfi items from my delivery was missing and was not able to get it back"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "They have taken 550 rupees from me"
+    }
+   ],
+   "key_topics": [
+    "missing items",
+    "no refund",
+    "unhelpful support",
+    "delivery issue"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Tried contacting customer support but I still didn't get the money or food\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Kulfi items from my delivery was missing and was not able to get it back\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"They have taken 550 rupees from me\"}\n  ],\n  \"key_topics\": [\"missing items\", \"no refund\", \"unhelpful support\", \"delivery issue\"],\n  \"confidence\": 0.93\n}"
+ },
+ "03758843c7aa444d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\"],\n  \"confidence\": 0.72\n}"
+ },
+ "1cbcbef94f065ec8": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "they have audacity to say we cant give you monetary adjustment and Please consider rating the restaurant on Swiggy based on your experience"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "If your complain about the quality issue"
+    }
+   ],
+   "key_topics": [
+    "refund denied",
+    "quality issue",
+    "support response",
+    "complaint handling"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\"overall_sentiment\":\"Negative\",\"aspects\":[{\"aspect_name\":\"Customer Support\",\"sentiment\":\"Negative\",\"evidence\":\"they have audacity to say we cant give you monetary adjustment and Please consider rating the restaurant on Swiggy based on your experience\"},{\"aspect_name\":\"Other\",\"sentiment\":\"Negative\",\"evidence\":\"If your complain about the quality issue\"}],\"key_topics\":[\"refund denied\",\"quality issue\",\"support response\",\"complaint handling\"],\"confidence\":0.9}"
+ },
+ "9b32917ae3beba72": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "cash on delivery is amazing 🤩"
+    }
+   ],
+   "key_topics": [
+    "cash on delivery",
+    "payment option"
+   ],
+   "confidence": 0.75
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"cash on delivery is amazing 🤩\"}\n  ],\n  \"key_topics\": [\"cash on delivery\", \"payment option\"],\n  \"confidence\": 0.75\n}"
+ },
+ "27ba7044830d3ad3": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "unclear",
+    "no meaningful content"
+   ],
+   "confidence": 0.1
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"unclear\", \"no meaningful content\"], \"confidence\": 0.1}"
+ },
+ "afa2e798e3fcec11": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.55
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.55}"
+ },
+ "a979d690e7277023": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "The worst food delivery app I have ever used in my life is to delay orders"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "There is no proper system of delivery Some riders take their time"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "sometimes restaurant customer support is a waste of time"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "if they don't have any proper function to do"
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "rider behaviour",
+    "customer support",
+    "no proper system"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"The worst food delivery app I have ever used in my life is to delay orders\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"There is no proper system of delivery Some riders take their time\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"sometimes restaurant customer support is a waste of time\"},\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"if they don't have any proper function to do\"}\n  ],\n  \"key_topics\": [\"delivery delay\", \"rider behaviour\", \"customer support\", \"no proper system\"],\n  \"confidence\": 0.95\n}"
+ },
+ "57875a8eff273d17": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "people of swiggy are only looting customers better to make food by yourself than to order very costly and low grade quality"
+    }
+   ],
+   "key_topics": [
+    "high prices",
+    "food quality",
+    "value for money"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"people of swiggy are only looting customers better to make food by yourself than to order very costly and low grade quality\"}\n  ],\n  \"key_topics\": [\"high prices\", \"food quality\", \"value for money\"],\n  \"confidence\": 0.92\n}"
+ },
+ "0f97e98e0a299b77": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "earlier solution given was to keep waiting, when one can see delivery partner is not even moving, no compensation offered either"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "delivery was never done"
+    }
+   ],
+   "key_topics": [
+    "delivery not done",
+    "no compensation",
+    "order cancellation",
+    "poor support response"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"earlier solution given was to keep waiting, when one can see delivery partner is not even moving, no compensation offered either\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"delivery was never done\"}], \"key_topics\": [\"delivery not done\", \"no compensation\", \"order cancellation\", \"poor support response\"], \"confidence\": 0.93}"
+ },
+ "7584b50e876cd961": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "సూపర్ సేవ్ money"
+    }
+   ],
+   "key_topics": [
+    "money saving",
+    "savings"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"సూపర్ సేవ్ money\"}], \"key_topics\": [\"money saving\", \"savings\"], \"confidence\": 0.6}"
+ },
+ "77ac806a46bff682": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Really poor customer service!"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "they fail to provide any proper resolution or compensation"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "receiving stale or unfresh food"
+    }
+   ],
+   "key_topics": [
+    "poor customer service",
+    "stale food quality",
+    "no resolution or compensation",
+    "complaint passed to restaurant"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Really poor customer service!\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"they fail to provide any proper resolution or compensation\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"receiving stale or unfresh food\"}\n  ],\n  \"key_topics\": [\"poor customer service\", \"stale food quality\", \"no resolution or compensation\", \"complaint passed to restaurant\"],\n  \"confidence\": 0.95\n}"
+ },
+ "1d3f81c3edfbb91c": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "vague",
+    "mediocre"
+   ],
+   "confidence": 0.2
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"vague\", \"mediocre\"], \"confidence\": 0.2}"
+ },
+ "6704d199da18c625": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "Tired of paying a 'platform fee' just to look at menu prices way higher than takeaway"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "customers decide to hit uninstall. Bye!"
+    }
+   ],
+   "key_topics": [
+    "platform fee",
+    "higher menu prices",
+    "uninstalling app",
+    "switching to competitor"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"Tired of paying a 'platform fee' just to look at menu prices way higher than takeaway\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"customers decide to hit uninstall. Bye!\"}\n  ],\n  \"key_topics\": [\"platform fee\", \"higher menu prices\", \"uninstalling app\", \"switching to competitor\"],\n  \"confidence\": 0.92\n}"
+ },
+ "c4ab45277ef9be39": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "When I contacted Swiggy Support, they said they wouldn't be able to help and that I would have to bear the cost"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "I ordered food but received incorrect items"
+    }
+   ],
+   "key_topics": [
+    "wrong order",
+    "unhelpful support",
+    "no resolution",
+    "cost borne by customer"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"When I contacted Swiggy Support, they said they wouldn't be able to help and that I would have to bear the cost\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"I ordered food but received incorrect items\"}\n  ],\n  \"key_topics\": [\"wrong order\", \"unhelpful support\", \"no resolution\", \"cost borne by customer\"],\n  \"confidence\": 0.93\n}"
+ },
+ "49cbfcc924f73494": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "favorite app"
+   ],
+   "confidence": 0.75
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\", \"favorite app\"],\n  \"confidence\": 0.75\n}"
+ },
+ "df4cc7538fa62799": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "delivery delay",
+    "order cancellation",
+    "late delivery"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [], \"key_topics\": [\"delivery delay\", \"order cancellation\", \"late delivery\"], \"confidence\": 0.93}"
+ },
+ "10bad0a6f7cb5dba": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "I ordered food from Swiggy and it was totally contaminated. Totally unhygienic and unsafe to eat. I felt sick after eating it."
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Customer care also didn't help."
+    }
+   ],
+   "key_topics": [
+    "food contamination",
+    "hygiene",
+    "quality check",
+    "poor customer support"
+   ],
+   "confidence": 0.96
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"I ordered food from Swiggy and it was totally contaminated. Totally unhygienic and unsafe to eat. I felt sick after eating it.\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Customer care also didn't help.\"}\n  ],\n  \"key_topics\": [\"food contamination\", \"hygiene\", \"quality check\", \"poor customer support\"],\n  \"confidence\": 0.96\n}"
+ },
+ "29b916769fab237d": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "slang"
+   ],
+   "confidence": 0.5
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"slang\"], \"confidence\": 0.5}"
+ },
+ "c9d469e1b36467c9": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "login problem my account is not login"
+    }
+   ],
+   "key_topics": [
+    "login issue",
+    "account access"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"login problem my account is not login\"}\n  ],\n  \"key_topics\": [\"login issue\", \"account access\"],\n  \"confidence\": 0.85\n}"
+ },
+ "92e5a74800b1c949": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "food app"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [],\n  \"key_topics\": [\"general praise\", \"food app\"],\n  \"confidence\": 0.85\n}"
+ },
+ "cea1c8c0033d1d79": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\"], \"confidence\": 0.6}"
+ },
+ "78466ce17b7650f2": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "worest service"
+    }
+   ],
+   "key_topics": [
+    "poor service"
+   ],
+   "confidence": 0.75
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"worest service\"}\n  ],\n  \"key_topics\": [\"poor service\"],\n  \"confidence\": 0.75\n}"
+ },
+ "a4fd9cd306fc36e3": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "In past 30 days,5-6 times my order gets picked up,drivers either don't move or magically teleport to my location/non-drivable areas.Possibly fake GPS/emulators."
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "After 2hrs of harassment and Customer care questioning my IQ,all I get is a refund."
+    },
+    {
+     "aspect_name": "Ease of Use",
+     "sentiment": "Negative",
+     "evidence": "Imagine the older generation dealing with this."
+    }
+   ],
+   "key_topics": [
+    "order tracking",
+    "fake GPS",
+    "refund",
+    "customer care"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"In past 30 days,5-6 times my order gets picked up,drivers either don't move or magically teleport to my location/non-drivable areas.Possibly fake GPS/emulators.\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"After 2hrs of harassment and Customer care questioning my IQ,all I get is a refund.\"},\n    {\"aspect_name\": \"Ease of Use\", \"sentiment\": \"Negative\", \"evidence\": \"Imagine the older generation dealing with this.\"}\n  ],\n  \"key_topics\": [\"order tracking\", \"fake GPS\", \"refund\", \"customer care\"],\n  \"confidence\": 0.92\n}"
+ },
+ "6987f20044a50469": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "very poor customer service, 0/10 no customer satisfaction,no proper solution at all"
+    }
+   ],
+   "key_topics": [
+    "poor customer service",
+    "no resolution",
+    "unresolved issue"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"very poor customer service, 0/10 no customer satisfaction,no proper solution at all\"}], \"key_topics\": [\"poor customer service\", \"no resolution\", \"unresolved issue\"], \"confidence\": 0.95}"
+ },
+ "9df493ab03454cf5": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "ambiguous",
+    "single word"
+   ],
+   "confidence": 0.2
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"ambiguous\", \"single word\"], \"confidence\": 0.2}"
+ },
+ "120a37af86f5df89": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "cod order karna pa bohot late order ata h"
+    }
+   ],
+   "key_topics": [
+    "late delivery",
+    "COD order"
+   ],
+   "confidence": 0.82
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"cod order karna pa bohot late order ata h\"}], \"key_topics\": [\"late delivery\", \"COD order\"], \"confidence\": 0.82}"
+ },
+ "6f7a9ca8fff58076": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "they are not responding and the automatic chatbot was rejected my claim. there is no call support."
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "I ordered 3 items in Instamart, but I get only two items"
+    }
+   ],
+   "key_topics": [
+    "missing items",
+    "chatbot claim rejected",
+    "no call support",
+    "unresponsive support"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"they are not responding and the automatic chatbot was rejected my claim. there is no call support.\"},\n    {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"I ordered 3 items in Instamart, but I get only two items\"}\n  ],\n  \"key_topics\": [\"missing items\", \"chatbot claim rejected\", \"no call support\", \"unresponsive support\"],\n  \"confidence\": 0.92\n}"
+ },
+ "45bf28f7c7cdadf0": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "even we can't able to apply coupon also wah they are playing with us"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "swiggy people not doing anything why we have to order from swiggy"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "restaurant people keeping rs 100 item rs 200 and they will give offer in that"
+    }
+   ],
+   "key_topics": [
+    "coupon not applicable",
+    "inflated prices",
+    "offers",
+    "no action from support"
+   ],
+   "confidence": 0.88
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"even we can't able to apply coupon also wah they are playing with us\"}, {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"swiggy people not doing anything why we have to order from swiggy\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"restaurant people keeping rs 100 item rs 200 and they will give offer in that\"}], \"key_topics\": [\"coupon not applicable\", \"inflated prices\", \"offers\", \"no action from support\"], \"confidence\": 0.88}"
+ },
+ "47fab1d310941479": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "can you close you customer service. its useless no issues addressing"
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "and your support mail id also waste. i am followed up 1 day. nothing addressed."
+    },
+    {
+     "aspect_name": "Reliability",
+     "sentiment": "Negative",
+     "evidence": "simply cancelling order without my knowledge. worst of worst service i have seen in current tech world."
+    }
+   ],
+   "key_topics": [
+    "order cancellation",
+    "unresponsive support",
+    "email follow-up",
+    "poor service"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"can you close you customer service. its useless no issues addressing\"}, {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"and your support mail id also waste. i am followed up 1 day. nothing addressed.\"}, {\"aspect_name\": \"Reliability\", \"sentiment\": \"Negative\", \"evidence\": \"simply cancelling order without my knowledge. worst of worst service i have seen in current tech world.\"}], \"key_topics\": [\"order cancellation\", \"unresponsive support\", \"email follow-up\", \"poor service\"], \"confidence\": 0.95}"
+ },
+ "0bb5e9329f190a4f": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "useless app",
+    "waste of time"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [],\n  \"key_topics\": [\"useless app\", \"waste of time\"],\n  \"confidence\": 0.6\n}"
+ },
+ "1ad45653774e8955": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "discourages use",
+    "vague complaint"
+   ],
+   "confidence": 0.4
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [], \"key_topics\": [\"discourages use\", \"vague complaint\"], \"confidence\": 0.4}"
+ },
+ "389ec5f1112d5e95": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "ambiguous"
+   ],
+   "confidence": 0.2
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"ambiguous\"], \"confidence\": 0.2}"
+ },
+ "b2691b4855908949": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "User Interface",
+     "sentiment": "Positive",
+     "evidence": "beautiful"
+    }
+   ],
+   "key_topics": [
+    "general praise",
+    "appearance"
+   ],
+   "confidence": 0.75
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"User Interface\", \"sentiment\": \"Positive\", \"evidence\": \"beautiful\"}\n  ],\n  \"key_topics\": [\"general praise\", \"appearance\"],\n  \"confidence\": 0.75\n}"
+ },
+ "0c38f9e33bb3d687": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "it useful for me"
+    }
+   ],
+   "key_topics": [
+    "usefulness",
+    "general praise"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"it useful for me\"}\n  ],\n  \"key_topics\": [\"usefulness\", \"general praise\"],\n  \"confidence\": 0.85\n}"
+ },
+ "9dc21a4a944f0eda": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "food quality"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"food quality\"], \"confidence\": 0.6}"
+ },
+ "d791e4fd2d6c103b": {
+  "parsed": {
+   "overall_sentiment": "Neutral",
+   "aspects": [],
+   "key_topics": [
+    "authenticity"
+   ],
+   "confidence": 0.25
+  },
+  "raw": "{\"overall_sentiment\": \"Neutral\", \"aspects\": [], \"key_topics\": [\"authenticity\"], \"confidence\": 0.25}"
+ },
+ "7c7804ef52c0b713": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "why charging handling fees?"
+    }
+   ],
+   "key_topics": [
+    "handling fees",
+    "extra charges"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"why charging handling fees?\"}], \"key_topics\": [\"handling fees\", \"extra charges\"], \"confidence\": 0.6}"
+ },
+ "09918e1a98d84cce": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "they will not offer any type of compensation even if we mail them on the gmail they will directly reject by saying that this is not a issue will not provide compensation"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "They will advertise that the food will be delivered in 10 to 15 minutes or 20 minutes but then sometimes it takes more than 50 minutes and the order gets cold and the food experience will get ruined"
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "no compensation",
+    "cold food",
+    "support rejection"
+   ],
+   "confidence": 0.85
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"they will not offer any type of compensation even if we mail them on the gmail they will directly reject by saying that this is not a issue will not provide compensation\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"They will advertise that the food will be delivered in 10 to 15 minutes or 20 minutes but then sometimes it takes more than 50 minutes and the order gets cold and the food experience will get ruined\"}\n  ],\n  \"key_topics\": [\"delivery delay\", \"no compensation\", \"cold food\", \"support rejection\"],\n  \"confidence\": 0.85\n}"
+ },
+ "a655615ee1ad8cfb": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "everything is a bot. can't resolve something as simple as 'order not delivered'"
+    },
+    {
+     "aspect_name": "Features",
+     "sentiment": "Negative",
+     "evidence": "a food delivery app without a mechanism to initiate refund in case of no delivery"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "went down the drain"
+    }
+   ],
+   "key_topics": [
+    "no refund option",
+    "bot support",
+    "order not delivered",
+    "unresolved complaint"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"everything is a bot. can't resolve something as simple as 'order not delivered'\"},\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Negative\", \"evidence\": \"a food delivery app without a mechanism to initiate refund in case of no delivery\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"went down the drain\"}\n  ],\n  \"key_topics\": [\"no refund option\", \"bot support\", \"order not delivered\", \"unresolved complaint\"],\n  \"confidence\": 0.95\n}"
+ },
+ "34bd78b6a57af7d2": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "Everytime i order from instamart i get rotten food plus the charges are so high."
+    }
+   ],
+   "key_topics": [
+    "rotten food",
+    "high charges",
+    "order quality"
+   ],
+   "confidence": 0.92
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"Everytime i order from instamart i get rotten food plus the charges are so high.\"}\n  ],\n  \"key_topics\": [\"rotten food\", \"high charges\", \"order quality\"],\n  \"confidence\": 0.92\n}"
+ },
+ "57cbb3eb190c0c03": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Performance",
+     "sentiment": "Positive",
+     "evidence": "fast service"
+    }
+   ],
+   "key_topics": [
+    "speed",
+    "general praise"
+   ],
+   "confidence": 0.72
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Performance\", \"sentiment\": \"Positive\", \"evidence\": \"fast service\"}\n  ],\n  \"key_topics\": [\"speed\", \"general praise\"],\n  \"confidence\": 0.72\n}"
+ },
+ "4ef4ae54d8d3e904": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "very legit oder"
+    }
+   ],
+   "key_topics": [
+    "legit order",
+    "order placed"
+   ],
+   "confidence": 0.6
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [{\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"very legit oder\"}], \"key_topics\": [\"legit order\", \"order placed\"], \"confidence\": 0.6}"
+ },
+ "992278aa07317100": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [
+    {
+     "aspect_name": "Features",
+     "sentiment": "Positive",
+     "evidence": "thankyou for great offers"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Positive",
+     "evidence": "smooth delivery"
+    }
+   ],
+   "key_topics": [
+    "offers",
+    "delivery"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Positive\",\n  \"aspects\": [\n    {\"aspect_name\": \"Features\", \"sentiment\": \"Positive\", \"evidence\": \"thankyou for great offers\"},\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Positive\", \"evidence\": \"smooth delivery\"}\n  ],\n  \"key_topics\": [\"offers\", \"delivery\"],\n  \"confidence\": 0.9\n}"
+ },
+ "5e6cef142175ac69": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "The orders are always delayed and on top of it it'll be batched with other orders most of the time which eventually delays the order and the customers need to stay hungry."
+    },
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "Customer support is of no use, rather than empathising customers' concerns, they only use AI Bot or pre-installed canned responses."
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "order batching",
+    "unhelpful support",
+    "canned responses"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"The orders are always delayed and on top of it it'll be batched with other orders most of the time which eventually delays the order and the customers need to stay hungry.\"},\n    {\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"Customer support is of no use, rather than empathising customers' concerns, they only use AI Bot or pre-installed canned responses.\"}\n  ],\n  \"key_topics\": [\"delivery delay\", \"order batching\", \"unhelpful support\", \"canned responses\"],\n  \"confidence\": 0.95\n}"
+ },
+ "0058516c9416e510": {
+  "parsed": {
+   "overall_sentiment": "Positive",
+   "aspects": [],
+   "key_topics": [
+    "general praise",
+    "recommendation"
+   ],
+   "confidence": 0.65
+  },
+  "raw": "{\"overall_sentiment\": \"Positive\", \"aspects\": [], \"key_topics\": [\"general praise\", \"recommendation\"], \"confidence\": 0.65}"
+ },
+ "349bba31bbfb8d2f": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "worst delivery app in India ."
+    }
+   ],
+   "key_topics": [
+    "general complaint",
+    "app quality",
+    "delivery"
+   ],
+   "confidence": 0.9
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"worst delivery app in India .\"}], \"key_topics\": [\"general complaint\", \"app quality\", \"delivery\"], \"confidence\": 0.9}"
+ },
+ "6d82c09748207671": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "worst food delivery i have ever seen. they always delivered food late. not a single day i received on time."
+    }
+   ],
+   "key_topics": [
+    "late delivery",
+    "delivery delay",
+    "competitor comparison",
+    "low rating"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\n  \"overall_sentiment\": \"Negative\",\n  \"aspects\": [\n    {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"worst food delivery i have ever seen. they always delivered food late. not a single day i received on time.\"}\n  ],\n  \"key_topics\": [\"late delivery\", \"delivery delay\", \"competitor comparison\", \"low rating\"],\n  \"confidence\": 0.95\n}"
+ },
+ "4941d953d89fe09d": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [],
+   "key_topics": [
+    "general dissatisfaction",
+    "no specific issue"
+   ],
+   "confidence": 0.65
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [], \"key_topics\": [\"general dissatisfaction\", \"no specific issue\"], \"confidence\": 0.65}"
+ },
+ "3477ea74bdb6815a": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Customer Support",
+     "sentiment": "Negative",
+     "evidence": "they cant do anything about it"
+    },
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "they sent me spoilled food and told to accept the order"
+    }
+   ],
+   "key_topics": [
+    "spoiled food",
+    "no resolution",
+    "poor support",
+    "order quality"
+   ],
+   "confidence": 0.93
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Customer Support\", \"sentiment\": \"Negative\", \"evidence\": \"they cant do anything about it\"}, {\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"they sent me spoilled food and told to accept the order\"}], \"key_topics\": [\"spoiled food\", \"no resolution\", \"poor support\", \"order quality\"], \"confidence\": 0.93}"
+ },
+ "d5544af02b07bd4c": {
+  "parsed": {
+   "overall_sentiment": "Negative",
+   "aspects": [
+    {
+     "aspect_name": "Other",
+     "sentiment": "Negative",
+     "evidence": "the app has now made a fashion of delaying the orders i waited for over an hour for the order the app shows 30 mins"
+    }
+   ],
+   "key_topics": [
+    "delivery delay",
+    "cold food",
+    "platform fee",
+    "misleading delivery time"
+   ],
+   "confidence": 0.95
+  },
+  "raw": "{\"overall_sentiment\": \"Negative\", \"aspects\": [{\"aspect_name\": \"Other\", \"sentiment\": \"Negative\", \"evidence\": \"the app has now made a fashion of delaying the orders i waited for over an hour for the order the app shows 30 mins\"}], \"key_topics\": [\"delivery delay\", \"cold food\", \"platform fee\", \"misleading delivery time\"], \"confidence\": 0.95}"
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "review_id": "challenge-1",
+  "review": "The new design is attractive and navigation is much easier. Search is still slow, and the app freezes when I upload photos. I like the new sharing options, but I cannot recommend the app until the crashes are fixed.",
+  "validation_errors": [],
+  "parsed": {
+    "overall_sentiment": "Negative",
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Positive",
+        "evidence": "The new design is attractive"
+      },
+      {
+        "aspect_name": "Ease of Use",
+        "sentiment": "Positive",
+        "evidence": "navigation is much easier"
+      },
+      {
+        "aspect_name": "Features",
+        "sentiment": "Positive",
+        "evidence": "I like the new sharing options"
+      },
+      {
+        "aspect_name": "Performance",
+        "sentiment": "Negative",
+        "evidence": "Search is still slow, and the app freezes when I upload photos"
+      },
+      {
+        "aspect_name": "Reliability",
+        "sentiment": "Negative",
+        "evidence": "I cannot recommend the app until the crashes are fixed"
+      }
+    ],
+    "key_topics": [
+      "app crashes",
+      "slow search",
+      "photo upload freeze",
+      "new design"
+    ],
+    "critical_issue": {
+      "aspect": "Reliability",
+      "description": "The app crashes and freezes, notably during photo uploads, which the reviewer says blocks any recommendation of the app.",
+      "evidence": "I cannot recommend the app until the crashes are fixed",
+      "severity": "high"
+    },
+    "overall_confidence": 0.88,
+    "explanation": "The reviewer clearly praises the redesign, easier navigation and new sharing options, but pairs each compliment with unresolved performance and stability problems. The closing statement that they cannot recommend the app until crashes are fixed makes the reliability failures the dominant, culminating impression, so the overall verdict is negative despite the positive design feedback.",
+    "confidence": 0.88
+  },
+  "raw_response": "{\"overall_sentiment\":\"Negative\",\"aspects\":[{\"aspect_name\":\"User Interface\",\"sentiment\":\"Positive\",\"evidence\":\"The new design is attractive\"},{\"aspect_name\":\"Ease of Use\",\"sentiment\":\"Positive\",\"evidence\":\"navigation is much easier\"},{\"aspect_name\":\"Features\",\"sentiment\":\"Positive\",\"evidence\":\"I like the new sharing options\"},{\"aspect_name\":\"Performance\",\"sentiment\":\"Negative\",\"evidence\":\"Search is still slow, and the app freezes when I upload photos\"},{\"aspect_name\":\"Reliability\",\"sentiment\":\"Negative\",\"evidence\":\"I cannot recommend the app until the crashes are fixed\"}],\"key_topics\":[\"app crashes\",\"slow search\",\"photo upload freeze\",\"new design\"],\"critical_issue\":{\"aspect\":\"Reliability\",\"description\":\"The app crashes and freezes, notably during photo uploads, which the reviewer says blocks any recommendation of the app.\",\"evidence\":\"I cannot recommend the app until the crashes are fixed\",\"severity\":\"high\"},\"overall_confidence\":0.88,\"explanation\":\"The reviewer clearly praises the redesign, easier navigation and new sharing options, but pairs each compliment with unresolved performance and stability problems. The closing statement that they cannot recommend the app until crashes are fixed makes the reliability failures the dominant, culminating impression, so the overall verdict is negative despite the positive design feedback.\"}"
+}
